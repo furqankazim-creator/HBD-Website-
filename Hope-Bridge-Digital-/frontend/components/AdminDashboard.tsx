@@ -6,6 +6,7 @@ import {
   FileText, ImagePlus, Plus, Search, Settings, ShoppingBag, Trash2, Upload, Users, X,
 } from "lucide-react";
 import { BUNDLE_PRICE, detailsOf, money, products as seed } from "@/lib/products";
+import { BlogManager } from "@/components/admin/BlogManager";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Row = Record<string, any>;
@@ -25,10 +26,11 @@ const NAV = [
   { id: "messages", label: "Messages", icon: Inbox },
   { id: "orders", label: "Orders", icon: ShoppingBag },
   { id: "products", label: "Products", icon: Package },
+  { id: "blog", label: "Blog", icon: FileText },
   { id: "subscribers", label: "Subscribers", icon: Users },
   { id: "settings", label: "Settings", icon: Settings },
 ] as const;
-type Tab = (typeof NAV)[number]["id"];
+type Tab = (typeof NAV)[number]["id"] | "settings";
 
 const fmt = (d: string) => new Date(d).toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
 const day = (d: string) => new Date(d).toLocaleDateString([], { month: "short", day: "numeric" });
@@ -264,6 +266,7 @@ export function AdminDashboard() {
           {tab === "messages" && <Messages rows={data.contacts} reload={load} flash={flash} />}
           {tab === "orders" && <Orders rows={data.orders} />}
           {tab === "products" && <Products prods={prods} reload={load} flash={flash} />}
+          {tab === "blog" && <BlogManager flash={flash} />}
           {tab === "subscribers" && <Subscribers rows={data.subscribers} reload={load} flash={flash} />}
           {tab === "settings" && <SettingsTab status={status} />}
         </main>

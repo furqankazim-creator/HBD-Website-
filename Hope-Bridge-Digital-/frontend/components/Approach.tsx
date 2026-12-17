@@ -104,7 +104,7 @@ export function Approach({ principles }: { principles: Principle[] }) {
     <>
       {/* Manifesto */}
       <div className="mx-auto mb-10 max-w-[1500px] text-center md:mb-14">
-        <Kicker index="05" className="justify-center text-ink-soft">
+        <Kicker index="06" className="justify-center text-ink-soft">
           Our approach
         </Kicker>
         <p ref={textRef} className="font-display text-[clamp(1.7rem,2.75vw,3.1rem)] leading-[1.12] tracking-[0.01em] text-balance text-ink">

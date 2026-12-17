@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import dynamic from "next/dynamic";
+import nextDynamic from "next/dynamic";
 import Link from "next/link";
+import { getPublishedBlogPosts } from "@/lib/server/blog";
+import { BlogBento } from "@/components/BlogCards";
 import {
   ArrowUpRight,
   BookOpen,
@@ -53,17 +55,18 @@ import {
 } from "@/components/ui";
 
 // Below-the-fold sections load as separate chunks, so the first screen ships and hydrates less JavaScript.
-const PromiseShowcase = dynamic(() => import("@/components/PromiseShowcase").then((m) => m.PromiseShowcase));
-const ContactEnvelope = dynamic(() => import("@/components/ContactEnvelope").then((m) => m.ContactEnvelope));
-const ContactDecorations = dynamic(() => import("@/components/ContactDecorations").then((m) => m.ContactDecorations));
-const WhoAccordion = dynamic(() => import("@/components/WhoAccordion").then((m) => m.WhoAccordion));
-const JourneyPath = dynamic(() => import("@/components/JourneyPath").then((m) => m.JourneyPath));
-const Approach = dynamic(() => import("@/components/Approach").then((m) => m.Approach));
-const Shop = dynamic(() => import("@/components/Shop").then((m) => m.Shop));
-const StartWhere = dynamic(() => import("@/components/StartWhere").then((m) => m.StartWhere));
-const ReviewsSection = dynamic(() => import("@/components/ReviewsSection").then((m) => m.ReviewsSection));
+const PromiseShowcase = nextDynamic(() => import("@/components/PromiseShowcase").then((m) => m.PromiseShowcase));
+const ContactEnvelope = nextDynamic(() => import("@/components/ContactEnvelope").then((m) => m.ContactEnvelope));
+const ContactDecorations = nextDynamic(() => import("@/components/ContactDecorations").then((m) => m.ContactDecorations));
+const WhoAccordion = nextDynamic(() => import("@/components/WhoAccordion").then((m) => m.WhoAccordion));
+const JourneyPath = nextDynamic(() => import("@/components/JourneyPath").then((m) => m.JourneyPath));
+const Approach = nextDynamic(() => import("@/components/Approach").then((m) => m.Approach));
+const Shop = nextDynamic(() => import("@/components/Shop").then((m) => m.Shop));
+const StartWhere = nextDynamic(() => import("@/components/StartWhere").then((m) => m.StartWhere));
+const ReviewsSection = nextDynamic(() => import("@/components/ReviewsSection").then((m) => m.ReviewsSection));
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const dynamic = "force-dynamic";
 
 const tickerItems = [
   { label: "English", icon: Globe, tint: "#4f7bff" },
@@ -182,7 +185,8 @@ function HeadlineWords() {
   );
 }
 
-export default function Home() {
+export default async function Home() {
+  const blogPosts = await getPublishedBlogPosts();
   const byslug = Object.fromEntries(apps.map((a) => [a.slug, a]));
 
   return (
@@ -396,6 +400,26 @@ export default function Home() {
         </Container>
       </Section>
 
+      {/* ───────────── Blog ───────────── */}
+      <Section id="blog">
+        <Container>
+          <div className="mb-8 flex flex-wrap items-end justify-between gap-6 md:mb-10">
+            <SectionHead
+              size="xl"
+              index="05"
+              kicker="From our blog"
+              align="left"
+              className="mb-0 max-w-[760px] md:mb-0"
+              title={<>Guides for <span className={emClass}>every</span> child</>}
+            >
+              Simple, practical guides on autism, AAC, routines and learning at home, written for parents, teachers and therapists.
+            </SectionHead>
+            <ButtonLink href="/blog" variant="primary" className="shrink-0">All guides</ButtonLink>
+          </div>
+          <BlogBento posts={[...blogPosts].sort((x, y) => y.published.localeCompare(x.published)).slice(0, 3)} />
+        </Container>
+      </Section>
+
       {/* ───────────── Manifesto + approach (light mint) ───────────── */}
       <Section id="approach" tone="alt">
         <Container>
@@ -415,7 +439,7 @@ export default function Home() {
       {/* ───────────── Journey ───────────── */}
       <Section>
         <Container>
-          <SectionHead index="06" kicker="One family of apps" title={<>From first words to <span className={emClass}>focused learning</span></>}>
+          <SectionHead index="07" kicker="One family of apps" title={<>From first words to <span className={emClass}>focused learning</span></>}>
             Explore the tools that fit your child, family or team.
           </SectionHead>
           <div className="-mt-4 md:-mt-8 lg:-mt-12">
@@ -432,7 +456,7 @@ export default function Home() {
       {/* ───────────── Who ───────────── */}
       <Section id="who" tone="alt">
         <Container className="-mt-10 md:-mt-16">
-          <SectionHead size="line" index="07" kicker="Who we serve" title={<>For the child, and <span className={emClass}>everyone</span> who helps them</>} />
+          <SectionHead size="line" index="08" kicker="Who we serve" title={<>For the child, and <span className={emClass}>everyone</span> who helps them</>} />
           <WhoAccordion
             items={who.map((w, i) => ({
               key: (["children", "parents", "teachers", "therapists"] as const)[i],
@@ -451,7 +475,7 @@ export default function Home() {
         <Container>
           <SectionHead
             size="xl"
-            index="08"
+            index="09"
             kicker="Our promise"
             className="mb-8 md:mb-10"
             title={
@@ -471,7 +495,7 @@ export default function Home() {
         <Container>
           <SectionHead
             size="xl"
-            index="09"
+            index="10"
             kicker="Reviews and ratings"
             className="mb-8 md:mb-10"
             title={<>Reviews &amp; ratings. <span className={emClass}>Across our apps and books.</span></>}
@@ -488,7 +512,7 @@ export default function Home() {
         <Container>
           <SectionHead
             size="xl"
-            index="10"
+            index="11"
             kicker="Contact"
             className="mb-2 md:mb-4"
             title={

@@ -23,6 +23,7 @@ const links = [
   { href: "/#apps", label: "Apps", section: "apps", dropdown: true },
   { href: "/#shop", label: "Shop", section: "shop", dropdown: false },
   { href: "/#benefits", label: "Why us", section: "benefits", dropdown: false },
+  { href: "/blog", label: "Blog", section: "blog", dropdown: false },
   { href: "/#approach", label: "Approach", section: "approach", dropdown: false },
   { href: "/#who", label: "Who we serve", section: "who", dropdown: false },
   { href: "/#promise", label: "Promise", section: "promise", dropdown: false },
@@ -49,6 +50,8 @@ export function Header() {
 
   const activeIdx = pathname?.startsWith("/apps/")
     ? 0
+    : pathname?.startsWith("/blog")
+      ? links.findIndex((l) => l.section === "blog")
     : pathname === "/" && section
       ? links.findIndex((l) => l.section === section)
       : -1;
@@ -214,7 +217,7 @@ export function Header() {
                     aria-haspopup={l.dropdown ? "menu" : undefined}
                     aria-expanded={l.dropdown ? appsOpen : undefined}
                     className={cx(
-                      "relative z-10 inline-flex items-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-2 text-[0.84rem] font-extrabold tracking-wide no-underline transition-colors duration-200 xl:px-4 xl:text-[0.9rem] 2xl:px-4.5",
+                      "relative z-10 inline-flex items-center gap-1.5 whitespace-nowrap rounded-xl px-2.5 py-2 text-[0.84rem] font-extrabold tracking-wide no-underline transition-colors duration-200 xl:px-4 xl:text-[0.9rem] 2xl:px-4.5",
                       overHero
                         ? isHighlighted
                           ? "text-white"
@@ -322,8 +325,8 @@ export function Header() {
 
           <CartButton onDark={overHero} />
 
-          {/* Modern animated navbar CTA button */}
-          <div className="hidden lg:block">
+          {/* Modern animated navbar CTA button (hidden on small laptops so all tabs fit) */}
+          <div className="hidden min-[1200px]:block">
             <Link
               href="/#contact"
               className={buttonClass(

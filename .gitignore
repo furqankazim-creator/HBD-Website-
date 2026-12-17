@@ -1,8 +1,10 @@
-node_modules/
-.next/
-out/
-*.tsbuildinfo
-.env*.local
-*.tmp.*
 .DS_Store
-Thumbs.db
+**/.DS_Store
+**/.git/
+**/node_modules/
+**/.next/
+**/*.tsbuildinfo
+**/.env
+**/.env.*
+!**/.env*.example
+**/*.tmp.*

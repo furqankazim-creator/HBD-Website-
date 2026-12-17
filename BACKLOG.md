@@ -5,376 +5,1100 @@
 ---
 
 
-## 2026-10-03
+## 2026-12-02
 
-- **11:27:34 – 11:50:02** ⏱️ Active Coding Session (**22 min**)
+- **11:49:26 – 11:49:26** ⏱️ Active Coding Session (**1 min**)
   - 📁 **Files Worked On (30):**
-    - `package.json`
-    - `package.json.tmp.12796.e19674924402`
-    - `tsconfig.json`
-    - `tsconfig.json.tmp.12796.924f5f7a6a78`
-    - `next.config.ts.tmp.12796.b05040ddeba1`
-    - `next.config.ts`
-    - `.gitignore.tmp.12796.6217c5ddb795`
-    - `.gitignore`
-    - `lib/site.ts.tmp.12796.6d17a36330c5`
-    - `lib/site.ts`
-    - `lib/apps.ts`
-    - `app/globals.css`
-    - `components/Logo.tsx`
-    - `components/Header.tsx`
-    - `components/Footer.tsx`
-    - `components/Reveal.tsx`
-    - `app/layout.tsx`
-    - `components/Mockups.tsx`
-    - `lib/speak.ts`
-    - `components/demos/AngelTalkDemo.tsx`
-    - `components/demos/BloomLearnDemo.tsx`
-    - `components/demos/BloomFocusDemo.tsx`
-    - `components/ContactForm.tsx`
-    - `app/page.tsx`
-    - `app/apps/[slug]/page.tsx`
-    - `app/not-found.tsx`
-    - `app/icon.svg`
-    - `app/apps/[slug]/page.tsx.tmp.12796.cbc0d35c8f29`
-    - `next-env.d.ts`
-    - `components/Reveal.tsx.tmp.12796.91453306d206`
+    - `Hope-Bridge-Digital-/.gitignore`
+    - `Hope-Bridge-Digital-/README.md`
+    - `Hope-Bridge-Digital-/frontend/.gitignore`
+    - `Hope-Bridge-Digital-/frontend/app/apps/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/app/icon.svg`
+    - `Hope-Bridge-Digital-/frontend/app/layout.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/not-found.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/AppMark.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/AppShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CalmButton.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ContactForm.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Emoji.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Footer.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/FunCard.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Icon.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Logo.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Mockups.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Reveal.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Spotlight.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/StoreBadges.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/bloomlearn/LessonStudio.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/bloomlearn/SceneView.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/demos/AngelTalkDemo.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/demos/BloomFocusDemo.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/demos/BloomLearnDemo.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/demos/NexiaBridgeDemo.tsx`
 
-- **11:57:40 – 12:11:23** ⏱️ Active Coding Session (**14 min**)
-  - 📁 **Files Worked On (23):**
-    - `frontend/next-env.d.ts`
-    - `frontend/package.json`
-    - `frontend/lib/apps.ts`
-    - `frontend/app/globals.css.tmp.12796.c1de8713234d`
-    - `frontend/app/globals.css`
-    - `frontend/app/layout.tsx`
-    - `frontend/components/Icon.tsx`
-    - `frontend/components/AppMark.tsx`
-    - `frontend/components/ui.tsx`
-    - `frontend/components/Spotlight.tsx`
-    - `frontend/components/CalmButton.tsx`
-    - `frontend/components/Header.tsx.tmp.12796.9bb4cc0eb336`
-    - `frontend/components/Header.tsx`
-    - `frontend/components/Footer.tsx`
-    - `frontend/components/Mockups.tsx.tmp.12796.f4dbbdd477f5`
-    - `frontend/components/Mockups.tsx`
-    - `frontend/components/AppShowcase.tsx`
-    - `frontend/app/page.tsx.tmp.12796.105498703668`
-    - `frontend/app/page.tsx`
-    - `frontend/app/page.tsx.tmp.12796.4dbd788e5fdb`
-    - `frontend/components/ContactForm.tsx`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/app/not-found.tsx`
-
-- **12:26:31 – 12:28:55** ⏱️ Active Coding Session (**2 min**)
-  - 📁 **Files Worked On (4):**
-    - `README.md.tmp.12796.edcce6c78c18`
-    - `README.md`
-    - `.gitignore.tmp.12796.4a061dd2e6e6`
-    - `.gitignore`
-
-- **14:46:31 – 14:46:31** ⏱️ Active Coding Session (**1 min**)
-  - 📁 **Files Worked On (1):**
-    - `.gitignore`
-
-- **15:11:04 – 15:48:45** ⏱️ Active Coding Session (**38 min**)
-  - 📁 **Files Worked On (23):**
-    - `README.md`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/app/layout.tsx`
-    - `frontend/app/page.tsx`
-    - `frontend/components/Mockups.tsx`
-    - `frontend/components/demos/AngelTalkDemo.tsx`
-    - `frontend/lib/apps.ts`
-    - `frontend/lib/downloads.ts`
-    - `frontend/components/StoreBadges.tsx.tmp.12796.4a0238058372`
-    - `frontend/components/StoreBadges.tsx`
-    - `frontend/components/AppShowcase.tsx`
-    - `frontend/app/globals.css.tmp.12796.2a1beee5b88c`
-    - `frontend/app/globals.css`
-    - `frontend/components/Spotlight.tsx`
-    - `frontend/components/demos/BloomFocusDemo.tsx`
-    - `frontend/lib/speak.ts`
-    - `frontend/components/Header.tsx`
-    - `frontend/app/globals.css.tmp.12796.35e815a239c6`
-    - `frontend/next-env.d.ts`
-    - `.gitignore`
-    - `frontend/app/page.tsx.tmp.12796.108dcbf37567`
-    - `frontend/app/layout.tsx.tmp.12796.f68d6a805741`
-    - `frontend/app/globals.css.tmp.12796.57cd65822a8f`
-
-## 2026-10-19
-
-- **11:49:24 – 12:11:11** ⏱️ Active Coding Session (**22 min**)
-  - 📁 **Files Worked On (26):**
-    - `.gitignore`
-    - `README.md`
-    - `frontend/lib/apps.ts`
-    - `frontend/components/Icon.tsx`
-    - `frontend/components/AppMark.tsx`
-    - `frontend/lib/downloads.ts`
-    - `frontend/components/Header.tsx`
-    - `frontend/components/Mockups.tsx.tmp.6256.ce12d89d4b54`
-    - `frontend/components/Mockups.tsx`
-    - `frontend/components/demos/NexiaBridgeDemo.tsx.tmp.6256.ceebb91d0be6`
-    - `frontend/components/demos/NexiaBridgeDemo.tsx`
-    - `frontend/components/demos/NexiaBridgeDemo.tsx.tmp.6256.fa38a57d0a4c`
-    - `frontend/app/apps/[slug]/page.tsx.tmp.6256.e40a35e64571`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/app/apps/[slug]/page.tsx.tmp.6256.d9c8428a6583`
-    - `frontend/app/apps/[slug]/page.tsx.tmp.6256.19efa12b090e`
-    - `frontend/app/page.tsx.tmp.6256.c969f9d6bd5d`
-    - `frontend/app/page.tsx`
-    - `frontend/app/page.tsx.tmp.6256.abe8072847a7`
-    - `frontend/app/page.tsx.tmp.6256.692d4e1f19cc`
-    - `frontend/app/page.tsx.tmp.6256.ed7b96435fe6`
-    - `frontend/lib/site.ts.tmp.6256.eecd5c7cd3fc`
-    - `frontend/lib/site.ts`
-    - `README.md.tmp.6256.66ebcb217781`
-    - `frontend/components/ContactForm.tsx.tmp.6256.ddd9038f6d13`
-    - `frontend/components/ContactForm.tsx`
-
-- **12:32:26 – 12:49:24** ⏱️ Active Coding Session (**17 min**)
-  - 📁 **Files Worked On (1):**
-    - `.gitignore`
-
-## 2026-11-16
-
-- **14:49:49 – 15:21:10** ⏱️ Active Coding Session (**31 min**)
-  - 📁 **Files Worked On (11):**
-    - `.gitignore`
-    - `README.md`
-    - `frontend/next-env.d.ts`
-    - `frontend/components/Icon.tsx`
-    - `frontend/lib/apps.ts`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/components/demos/BloomLearnDemo.tsx`
-    - `frontend/app/page.tsx`
-    - `frontend/lib/speak.ts`
-    - `frontend/components/Mockups.tsx`
-    - `frontend/components/AppShowcase.tsx`
-
-- **15:29:40 – 15:38:36** ⏱️ Active Coding Session (**9 min**)
-  - 📁 **Files Worked On (6):**
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/components/AppShowcase.tsx`
-    - `frontend/components/Mockups.tsx`
-    - `frontend/components/demos/BloomLearnDemo.tsx`
-    - `frontend/lib/speak.ts`
-    - `frontend/app/globals.css`
-
-- **15:44:00 – 16:27:50** ⏱️ Active Coding Session (**44 min**)
-  - 📁 **Files Worked On (9):**
-    - `frontend/components/demos/BloomLearnDemo.tsx`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/components/Mockups.tsx`
-    - `frontend/app/page.tsx`
-    - `.gitignore`
-    - `frontend/components/demos/AngelTalkDemo.tsx`
-    - `frontend/components/HeroDeviceShowcase.tsx`
-    - `frontend/lib/apps.ts`
-    - `frontend/components/BloomLearnSubjectShowcase.tsx`
-
-- **16:34:57 – 16:34:57** ⏱️ Active Coding Session (**1 min**)
-  - 📁 **Files Worked On (1):**
-    - `README.md`
-
-- **16:45:41 – 16:45:41** ⏱️ Active Coding Session (**1 min**)
-  - 📁 **Files Worked On (1):**
-    - `frontend/next-env.d.ts`
-
-## 2026-11-24
-
-- **15:55:08 – 15:55:40** ⏱️ Active Coding Session (**1 min**)
-  - 📁 **Files Worked On (2):**
-    - `.gitignore`
-    - `README.md`
-
-## 2026-11-27
-
-- **10:45:59 – 10:45:59** ⏱️ Active Coding Session (**1 min**)
-  - 📁 **Files Worked On (1):**
-    - `.gitignore`
-
-- **10:46:10 – 11:23:10** ⏱️ Active Coding Session (**37 min**)
-  - 📁 **Files Worked On (21):**
-    - `README.md`
-    - `frontend/app/globals.css.tmp.15888.528760ddbb87`
-    - `frontend/app/globals.css`
-    - `frontend/lib/bloomlearn-lessons.ts`
-    - `frontend/components/bloomlearn/SceneView.tsx`
-    - `frontend/components/bloomlearn/LessonStudio.tsx`
-    - `frontend/components/demos/BloomLearnDemo.tsx`
-    - `frontend/components/Mockups.tsx`
-    - `frontend/lib/apps.ts`
-    - `frontend/app/apps/[slug]/page.tsx.tmp.15888.cd3022ecfd74`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/app/apps/[slug]/page.tsx.tmp.15888.8c92a3414d16`
-    - `frontend/components/HeroDeviceShowcase.tsx`
-    - `frontend/app/page.tsx.tmp.15888.8ddae793fec9`
-    - `frontend/app/page.tsx`
-    - `README.md.tmp.15888.da68422f1357`
-    - `frontend/components/bloomlearn/LessonStudio.tsx.tmp.15888.d8fcaef50666`
-    - `frontend/app/globals.css.tmp.15888.52e99b471f23`
-    - `frontend/components/bloomlearn/SceneView.tsx.tmp.15888.aeec707ed40a`
-    - `frontend/app/globals.css.tmp.15888.681a4d6560d6`
-    - `frontend/components/bloomlearn/LessonStudio.tsx.tmp.15888.54f4096712d3`
-
-- **11:30:15 – 11:40:19** ⏱️ Active Coding Session (**10 min**)
-  - 📁 **Files Worked On (30):**
-    - `frontend/package.json`
-    - `frontend/scripts/sync-emoji.mjs`
-    - `frontend/components/Emoji.tsx.tmp.15888.b3ce464a7f8a`
-    - `frontend/components/Emoji.tsx`
-    - `frontend/package.json.tmp.15888.917d8108707a`
-    - `frontend/lib/fluent-emoji.ts`
-    - `frontend/public/fluent/1f319.webp`
-    - `frontend/public/fluent/1f31f.webp`
-    - `frontend/public/fluent/1f321.webp`
-    - `frontend/public/fluent/1f327.webp`
-    - `frontend/public/fluent/1f330.webp`
-    - `frontend/public/fluent/1f331.webp`
-    - `frontend/public/fluent/1f333.webp`
-    - `frontend/public/fluent/1f334.webp`
-    - `frontend/public/fluent/1f33b.webp`
-    - `frontend/public/fluent/1f33e.webp`
-    - `frontend/public/fluent/1f33f.webp`
-    - `frontend/public/fluent/1f34a.webp`
-    - `frontend/public/fluent/1f34c.webp`
-    - `frontend/public/fluent/1f34e.webp`
-    - `frontend/public/fluent/1f355.webp`
-    - `frontend/public/fluent/1f36a.webp`
-    - `frontend/public/fluent/1f37d.webp`
-    - `frontend/public/fluent/1f381.webp`
-    - `frontend/public/fluent/1f382.webp`
-    - `frontend/public/fluent/1f388.webp`
-    - `frontend/public/fluent/1f3af.webp`
-    - `frontend/public/fluent/1f3dc.webp`
-    - `frontend/public/fluent/1f3e2.webp`
-    - `frontend/public/fluent/1f40a.webp`
-
-- **12:07:29 – 12:15:51** ⏱️ Active Coding Session (**8 min**)
-  - 📁 **Files Worked On (10):**
-    - `.gitignore`
-    - `README.md`
-    - `frontend/app/globals.css`
-    - `frontend/components/ui.tsx`
-    - `frontend/components/FunCard.tsx`
-    - `frontend/components/Icon.tsx`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/app/page.tsx`
-    - `frontend/app/globals.css.tmp.15888.47983005fba6`
-    - `frontend/app/globals.css.tmp.15888.65d4355c975a`
-
-- **12:36:17 – 12:41:44** ⏱️ Active Coding Session (**5 min**)
-  - 📁 **Files Worked On (9):**
-    - `.gitignore`
-    - `README.md`
-    - `frontend/components/FunCard.tsx`
-    - `frontend/components/Icon.tsx`
-    - `frontend/app/page.tsx`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/components/AppShowcase.tsx`
-    - `frontend/components/HeroDeviceShowcase.tsx`
-    - `frontend/next-env.d.ts`
-
-- **12:56:41 – 13:25:52** ⏱️ Active Coding Session (**29 min**)
-  - 📁 **Files Worked On (12):**
-    - `frontend/app/page.tsx`
-    - `frontend/components/AppShowcase.tsx`
-    - `frontend/components/FunCard.tsx`
-    - `frontend/public/angel-talk-logo.webp`
-    - `frontend/components/AppMark.tsx`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/components/ContactForm.tsx`
-    - `frontend/components/demos/AngelTalkDemo.tsx`
-    - `frontend/components/demos/BloomFocusDemo.tsx`
-    - `frontend/components/demos/NexiaBridgeDemo.tsx`
-    - `frontend/lib/apps.ts`
-    - `frontend/components/Icon.tsx`
-
-- **14:19:24 – 14:19:24** ⏱️ Active Coding Session (**1 min**)
-  - 📁 **Files Worked On (1):**
-    - `.gitignore`
-
-- **14:30:49 – 14:39:32** ⏱️ Active Coding Session (**9 min**)
-  - 📁 **Files Worked On (6):**
-    - `README.md`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/components/Icon.tsx`
-    - `frontend/lib/apps.ts`
-    - `frontend/components/demos/BloomFocusDemo.tsx`
-    - `frontend/components/Mockups.tsx`
-
-- **14:48:48 – 14:59:58** ⏱️ Active Coding Session (**11 min**)
-  - 📁 **Files Worked On (4):**
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/components/demos/BloomFocusDemo.tsx`
-    - `frontend/components/Mockups.tsx`
-    - `frontend/components/AppShowcase.tsx`
-
-- **15:21:25 – 15:21:26** ⏱️ Active Coding Session (**1 min**)
+- **12:05:05 – 12:05:05** ⏱️ Active Coding Session (**1 min**)
   - 📁 **Files Worked On (3):**
-    - `frontend/components/Mockups.tsx`
-    - `.gitignore`
-    - `frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
+    - `Hope-Bridge-Digital-/frontend/AGENTS.md`
+    - `Hope-Bridge-Digital-/frontend/CLAUDE.md`
 
-- **15:39:35 – 16:03:01** ⏱️ Active Coding Session (**23 min**)
-  - 📁 **Files Worked On (6):**
-    - `frontend/components/Mockups.tsx`
-    - `README.md`
-    - `frontend/app/apps/[slug]/page.tsx`
-    - `frontend/components/AppShowcase.tsx`
-    - `frontend/components/HeroDeviceShowcase.tsx`
-    - `frontend/app/globals.css`
+- **12:59:28 – 13:11:47** ⏱️ Active Coding Session (**12 min**)
+  - 📁 **Files Worked On (9):**
+    - `Hope-Bridge-Digital-/frontend/app/layout.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/components/ui.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CalmButton.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/FunCard.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Footer.tsx`
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
 
-- **16:11:20 – 16:52:23** ⏱️ Active Coding Session (**41 min**)
-  - 📁 **Files Worked On (5):**
-    - `frontend/components/HeroDeviceShowcase.tsx`
-    - `.gitignore`
-    - `frontend/components/AppShowcase.tsx`
-    - `frontend/components/Mockups.tsx`
-    - `README.md`
+- **13:48:47 – 13:49:15** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
 
-## 2026-11-30
+- **13:59:17 – 14:01:25** ⏱️ Active Coding Session (**2 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
 
-- **09:55:07 – 09:55:39** ⏱️ Active Coding Session (**1 min**)
-  - 📁 **Files Worked On (2):**
-    - `.gitignore`
-    - `README.md`
+- **14:21:51 – 14:24:42** ⏱️ Active Coding Session (**3 min**)
+  - 📁 **Files Worked On (3):**
+    - `Hope-Bridge-Digital-/frontend/components/ui.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
+    - `hope-bridge-logo-transparent.png`
 
-- **10:05:44 – 10:07:19** ⏱️ Active Coding Session (**2 min**)
+- **14:32:38 – 14:33:26** ⏱️ Active Coding Session (**1 min**)
   - 📁 **Files Worked On (4):**
-    - `frontend/next-env.d.ts`
-    - `frontend/components/Mockups.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/hero-sky-bg.jpg`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
+    - `hope-bridge-icon-transparent.png`
+
+- **14:43:49 – 15:05:46** ⏱️ Active Coding Session (**22 min**)
+  - 📁 **Files Worked On (7):**
+    - `Hope-Bridge-Digital-/frontend/public/hero-hand-arch.jpg`
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/hope-bridge-logo.png`
+    - `Hope-Bridge-Digital-/frontend/components/Footer.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Logo.tsx`
+
+- **15:15:23 – 15:55:06** ⏱️ Active Coding Session (**40 min**)
+  - 📁 **Files Worked On (3):**
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ui.tsx`
+
+- **16:02:04 – 16:02:04** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (2):**
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+
+- **16:19:54 – 17:28:40** ⏱️ Active Coding Session (**69 min**)
+  - 📁 **Files Worked On (9):**
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/AnimatedCounter.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/icon.svg`
+    - `Hope-Bridge-Digital-/frontend/components/Logo.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ui.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/layout.tsx`
+
+## 2026-12-03
+
+- **09:45:00 – 09:50:43** ⏱️ Active Coding Session (**6 min**)
+  - 📁 **Files Worked On (3):**
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
+    - `Hope-Bridge-Digital-/frontend/components/Mockups.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+
+- **10:04:39 – 10:28:07** ⏱️ Active Coding Session (**23 min**)
+  - 📁 **Files Worked On (6):**
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Mockups.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/WhyUsBento.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/hope-bridge-logo.png`
+    - `Hope-Bridge-Digital-/frontend/components/Logo.tsx`
+
+- **10:34:57 – 11:54:20** ⏱️ Active Coding Session (**79 min**)
+  - 📁 **Files Worked On (10):**
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/StartWhere.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/package.json`
+    - `Hope-Bridge-Digital-/frontend/components/SmoothScroll.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/layout.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/AppShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
+    - `Hope-Bridge-Digital-/frontend/components/ui.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/JourneyPath.tsx`
+
+- **12:02:59 – 12:19:49** ⏱️ Active Coding Session (**17 min**)
+  - 📁 **Files Worked On (3):**
+    - `Hope-Bridge-Digital-/frontend/components/WhoAccordion.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/PromiseShowcase.tsx`
+
+- **12:53:47 – 12:53:50** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (2):**
+    - `Hope-Bridge-Digital-/frontend/components/ContactForm.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+
+- **13:13:57 – 13:30:21** ⏱️ Active Coding Session (**16 min**)
+  - 📁 **Files Worked On (3):**
+    - `Hope-Bridge-Digital-/frontend/components/ContactEnvelope.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ContactForm.tsx`
+
+- **14:20:13 – 16:38:19** ⏱️ Active Coding Session (**138 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
+    - `Hope-Bridge-Digital-/frontend/components/ContactEnvelope.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ContactForm.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/PromiseShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ContactDecorations.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ui.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Footer.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/footer-forest.jpg`
+    - `Hope-Bridge-Digital-/frontend/components/Approach.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/StartWhere.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Brand.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Logo.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/apps/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/FeatureBento.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/HowSteps.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/WhoList.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/AngelExtras.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/TryFrame.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/StoreBadges.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/BloomExtras.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/NexiaPortals.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/FocusExtras.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CartProvider.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/layout.tsx`
+
+- **16:55:50 – 17:50:52** ⏱️ Active Coding Session (**55 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/package.json`
+    - `Hope-Bridge-Digital-/frontend/lib/server/auth.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/server/db.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/server/http.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/server/paypal.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/server/catalog.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/auth/login/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/auth/logout/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/auth/me/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/auth/register/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/contact/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/newsletter/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/orders/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/paypal/capture/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/paypal/create-order/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/products/route.ts`
+    - `Hope-Bridge-Digital-/frontend/.env.local.example`
+    - `Hope-Bridge-Digital-/frontend/app/api/admin/messages/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/admin/overview/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/admin/products/route.ts`
+    - `Hope-Bridge-Digital-/frontend/components/ContactForm.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/NewsletterForm.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Footer.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/PayPalCheckout.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CartProvider.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ProductBuy.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ShopCatalog.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/AccountPanel.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/account/page.tsx`
+
+## 2026-12-04
+
+- **09:39:37 – 09:52:51** ⏱️ Active Coding Session (**13 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-01-personal-pronouns/1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-01-personal-pronouns/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-01-personal-pronouns/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-01-personal-pronouns/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-02-subject-pronouns/1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-02-subject-pronouns/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-02-subject-pronouns/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-02-subject-pronouns/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-03-object-pronouns/1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-03-object-pronouns/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-03-object-pronouns/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-03-object-pronouns/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-04-possessive-adjectives/1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-04-possessive-adjectives/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-04-possessive-adjectives/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-04-possessive-adjectives/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-05-possessive-pronouns/1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-05-possessive-pronouns/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-05-possessive-pronouns/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-05-possessive-pronouns/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-06-reflexive-pronouns/1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-06-reflexive-pronouns/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-06-reflexive-pronouns/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-06-reflexive-pronouns/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-07-demonstrative-pronouns/1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-07-demonstrative-pronouns/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-07-demonstrative-pronouns/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-07-demonstrative-pronouns/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-08-interrogative-pronouns/1.jpg`
+
+- **10:05:19 – 10:07:14** ⏱️ Active Coding Session (**2 min**)
+  - 📁 **Files Worked On (18):**
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-01-personal-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-02-subject-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-03-object-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-04-possessive-adjectives/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-05-possessive-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-06-reflexive-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-07-demonstrative-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-08-interrogative-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-09-relative-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-10-indefinite-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-11-reciprocal-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-12-intensive-pronouns/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-complete-set/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/lib/pronounBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ProductGallery.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ShopCatalog.tsx`
+
+- **10:13:44 – 10:53:32** ⏱️ Active Coding Session (**40 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/lib/pronounBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/server/catalog.ts`
+    - `Hope-Bridge-Digital-/frontend/app/shop/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ProductGallery.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-06-reflexive-pronouns/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-06-reflexive-pronouns/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-06-reflexive-pronouns/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-06-reflexive-pronouns/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-01-personal-pronouns/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-01-personal-pronouns/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-01-personal-pronouns/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-01-personal-pronouns/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-02-subject-pronouns/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-02-subject-pronouns/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-02-subject-pronouns/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-02-subject-pronouns/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-03-object-pronouns/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-03-object-pronouns/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-03-object-pronouns/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-03-object-pronouns/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-04-possessive-adjectives/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-04-possessive-adjectives/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-04-possessive-adjectives/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-04-possessive-adjectives/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-05-possessive-pronouns/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-05-possessive-pronouns/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-05-possessive-pronouns/m3.jpg`
+
+- **11:15:33 – 11:45:06** ⏱️ Active Coding Session (**30 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/lib/adjectiveBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ProductBuy.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quantity/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quantity/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quantity/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quantity/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quantity/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-demonstrative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-demonstrative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-demonstrative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-demonstrative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-demonstrative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quality/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quality/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quality/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quality/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-quality/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-interrogative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-interrogative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-interrogative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-interrogative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-interrogative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-numeral/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-numeral/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-numeral/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-numeral/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/adjectives-numeral/cover.jpg`
+
+- **11:58:05 – 11:58:05** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+
+- **12:03:42 – 12:03:42** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+
+- **12:11:41 – 12:12:20** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (7):**
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-complete-set/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-complete-set/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-complete-set/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-complete-set/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-complete-set/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/lib/tokenKits.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+
+- **12:20:17 – 12:57:21** ⏱️ Active Coding Session (**37 min**)
+  - 📁 **Files Worked On (5):**
+    - `Hope-Bridge-Digital-/frontend/components/MovieLoader.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/layout.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+
+- **13:05:26 – 13:22:41** ⏱️ Active Coding Session (**17 min**)
+  - 📁 **Files Worked On (4):**
+    - `Hope-Bridge-Digital-/frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/components/MovieLoader.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+
+- **15:15:34 – 15:19:48** ⏱️ Active Coding Session (**4 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+
+- **15:27:32 – 15:31:40** ⏱️ Active Coding Session (**4 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+
+- **16:19:59 – 16:46:45** ⏱️ Active Coding Session (**27 min**)
+  - 📁 **Files Worked On (15):**
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/components/ProductGallery.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/api/paypal/capture/route.ts`
+    - `Hope-Bridge-Digital-/frontend/components/PayPalCheckout.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/server/auth.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/server/email.ts`
+    - `Hope-Bridge-Digital-/frontend/components/CartProvider.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CheckoutView.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/checkout/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/order/[ref]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/api/admin/overview/route.ts`
+    - `Hope-Bridge-Digital-/frontend/components/AdminDashboard.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/api/paypal/create-order/route.ts`
+
+- **16:54:47 – 17:03:41** ⏱️ Active Coding Session (**9 min**)
+  - 📁 **Files Worked On (5):**
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-complete-set/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-complete-set/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-complete-set/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/components/PayPalCheckout.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CheckoutView.tsx`
+
+- **17:11:58 – 17:11:58** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/components/CheckoutView.tsx`
+
+## 2026-12-05
+
+- **09:42:58 – 11:06:37** ⏱️ Active Coding Session (**84 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/components/HeroDeviceShowcase.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/layout.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/globals.css`
+    - `Hope-Bridge-Digital-/frontend/components/Header.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/apps/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CartProvider.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CheckoutView.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/robots.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/site.ts`
+    - `Hope-Bridge-Digital-/frontend/app/opengraph-image.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/sitemap.ts`
+    - `Hope-Bridge-Digital-/frontend/components/JsonLd.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/angel-artic/hero.jpg`
+    - `Hope-Bridge-Digital-/frontend/lib/apps.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/downloads.ts`
+    - `Hope-Bridge-Digital-/frontend/components/AppMark.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/StartWhere.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Mockups.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/demos/AngelArticDemo.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/JourneyPath.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/spell-pals/showcase.jpg`
+    - `Hope-Bridge-Digital-/frontend/components/demos/SpellPalsDemo.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/kids-learning/home.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/kids-learning/games.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/kids-learning/rewards.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/kids-learning/welcome.jpg`
+    - `Hope-Bridge-Digital-/frontend/components/demos/KidsLearningDemo.tsx`
+
+- **11:21:55 – 11:46:56** ⏱️ Active Coding Session (**25 min**)
+  - 📁 **Files Worked On (5):**
+    - `Hope-Bridge-Digital-/frontend/components/Footer.tsx`
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pdf`
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pptx`
+    - `Hope-Bridge-Digital-/frontend/components/JourneyPath.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+
+- **12:04:34 – 12:11:06** ⏱️ Active Coding Session (**7 min**)
+  - 📁 **Files Worked On (6):**
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pptx`
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pdf`
+    - `Logo/HopeBridge_Logo.png`
+    - `Logo/HopeBridge_Logo_Transparent.png`
+    - `Logo/HopeBridge_Logo_Color.svg`
+    - `Logo/HopeBridge_Logo_Color.png`
+
+- **12:48:33 – 13:15:06** ⏱️ Active Coding Session (**27 min**)
+  - 📁 **Files Worked On (8):**
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pdf`
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pptx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/AdminDashboard.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/server/catalog.ts`
+
+- **13:30:35 – 13:30:35** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (2):**
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pdf`
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pptx`
+
+- **13:58:12 – 14:13:51** ⏱️ Active Coding Session (**16 min**)
+  - 📁 **Files Worked On (2):**
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pdf`
+    - `Incubator Deck/HopeBridge_Incubator_Deck.pptx`
+
+- **16:18:00 – 16:19:36** ⏱️ Active Coding Session (**2 min**)
+  - 📁 **Files Worked On (2):**
+    - `Hope-Bridge-Digital-/frontend/app/shop/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+
+- **16:30:49 – 16:42:52** ⏱️ Active Coding Session (**12 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/mk-tmp.cjs`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/m3.jpg`
+
+- **17:00:31 – 17:08:37** ⏱️ Active Coding Session (**8 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/m4.jpg`
+
+- **17:19:40 – 17:38:45** ⏱️ Active Coding Session (**19 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/lib/grammarPrepositionBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/grammarPronounBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ProductGallery.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-personal/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-possessive/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-demonstrative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-interrogative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-relative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-pronouns-indefinite/cover.jpg`
+
+- **17:46:15 – 17:47:12** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (20):**
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-direction-movement/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-direction-movement/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-direction-movement/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-direction-movement/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-direction-movement/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-instrument/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-instrument/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-instrument/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-instrument/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-instrument/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-place/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-place/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-place/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-place/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-place/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-time/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-time/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-time/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-time/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-prepositions-time/m4.jpg`
+
+## 2026-12-07
+
+- **09:56:15 – 12:17:41** ⏱️ Active Coding Session (**141 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/lib/grammarAdverbBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-manner/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-manner/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-manner/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-manner/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-manner/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-manner/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-manner/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-manner/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-place/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-place/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-place/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-place/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-place/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-place/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-place/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-place/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-time/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-time/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-time/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-time/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-time/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-time/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-time/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-time/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-frequency/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-frequency/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-frequency/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-adverbs-frequency/m3.jpg`
+
+- **12:48:17 – 14:52:50** ⏱️ Active Coding Session (**125 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/components/ShopCatalog.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/adjectiveBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/adverbEbooks.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/tokenKits.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/server/catalog.ts`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-subject-verb-agreement-all-types/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-subject-verb-agreement-all-types/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-subject-verb-agreement-all-types/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-subject-verb-agreement-all-types/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-subject-verb-agreement-all-types/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-subject-verb-agreement-all-types/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-subject-verb-agreement-all-types/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-subject-verb-agreement-all-types/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/subject-verb-agreement-all-types/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/AdminDashboard.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/public/shop/subject-verb-agreement-all-types/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/subject-verb-agreement-all-types/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/subject-verb-agreement-all-types/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/lib/subjectVerbEbooks.ts`
+    - `Hope-Bridge-Digital-/frontend/public/shop/subject-verb-agreement-all-types/m4.jpg`
+    - `shop-downloads/HopeBridge Pronouns - Demonstrative.pdf`
+    - `shop-downloads/HopeBridge Pronouns - Interrogative.pdf`
+    - `shop-downloads/HopeBridge Pronouns - Personal.pdf`
+    - `shop-downloads/HopeBridge Pronouns - Possessive.pdf`
+    - `shop-downloads/HopeBridge Pronouns - Relative.pdf`
+    - `shop-downloads/HopeBridge Pronouns - Indefinite.pdf`
+    - `shop-downloads/ziF3m4K0`
+
+- **15:11:08 – 15:12:55** ⏱️ Active Coding Session (**2 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/lib/grammarNounBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `shop-downloads/HopeBridge Nouns E-book - Common.zip`
+    - `shop-downloads/HopeBridge Nouns E-book - Proper.zip`
+    - `shop-downloads/HopeBridge Nouns E-book - Countable.zip`
+    - `shop-downloads/HopeBridge Nouns E-book - Uncountable.zip`
+    - `shop-downloads/HopeBridge Nouns E-book - Collective.zip`
+    - `shop-downloads/HopeBridge Nouns E-book - Abstract.zip`
+    - `shop-downloads/HopeBridge Nouns E-book - Concrete.zip`
+    - `shop-downloads/manifest.json`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-common/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-common/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-common/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-common/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-common/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-proper/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-proper/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-proper/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-proper/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-proper/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-countable/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-countable/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-countable/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-countable/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-countable/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-uncountable/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-uncountable/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-uncountable/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-uncountable/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-uncountable/m4.jpg`
+
+- **15:22:24 – 15:26:41** ⏱️ Active Coding Session (**4 min**)
+  - 📁 **Files Worked On (4):**
+    - `shop-downloads/upload-all.cjs`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ShopCatalog.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ProductGallery.tsx`
+
+- **15:40:08 – 16:21:53** ⏱️ Active Coding Session (**42 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-relative/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-relative/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-relative/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-relative/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-relative/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/lib/pronounEbooks.ts`
+    - `Hope-Bridge-Digital-/frontend/public/shop/pronouns-ebooks-complete-set/bundle.jpg`
+    - `shop-downloads/replaced/HopeBridge Pronouns E-books - Complete Set (old, 8 books).zip`
+    - `shop-downloads/HopeBridge Pronouns E-book - Relative.zip`
+    - `shop-downloads/zi1TpZmH`
+    - `shop-downloads/HopeBridge Pronouns E-books - Complete Set.zip`
+    - `shop-downloads/manifest.json`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey-a4/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey-a4/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey-a4/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey-a4/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey-a4/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey-a4/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey-a4/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-nectar-to-honey-a4/4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-seed-to-bloom/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/tokens-seed-to-bloom/m1.jpg`
+
+- **16:30:55 – 16:30:55** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/app/api/download/route.ts`
+
+- **16:42:53 – 16:57:48** ⏱️ Active Coding Session (**15 min**)
+  - 📁 **Files Worked On (7):**
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
+    - `Hope-Bridge-Digital-/frontend/package.json`
+    - `Hope-Bridge-Digital-/frontend/app/api/paypal/capture/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/order/[ref]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/server/paypal.ts`
+    - `Hope-Bridge-Digital-/frontend/components/AdminDashboard.tsx`
+    - `Hope-Bridge-Digital-/frontend/AGENTS.md`
+
+- **17:14:12 – 17:15:57** ⏱️ Active Coding Session (**2 min**)
+  - 📁 **Files Worked On (4):**
+    - `Hope-Bridge-Digital-/frontend/lib/grammarNounBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/grammarPrepositionBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/grammarPunctuationBooks.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/grammarAdverbBooks.ts`
+
+- **17:29:26 – 17:39:25** ⏱️ Active Coding Session (**10 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/lib/grammarPunctuationBooks.ts`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-full-stop/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-full-stop/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-full-stop/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-comma/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-comma/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-full-stop/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-comma/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-question-mark/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-question-mark/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-comma/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-question-mark/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-exclamation-mark/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-exclamation-mark/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-question-mark/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-exclamation-mark/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-apostrophe/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-apostrophe/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-exclamation-mark/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-apostrophe/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-quotation-marks/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-quotation-marks/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-apostrophe/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-quotation-marks/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-colon/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-colon/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-quotation-marks/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-colon/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-semicolon/cover.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-semicolon/m1.jpg`
+
+## 2026-12-08
+
+- **09:37:55 – 09:38:28** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (4):**
+    - `shop-downloads/replaced/printable-covers-before-title-update/nouns-printables-complete-set/bundle.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/punctuation-printables-complete-set/bundle.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/nouns-printables-complete-set/bundle.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/punctuation-printables-complete-set/bundle.jpg`
+
+- **09:54:23 – 10:01:06** ⏱️ Active Coding Session (**7 min**)
+  - 📁 **Files Worked On (30):**
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-full-stop/m2.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-full-stop/m3.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-full-stop/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-full-stop/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-full-stop/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-full-stop/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-full-stop/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-full-stop/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-full-stop/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-full-stop/4.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-comma/m2.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-comma/m3.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-comma/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-comma/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-comma/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-comma/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-comma/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-comma/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-comma/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-comma/4.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-question-mark/m2.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-question-mark/m3.jpg`
+    - `shop-downloads/replaced/printable-covers-before-title-update/grammar-punctuation-question-mark/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-question-mark/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-question-mark/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-question-mark/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-question-mark/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-question-mark/2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-question-mark/3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/grammar-punctuation-question-mark/4.jpg`
+
+- **10:27:25 – 10:28:17** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (7):**
+    - `Hope-Bridge-Digital-/frontend/app/api/admin/products/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/paypal/create-order/route.ts`
+    - `Hope-Bridge-Digital-/frontend/components/AdminDashboard.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CartProvider.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ShopCatalog.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/server/catalog.ts`
+
+- **11:06:03 – 11:09:47** ⏱️ Active Coding Session (**4 min**)
+  - 📁 **Files Worked On (16):**
+    - `Hope-Bridge-Digital-/frontend/app/icon.svg`
+    - `Hope-Bridge-Digital-/frontend/app/apple-icon.png`
+    - `Hope-Bridge-Digital-/frontend/app/favicon.ico`
+    - `Hope-Bridge-Digital-/frontend/public/logo-192.png`
+    - `Hope-Bridge-Digital-/frontend/public/logo-512.png`
+    - `Hope-Bridge-Digital-/frontend/app/about/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/manifest.ts`
+    - `Hope-Bridge-Digital-/frontend/app/opengraph-image.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/layout.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/sitemap.ts`
+    - `Hope-Bridge-Digital-/frontend/components/Footer.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/site.ts`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+
+- **12:09:45 – 12:10:02** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (9):**
+    - `Hope-Bridge-Digital-/frontend/next.config.ts`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/NewsletterForm.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ProductBuy.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
+
+- **13:24:31 – 13:24:31** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/scripts/generate-pdf.js`
+
+- **14:21:33 – 14:25:19** ⏱️ Active Coding Session (**4 min**)
+  - 📁 **Files Worked On (2):**
+    - `Hope-Bridge-Digital-/frontend/package.json`
+    - `Hope-Bridge-Digital-/frontend/scripts/generate-pdf.js`
+
+- **14:35:58 – 14:45:52** ⏱️ Active Coding Session (**10 min**)
+  - 📁 **Files Worked On (13):**
+    - `Hope-Bridge-Digital-/frontend/app/privacy/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/terms/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/LegalPage.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/refunds/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/sitemap.ts`
+    - `Hope-Bridge-Digital-/frontend/components/CheckoutView.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Footer.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/server/email.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/admin/upload-file/route.ts`
+    - `Hope-Bridge-Digital-/frontend/components/AdminDashboard.tsx`
+    - `Hope-Bridge-Digital-/frontend/Hope-Bridge-Digital-Website-Documentation.pdf`
+    - `Hope-Bridge-Digital-Website-Documentation.pdf`
+    - `shop-downloads/HopeBridge Adjectives E-book - Distributive.zip`
+
+## 2026-12-09
+
+- **10:01:24 – 10:01:24** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (1):**
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
+
+## 2026-12-16
+
+- **11:14:53 – 11:16:43** ⏱️ Active Coding Session (**2 min**)
+  - 📁 **Files Worked On (16):**
+    - `Hope-Bridge-Digital-/frontend/app/api/free/route.ts`
+    - `Hope-Bridge-Digital-/frontend/components/FreeDownload.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/api/admin/overview/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/paypal/create-order/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/order/[ref]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/privacy/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/[slug]/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/shop/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/AdminDashboard.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/CartProvider.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ProductBuy.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ShopCatalog.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/server/email.ts`
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`
+
+- **11:36:40 – 11:52:44** ⏱️ Active Coding Session (**16 min**)
+  - 📁 **Files Worked On (2):**
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/components/ShopCatalog.tsx`
+
+- **12:12:19 – 12:19:23** ⏱️ Active Coding Session (**7 min**)
+  - 📁 **Files Worked On (19):**
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable-a4/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable-a4/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable-a4/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable-a4/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable-a4/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-printable/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-ebook/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-ebook/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-ebook/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-ebook/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/circle-it-ebook/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/lib/circleIt.ts`
+    - `Hope-Bridge-Digital-/frontend/lib/products.ts`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/ShopCatalog.tsx`
+
+- **12:46:41 – 13:17:04** ⏱️ Active Coding Session (**30 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-1-ebook/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-1-ebook/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-1-ebook/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-1-ebook/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-1-ebook/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-2-ebook/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-2-ebook/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-2-ebook/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-2-ebook/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-2-ebook/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-3-ebook/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-3-ebook/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-3-ebook/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-3-ebook/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-3-ebook/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-4-ebook/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-4-ebook/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-4-ebook/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-4-ebook/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-4-ebook/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-5-ebook/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-5-ebook/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-5-ebook/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-5-ebook/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-5-ebook/m4.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-6-ebook/cover.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-6-ebook/m1.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-6-ebook/m2.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-6-ebook/m3.jpg`
+    - `Hope-Bridge-Digital-/frontend/public/shop/odd-one-out-level-6-ebook/m4.jpg`
+
+- **14:15:56 – 14:38:57** ⏱️ Active Coding Session (**23 min**)
+  - 📁 **Files Worked On (8):**
+    - `Hope-Bridge-Digital-/frontend/components/ShopCatalog.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/Shop.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/server/email.ts`
+    - `Hope-Bridge-Digital-/frontend/components/AdminDashboard.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/FreeDownload.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/privacy/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/components/DownloadReviewPopup.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/order/[ref]/page.tsx`
+
+- **14:59:35 – 15:12:42** ⏱️ Active Coding Session (**13 min**)
+  - 📁 **Files Worked On (10):**
+    - `Hope-Bridge-Digital-/frontend/lib/reviews.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/reviews/route.ts`
+    - `Hope-Bridge-Digital-/frontend/app/api/admin/reviews/route.ts`
+    - `Hope-Bridge-Digital-/frontend/components/ReviewsSection.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/api/admin/overview/route.ts`
+    - `Hope-Bridge-Digital-/frontend/components/AdminDashboard.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/server/db.ts`
+    - `Hope-Bridge-Digital-/frontend/app/privacy/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/server/email.ts`
+
+- **16:18:57 – 16:19:03** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (2):**
+    - `Hope-Bridge-Digital-/frontend/components/ReviewsSection.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+
+- **17:05:59 – 17:58:08** ⏱️ Active Coding Session (**52 min**)
+  - 📁 **Files Worked On (5):**
+    - `Hope-Bridge-Digital-/frontend/components/ReviewsSection.tsx`
+    - `Hope-Bridge-Digital-/frontend/app/page.tsx`
+    - `Hope-Bridge-Digital-/frontend/lib/server/email.ts`
     - `.gitignore`
     - `README.md`
 
-- **10:15:58 – 10:50:50** ⏱️ Active Coding Session (**35 min**)
-  - 📁 **Files Worked On (26):**
-    - `frontend/components/Mockups.tsx`
-    - `frontend/public/angel-words/backpack.webp`
-    - `frontend/public/angel-words/belt.webp`
-    - `frontend/public/angel-words/cap.webp`
-    - `frontend/public/angel-words/ear.webp`
-    - `frontend/public/angel-words/eye.webp`
-    - `frontend/public/angel-words/foot.webp`
-    - `frontend/public/angel-words/hairbrush.webp`
-    - `frontend/public/angel-words/hand.webp`
-    - `frontend/public/angel-words/head.webp`
-    - `frontend/public/angel-words/jacket.webp`
-    - `frontend/public/angel-words/nose.webp`
-    - `frontend/public/angel-words/scarf.webp`
-    - `frontend/public/angel-words/shirt.webp`
-    - `frontend/public/angel-words/shoes.webp`
-    - `frontend/public/angel-words/socks.webp`
-    - `frontend/public/angel-words/sunglasses.webp`
-    - `frontend/public/angel-words/toothbrush.webp`
-    - `frontend/public/angel-words/trousers.webp`
-    - `frontend/public/angel-words/umbrella.webp`
-    - `frontend/public/angel-words/watch.webp`
-    - `frontend/public/angel-words/apple.webp`
-    - `frontend/public/angel-words/glove.webp`
-    - `frontend/public/angel-words/water.webp`
-    - `frontend/public/angel-words/winter-hat.webp`
-    - `frontend/components/HeroDeviceShowcase.tsx`
+- **18:22:47 – 18:22:53** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (15):**
+    - `shop-downloads/Circle-It-interactive.zip`
+    - `shop-downloads/Circle-It-print-A4.pdf`
+    - `shop-downloads/Circle-It-print-Letter.pdf`
+    - `shop-downloads/Odd-One-Out-Level-1-Colours.zip`
+    - `shop-downloads/Odd-One-Out-Level-2-Shapes-and-Sizes.zip`
+    - `shop-downloads/Odd-One-Out-Level-3-Groups.zip`
+    - `shop-downloads/Odd-One-Out-Level-4-Clever-Clues.zip`
+    - `shop-downloads/Odd-One-Out-Level-5-Count-It.zip`
+    - `shop-downloads/Odd-One-Out-Level-6-Think-Harder.zip`
+    - `shop-downloads/Odd-One-Out-Level-1-Colours-print-A4.pdf`
+    - `shop-downloads/Odd-One-Out-Level-2-Shapes-and-Sizes-print-A4.pdf`
+    - `shop-downloads/Odd-One-Out-Level-3-Groups-print-A4.pdf`
+    - `shop-downloads/Odd-One-Out-Level-4-Clever-Clues-print-A4.pdf`
+    - `shop-downloads/Odd-One-Out-Level-5-Count-It-print-A4.pdf`
+    - `shop-downloads/Odd-One-Out-Level-6-Think-Harder-print-A4.pdf`
+
+## 2026-12-17
+
+- **10:09:36 – 10:22:55** ⏱️ Active Coding Session (**13 min**)
+  - 📁 **Files Worked On (30):**
+    - `Hope-Bridge-Digital-/frontend/tabs.mjs`
+    - `Hope-Bridge-Digital-/frontend/prof/SingletonSocket`
+    - `Hope-Bridge-Digital-/frontend/prof/ChromeFeatureState`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/README`
+    - `Hope-Bridge-Digital-/frontend/prof/GPUPersistentCache/GPUCache/3GYZRVARUW7VONP65BNWEDRPUP42RYLO/cache.db`
+    - `Hope-Bridge-Digital-/frontend/prof/GPUPersistentCache/GPUCache/3GYZRVARUW7VONP65BNWEDRPUP42RYLO/cache.db-wal`
+    - `Hope-Bridge-Digital-/frontend/prof/GPUPersistentCache/GPUCache/3GYZRVARUW7VONP65BNWEDRPUP42RYLO/cache.journal`
+    - `Hope-Bridge-Digital-/frontend/prof/Last Version`
+    - `Hope-Bridge-Digital-/frontend/prof/Local State`
+    - `Hope-Bridge-Digital-/frontend/prof/Variations`
+    - `Hope-Bridge-Digital-/frontend/prof/VariationsSafeSeedV2`
+    - `Hope-Bridge-Digital-/frontend/prof/VariationsSeedV2`
+    - `Hope-Bridge-Digital-/frontend/prof/segmentation_platform/ukm_db`
+    - `Hope-Bridge-Digital-/frontend/prof/segmentation_platform/ukm_db-wal`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Sync Data/LevelDB/LOCK`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Sync Data/LevelDB/LOG`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Sync Data/LevelDB/MANIFEST-000001`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Affiliation Database`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Affiliation Database-journal`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/ClientCertificates/LOCK`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/ClientCertificates/LOG`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Code Cache/js/index`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Code Cache/js/index-dir/the-real-index`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Code Cache/wasm/index`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Code Cache/wasm/index-dir/the-real-index`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/History`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/ServerCertificate`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/ServerCertificate-journal`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/Sync Data/LevelDB/CURRENT`
+    - `Hope-Bridge-Digital-/frontend/prof/Default/declarative_performance_observer.db`
+
+- **10:31:19 – 10:31:45** ⏱️ Active Coding Session (**1 min**)
+  - 📁 **Files Worked On (2):**
+    - `Hope-Bridge-Digital-/frontend/components/PayPalCheckout.tsx`
+    - `Hope-Bridge-Digital-/frontend/next-env.d.ts`

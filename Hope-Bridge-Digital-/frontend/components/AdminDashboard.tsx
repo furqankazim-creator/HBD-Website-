@@ -2,11 +2,12 @@
 
 import { useCallback, useEffect, useMemo, useState, type FormEvent, type ReactNode } from "react";
 import {
-  ArrowUpRight, CheckCircle2, CircleAlert, Download, Inbox, LayoutDashboard, LogOut, Mail, Menu, Package, RefreshCw,
+  ArrowUpRight, ChartColumn, CheckCircle2, CircleAlert, Download, Inbox, LayoutDashboard, LogOut, Mail, Menu, Package, RefreshCw,
   FileText, ImagePlus, Plus, Search, Settings, ShoppingBag, Trash2, Upload, Users, X,
 } from "lucide-react";
 import { BUNDLE_PRICE, detailsOf, money, products as seed } from "@/lib/products";
 import { BlogManager } from "@/components/admin/BlogManager";
+import { VisitorsPanel } from "@/components/admin/VisitorsPanel";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Row = Record<string, any>;
@@ -23,6 +24,7 @@ const EMPTY: Data = { stats: { revenue: 0, paidOrders: 0, messages: 0, newMessag
 
 const NAV = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
+  { id: "visitors", label: "Visitors", icon: ChartColumn },
   { id: "messages", label: "Messages", icon: Inbox },
   { id: "orders", label: "Orders", icon: ShoppingBag },
   { id: "products", label: "Products", icon: Package },
@@ -266,6 +268,7 @@ export function AdminDashboard() {
           {tab === "messages" && <Messages rows={data.contacts} reload={load} flash={flash} />}
           {tab === "orders" && <Orders rows={data.orders} />}
           {tab === "products" && <Products prods={prods} reload={load} flash={flash} />}
+          {tab === "visitors" && <VisitorsPanel />}
           {tab === "blog" && <BlogManager flash={flash} />}
           {tab === "subscribers" && <Subscribers rows={data.subscribers} reload={load} flash={flash} />}
           {tab === "settings" && <SettingsTab status={status} />}
@@ -835,7 +838,7 @@ function Subscribers({ rows, reload, flash }: { rows: Row[]; reload: () => Promi
         <button onClick={() => csv("subscribers.csv", [["Email", "Source", "Joined"], ...list.map((x) => [x.email, x.source, fmt(x.createdAt)])])} className="ml-auto inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-lg border border-[#10201f]/20 bg-white px-3 text-sm font-bold"><Download size={15} /> Export CSV</button>
       </Toolbar>
       <div className={`${card} overflow-x-auto`}>
-        {!list.length ? <Empty icon={Users} title="No subscribers" text="People who join from the footer appear here." /> : (
+        {!list.length ? <Empty icon={Users} title="No subscribers" text="People who join from the footer or the email box on blog posts appear here." /> : (
           <table className="w-full min-w-[520px] text-left text-sm">
             <thead className="bg-[#fdf8ee] text-xs tracking-wide uppercase"><tr>{["Email", "Source", "Joined", ""].map((h) => <th key={h} className="px-4 py-3 font-extrabold">{h}</th>)}</tr></thead>
             <tbody>{list.map((x) => <tr key={x._id} className="border-t border-[#10201f]/10"><td className="px-4 py-3 font-bold">{x.email}</td><td className="px-4 py-3">{x.source}</td><td className="px-4 py-3">{fmt(x.createdAt)}</td><td className="px-4 py-3 text-right"><button aria-label={`Remove ${x.email}`} onClick={async () => { if (!confirm(`Remove ${x.email}?`)) return; await fetch(`/api/admin/subscribers?id=${x._id}`, { method: "DELETE" }); await reload(); flash("Removed"); }} className="cursor-pointer text-[#c2410c]"><Trash2 size={15} /></button></td></tr>)}</tbody>

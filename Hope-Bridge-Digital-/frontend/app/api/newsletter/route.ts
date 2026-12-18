@@ -10,7 +10,7 @@ export const POST = handler(async (req) => {
   if (str(b.website)) return ok();
   const r = await (await getDb()).collection("subscribers").updateOne(
     { email },
-    { $setOnInsert: { email, source: str(b.source, 40) || "site", createdAt: new Date() } },
+    { $setOnInsert: { email, source: str(b.source, 80) || "site", createdAt: new Date() } },
     { upsert: true },
   );
   if (r.upsertedCount) notifySubscriber(email); // only brand-new signups

@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, BookOpen, Clock, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, Clock, Mail, Sparkles } from "lucide-react";
 import { Container, cx } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
+import { NewsletterForm } from "@/components/NewsletterForm";
 import { BlogCard, BlogCoverArt, SymbolBoard } from "@/components/BlogCards";
 import type { BlogFigure } from "@/lib/blog";
 import { getPublishedBlogPost, getPublishedBlogPosts } from "@/lib/server/blog";
@@ -236,6 +237,21 @@ export default async function BlogPostPage({ params }: Props) {
                 ))}
               </div>
             </section>
+
+            <aside aria-labelledby="blog-signup" className="mt-14 rounded-[1.6rem] border-2 border-[#10201f] bg-[#fff6c9] p-6 shadow-[6px_6px_0_#10201f] md:p-8">
+              <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.16em] text-[#10201f]/70">
+                <Mail size={14} aria-hidden="true" /> Free for parents
+              </p>
+              <h2 id="blog-signup" className="mt-2 text-[clamp(1.5rem,2.6vw,2rem)] leading-tight text-[#10201f]">
+                Get new guides by email
+              </h2>
+              <p className="mt-2 max-w-[520px] font-semibold text-[#10201f]/75">
+                Simple ideas for home and school, new printables and app updates. No spam, and you can unsubscribe any time.
+              </p>
+              <div className="mt-5">
+                <NewsletterForm source={`blog:${post.slug}`} variant="light" label="Your email" />
+              </div>
+            </aside>
 
             <p className="mt-12 rounded-2xl border border-line bg-bg-alt p-5 text-sm font-semibold text-ink-soft">
               This guide is general information, not medical advice. Every child is different: for advice about your child, talk to a

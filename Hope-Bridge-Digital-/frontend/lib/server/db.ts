@@ -30,6 +30,8 @@ async function ensureIndexes(db: Db) {
     db.collection("orders").createIndex({ paypalOrderId: 1 }),
     db.collection("orders").createIndex({ createdAt: -1 }),
     db.collection("contacts").createIndex({ createdAt: -1 }),
+    // anonymous visit statistics are removed automatically after about 13 months
+    db.collection("visits").createIndex({ at: 1 }, { expireAfterSeconds: 60 * 60 * 24 * 395 }),
   ]).catch(() => {
     indexed = false;
   });

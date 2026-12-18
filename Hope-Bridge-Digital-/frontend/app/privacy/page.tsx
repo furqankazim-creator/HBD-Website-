@@ -26,6 +26,10 @@ export default function PrivacyPage() {
           "Your browser remembers your cart, your name and email at checkout, and your display settings (calm mode and theme). Clearing your browser data removes them.",
           "We don't use advertising or tracking cookies. A sign-in cookie is used only for our own staff.",
         ]],
+        ["Visit statistics", [
+          "To see which pages help families most, we count visits anonymously: the page opened, the site you came from, your approximate country and city, and your device type and browser.",
+          "This uses no cookies and we don't store your IP address. Visits on the same day are grouped by a one-way code that can't be turned back into who you are. Visit records are deleted after about 13 months.",
+        ]],
         ["Who helps us run the site", [
           "We use outside services to host the website, store its data, take payments (PayPal) and send email. They handle your information only as needed for that job. We don't sell your information.",
         ]],

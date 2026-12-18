@@ -3,6 +3,7 @@ import { Lilita_One, Nunito } from "next/font/google";
 import { Header } from "@/components/Header";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { ChromeGate } from "@/components/ChromeGate";
+import { VisitTracker } from "@/components/VisitTracker";
 import { CartProvider } from "@/components/CartProvider";
 import { Footer } from "@/components/Footer";
 import { MovieLoader } from "@/components/MovieLoader";
@@ -66,6 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <ChromeGate><Header /></ChromeGate>
           <main id="main">{children}</main>
           <ChromeGate><Footer /></ChromeGate>
+          <VisitTracker />
         </CartProvider>
       </body>
     </html>

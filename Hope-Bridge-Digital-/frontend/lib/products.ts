@@ -259,7 +259,7 @@ export const isTokenEconomy = (p: Pick<Product, "id">) => p.id.startsWith("token
 /** "Circle It!" has its own category in the shop. */
 export const isCircleIt = (p: Pick<Product, "id">) => /(^|-)circle-it(-|$)/.test(p.id); // also the Odd One Out + Circle It bundle
 
-export type ShopType = ProductType | "All" | "Free" | "Grammar" | "Circle It" | "Odd One Out" | "Daily Routines" | "Word Study";
+export type ShopType = ProductType | "All" | "Free" | "Grammar" | "Circle It" | "Odd One Out" | "Daily Routines" | "Word Study" | "Sentences";
 
 /** "Odd One Out!" has its own category in the shop. */
 export const isOddOneOut = (p: Pick<Product, "id">) => p.id.startsWith("odd-one-out");
@@ -269,6 +269,12 @@ export const isDailyRoutine = (p: Pick<Product, "id">) => p.id.startsWith("daily
 
 /** "Word Study" (ABC order, blends, plurals…) has its own category in the shop. */
 export { isWordStudy };
+
+/** "Sentences" (e-books, printables and their bundle) has its own category in the shop. */
+export const isSentences = (p: Pick<Product, "id">) => /^(grammar-)?sentences-/.test(p.id);
+
+/** Shop tabs that hold their own e-books, printables and bundles, each listed under its own heading. */
+export const OWN_CATEGORIES: ShopType[] = ["Circle It", "Odd One Out", "Daily Routines", "Word Study", "Sentences"];
 
 export type BundleFilter = "all" | "ebooks" | "printables";
 
@@ -281,11 +287,12 @@ export function matchesBundleFilter(p: Product, filter: BundleFilter) {
 }
 
 export function matchesShopType(p: Product, type: ShopType) {
-  if (type === "Grammar") return (p.type === "eBook" || p.type === "Printable") && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isTokenEconomy(p);
+  if (type === "Grammar") return (p.type === "eBook" || p.type === "Printable") && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isSentences(p) && !isTokenEconomy(p);
   if (type === "Circle It") return isCircleIt(p);
   if (type === "Odd One Out") return isOddOneOut(p);
   if (type === "Daily Routines") return isDailyRoutine(p);
   if (type === "Word Study") return isWordStudy(p);
+  if (type === "Sentences") return isSentences(p);
   if (type === "Free") return p.price === 0;
   if (p.type === "Bundle" || type === "Bundle") return p.type === type;
   if (type === "All") return !p.paper?.alt; // one paper size of each kit
@@ -333,7 +340,7 @@ export function detailsOf(p: Product): ProductDetail {
 }
 
 /** The grammar topics, in the order they appear in the shop. */
-export const GRAMMAR_TOPICS = ["Nouns", "Verbs", "Pronouns", "Adjectives", "Adverbs", "Prepositions", "Conjunctions", "Interjections", "Articles", "Punctuation", "Capitalization", "Apostrophe", "Singular & Plural", "Subject–Verb Agreement", "Sentences"];
+export const GRAMMAR_TOPICS = ["Nouns", "Verbs", "Pronouns", "Adjectives", "Adverbs", "Prepositions", "Conjunctions", "Interjections", "Articles", "Punctuation", "Capitalization", "Apostrophe", "Singular & Plural", "Subject–Verb Agreement"];
 
 /** The topic comes from the title ("Nouns: Common", "Verbs Complete Set"), so admin products named that way are sorted too. */
 export function topicOf(p: Product) {

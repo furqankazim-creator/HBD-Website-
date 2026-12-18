@@ -2,11 +2,11 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Loader2, Search } from "lucide-react";
-import { GRAMMAR_TOPICS, isCircleIt, isOddOneOut, isTokenEconomy, matchesBundleFilter, matchesShopType, topicOf, type BundleFilter, type Product, type ShopType } from "@/lib/products";
+import { GRAMMAR_TOPICS, isCircleIt, isDailyRoutine, isOddOneOut, isWordStudy, isTokenEconomy, matchesBundleFilter, matchesShopType, topicOf, type BundleFilter, type Product, type ShopType } from "@/lib/products";
 import { BundleFilters, BundleShowcase, ProductCard } from "./Shop";
 import { useCart } from "./CartProvider";
 
-const TYPES: ShopType[] = ["All", "Grammar", "Circle It", "Odd One Out", "Token Economy", "Bundle", "Free"];
+const TYPES: ShopType[] = ["All", "Grammar", "Circle It", "Odd One Out", "Daily Routines", "Word Study", "Token Economy", "Bundle", "Free"];
 const SORTS = [
   ["featured", "Featured"],
   ["low", "Price: low to high"],
@@ -17,14 +17,19 @@ const SORTS = [
 const isPuzzle = (p: Product) => isCircleIt(p) || isOddOneOut(p);
 const GROUPS: [title: string, has: (p: Product) => boolean][] = [
   ["Picture puzzle bundles", (p) => p.type === "Bundle" && isPuzzle(p)],
-  ["Grammar bundles", (p) => p.type === "Bundle" && !isPuzzle(p) && !isTokenEconomy(p)],
+  ["Daily Routines bundles", (p) => p.type === "Bundle" && isDailyRoutine(p)],
+  ["Word Study bundles", (p) => p.type === "Bundle" && isWordStudy(p)],
+  ["Grammar bundles", (p) => p.type === "Bundle" && !isPuzzle(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isTokenEconomy(p)],
   ["Token economy bundles", (p) => p.type === "Bundle" && isTokenEconomy(p)],
   ["Circle It e-books", (p) => p.type === "eBook" && isCircleIt(p)],
   ["Circle It printables", (p) => p.type === "Printable" && isCircleIt(p)],
   ["Odd One Out e-books", (p) => p.type === "eBook" && isOddOneOut(p)],
   ["Odd One Out printables", (p) => p.type === "Printable" && isOddOneOut(p)],
-  ["Grammar e-books", (p) => p.type === "eBook" && !isCircleIt(p) && !isOddOneOut(p)],
-  ["Grammar printables", (p) => p.type === "Printable" && !isTokenEconomy(p) && !isCircleIt(p) && !isOddOneOut(p)],
+  ["Daily Routines e-books", (p) => p.type === "eBook" && isDailyRoutine(p)],
+  ["Daily Routines printables", (p) => p.type === "Printable" && isDailyRoutine(p)],
+  ["Word Study e-books", (p) => p.type === "eBook" && isWordStudy(p)],
+  ["Grammar e-books", (p) => p.type === "eBook" && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p)],
+  ["Grammar printables", (p) => p.type === "Printable" && !isTokenEconomy(p) && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p)],
   ["Token economy kits", (p) => isTokenEconomy(p) && p.type !== "Bundle"],
 ];
 const INITIAL_PREVIEW = 8;
@@ -147,8 +152,8 @@ export function ShopCatalog() {
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Type">
             {TYPES.map((x) => (
-              <button key={x} type="button" aria-pressed={type === x} onClick={() => { setType(x); if (x === "Free" || x === "Token Economy" || x === "Circle It" || x === "Odd One Out") setTopic("All"); }} className={chip(type === x)}>
-                {x === "Free" ? "Free downloads" : x === "All" || x === "Grammar" || x === "Token Economy" || x === "Circle It" || x === "Odd One Out" ? x : x + "s"}
+              <button key={x} type="button" aria-pressed={type === x} onClick={() => { setType(x); if (x === "Free" || x === "Token Economy" || x === "Circle It" || x === "Odd One Out" || x === "Daily Routines" || x === "Word Study") setTopic("All"); }} className={chip(type === x)}>
+                {x === "Free" ? "Free downloads" : x === "All" || x === "Grammar" || x === "Token Economy" || x === "Circle It" || x === "Odd One Out" || x === "Daily Routines" || x === "Word Study" ? x : x + "s"}
               </button>
             ))}
           </div>
@@ -236,7 +241,7 @@ export function ShopCatalog() {
                         }}
                         className={chip(false)}
                       >
-                        {visibleCount >= rows.length ? `Show less ${title.toLowerCase()}` : `Show ${LOAD_MORE_COUNT} more ${title.toLowerCase()}`}
+                        {visibleCount >= rows.length ? `Show less ${title.toLowerCase()}` : `Show ${Math.min(LOAD_MORE_COUNT, rows.length - visibleCount)} more ${title.toLowerCase()}`}
                       </button>
                     </div>
                   )}

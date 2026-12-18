@@ -29,10 +29,13 @@ import { adverbEbookProducts } from "./adverbEbooks";
 import { tokenKits, tokenBundle } from "./tokenKits";
 import { circleItProducts } from "./circleIt";
 import { oddOneOutProducts } from "./oddOneOut";
+import { dailyRoutineBundleItems, dailyRoutineProducts, dailyRoutinesBundle } from "./dailyRoutines";
 import { puzzleBundles, puzzleBundleItems } from "./puzzleBundles";
 import { punctuationEbookProducts } from "./punctuationEbooks";
 import { grammarPunctuationProducts } from "./grammarPunctuationBooks";
 import { grammarNounProducts, nounEbookProducts } from "./grammarNounBooks";
+import { grammarSentenceProducts, sentenceEbookProducts } from "./sentenceBooks";
+import { isWordStudy, wordStudyBundle, wordStudyBundleItems, wordStudyProducts } from "./wordStudy";
 
 export type Platform = "direct" | "etsy" | "gumroad" | "payhip" | "tpt";
 export type ProductType = "eBook" | "Printable" | "Token Economy" | "Bundle";
@@ -158,6 +161,7 @@ function printableBundle(subjectId: string, subject: string, printables: Product
 const storefrontProducts: Product[] = [
   ...circleItProducts,
   ...oddOneOutProducts,
+  ...dailyRoutineProducts,
   ...grammarPronounProducts,
   ...grammarPrepositionProducts,
   ...grammarAdverbProducts,
@@ -171,6 +175,7 @@ const storefrontProducts: Product[] = [
   ...grammarSubjectVerbProducts,
   ...grammarPunctuationProducts,
   ...grammarNounProducts,
+  ...grammarSentenceProducts,
   ...adverbEbookProducts,
   ...conjunctionEbookProducts,
   ...prepositionEbookProducts,
@@ -184,11 +189,15 @@ const storefrontProducts: Product[] = [
   ...subjectVerbEbookProducts,
   ...nounEbookProducts,
   ...punctuationEbookProducts,
+  ...sentenceEbookProducts,
+  ...wordStudyProducts,
   ...adjectiveProducts,
   ...tokenKits,
   tokenBundle,
 ].map((p): Product => ({ ...p, price: p.type === "Bundle" ? BUNDLE_PRICE : FREE_BOOKS.test(p.id) ? 0 : 1 })).concat([
   ...puzzleBundles.map((p) => ({ ...p, price: bundlePriceOf(p.id) })),
+  { ...dailyRoutinesBundle, price: bundlePriceOf(dailyRoutinesBundle.id) },
+  { ...wordStudyBundle, price: bundlePriceOf(wordStudyBundle.id) },
   subjectBundle("prepositions-ebooks", "Prepositions", prepositionEbookProducts),
   subjectBundle("pronouns-ebooks", "Pronouns", pronounEbookProducts),
   subjectBundle("verbs-ebooks", "Verbs", verbEbookProducts),
@@ -200,6 +209,7 @@ const storefrontProducts: Product[] = [
   printableBundle("verbs", "Verbs", grammarVerbProducts),
   printableBundle("conjunctions", "Conjunctions", grammarConjunctionProducts),
   printableBundle("nouns", "Nouns", grammarNounProducts),
+  subjectBundle("sentences", "Sentences", sentenceEbookProducts, grammarSentenceProducts),
 ]);
 
 const comparedBundleItems: Record<string, string[]> = {
@@ -207,6 +217,9 @@ const comparedBundleItems: Record<string, string[]> = {
   "adjectives-complete-set": adjectiveProducts.filter((p) => p.type === "eBook").map((p) => p.id),
   "nouns-printables-complete-set": grammarNounProducts.map((p) => p.id),
   ...puzzleBundleItems,
+  ...dailyRoutineBundleItems,
+  ...wordStudyBundleItems,
+  "sentences-complete-set": [...sentenceEbookProducts, ...grammarSentenceProducts].map((p) => p.id),
 };
 
 export function withBundleSavings<T extends Product>(catalog: T[], available: (p: T) => boolean): T[] {
@@ -246,10 +259,16 @@ export const isTokenEconomy = (p: Pick<Product, "id">) => p.id.startsWith("token
 /** "Circle It!" has its own category in the shop. */
 export const isCircleIt = (p: Pick<Product, "id">) => /(^|-)circle-it(-|$)/.test(p.id); // also the Odd One Out + Circle It bundle
 
-export type ShopType = ProductType | "All" | "Free" | "Grammar" | "Circle It" | "Odd One Out";
+export type ShopType = ProductType | "All" | "Free" | "Grammar" | "Circle It" | "Odd One Out" | "Daily Routines" | "Word Study";
 
 /** "Odd One Out!" has its own category in the shop. */
 export const isOddOneOut = (p: Pick<Product, "id">) => p.id.startsWith("odd-one-out");
+
+/** "Daily Routines" (picture routine books) has its own category in the shop. */
+export const isDailyRoutine = (p: Pick<Product, "id">) => p.id.startsWith("daily-routines-");
+
+/** "Word Study" (ABC order, blends, plurals…) has its own category in the shop. */
+export { isWordStudy };
 
 export type BundleFilter = "all" | "ebooks" | "printables";
 
@@ -262,9 +281,11 @@ export function matchesBundleFilter(p: Product, filter: BundleFilter) {
 }
 
 export function matchesShopType(p: Product, type: ShopType) {
-  if (type === "Grammar") return (p.type === "eBook" || p.type === "Printable") && !isCircleIt(p) && !isOddOneOut(p) && !isTokenEconomy(p);
+  if (type === "Grammar") return (p.type === "eBook" || p.type === "Printable") && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isTokenEconomy(p);
   if (type === "Circle It") return isCircleIt(p);
   if (type === "Odd One Out") return isOddOneOut(p);
+  if (type === "Daily Routines") return isDailyRoutine(p);
+  if (type === "Word Study") return isWordStudy(p);
   if (type === "Free") return p.price === 0;
   if (p.type === "Bundle" || type === "Bundle") return p.type === type;
   if (type === "All") return !p.paper?.alt; // one paper size of each kit
@@ -312,7 +333,7 @@ export function detailsOf(p: Product): ProductDetail {
 }
 
 /** The grammar topics, in the order they appear in the shop. */
-export const GRAMMAR_TOPICS = ["Nouns", "Verbs", "Pronouns", "Adjectives", "Adverbs", "Prepositions", "Conjunctions", "Interjections", "Articles", "Punctuation", "Capitalization", "Apostrophe", "Singular & Plural", "Subject–Verb Agreement"];
+export const GRAMMAR_TOPICS = ["Nouns", "Verbs", "Pronouns", "Adjectives", "Adverbs", "Prepositions", "Conjunctions", "Interjections", "Articles", "Punctuation", "Capitalization", "Apostrophe", "Singular & Plural", "Subject–Verb Agreement", "Sentences"];
 
 /** The topic comes from the title ("Nouns: Common", "Verbs Complete Set"), so admin products named that way are sorted too. */
 export function topicOf(p: Product) {

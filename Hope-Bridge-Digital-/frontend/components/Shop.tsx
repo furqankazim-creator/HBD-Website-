@@ -7,7 +7,7 @@ import { matchesBundleFilter, matchesShopType, money, priceLabel, platforms, pla
 import { useCart, useLiveProduct } from "./CartProvider";
 import { newSeed, shuffled } from "@/lib/shuffle";
 
-const FILTERS: ShopType[] = ["All", "Grammar", "Circle It", "Odd One Out", "Token Economy", "Bundle", "Free"];
+const FILTERS: ShopType[] = ["All", "Grammar", "Circle It", "Odd One Out", "Daily Routines", "Word Study", "Token Economy", "Bundle", "Free"];
 const card = "border-2 border-[#10201f] text-[#10201f]";
 
 export function PlatformPill({ p, active, onClick }: { p: Platform; active?: boolean; onClick?: () => void }) {
@@ -335,9 +335,9 @@ export function Shop({ limit }: { limit?: number } = {}) {
   useEffect(() => setSeed(newSeed()), []);
   const filtered = shown.filter((p) => matchesShopType(p, f) && (f !== "Bundle" || matchesBundleFilter(p, bundleFilter)));
   const list = f === "Bundle" ? filtered : (f === "All" ? shuffled(filtered, seed) : filtered).slice(0, limit ?? 99);
-  // these two categories hold both kinds, so each kind gets its own heading
+  // these categories hold both kinds, so each kind gets its own heading
   const groups: [title: string, items: Product[]][] =
-    f === "Circle It" || f === "Odd One Out"
+    f === "Circle It" || f === "Odd One Out" || f === "Daily Routines" || f === "Word Study"
       ? [
           [`${f} bundles`, filtered.filter((p) => p.type === "Bundle")],
           [`${f} e-books`, filtered.filter((p) => p.type === "eBook").slice(0, limit ?? 99)],
@@ -374,7 +374,7 @@ export function Shop({ limit }: { limit?: number } = {}) {
             onClick={() => setF(x)}
             className={`cursor-pointer rounded-full border-2 border-[#10201f] px-4 py-1.5 text-sm font-extrabold transition ${f === x ? "bg-[#10201f] text-white shadow-[3px_3px_0_rgba(16,32,31,0.3)]" : "bg-white text-[#10201f] hover:-translate-y-0.5"}`}
           >
-            {x === "All" ? "All products" : x === "Free" ? "Free downloads" : x === "Grammar" || x === "Token Economy" || x === "Circle It" || x === "Odd One Out" ? x : x + "s"}
+            {x === "All" ? "All products" : x === "Free" ? "Free downloads" : x === "Grammar" || x === "Token Economy" || x === "Circle It" || x === "Odd One Out" || x === "Daily Routines" || x === "Word Study" ? x : x + "s"}
           </button>
         ))}
       </div>

@@ -107,7 +107,7 @@ export function BlogCard({ post, wide, featured, className, priority, sizes = "(
     return (
       <article className={cx("group relative isolate flex min-h-[400px] flex-col overflow-hidden rounded-[1.8rem] border-2 border-[#10201f] bg-white shadow-[5px_5px_0_#10201f] transition duration-300 hover:-translate-y-1 hover:shadow-[8px_8px_0_#10201f] motion-reduce:transition-none", className)}>
         <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden border-b-2 border-[#10201f] bg-white" style={post.cover.fill ? { background: post.cover.fill } : undefined}>
-          <Image src={post.cover.image} alt={post.cover.alt} fill priority={priority} sizes={sizes} className={cx(post.cover.fill ? "object-contain" : "object-cover", "object-center transition-transform duration-500 group-hover:scale-[1.02] motion-reduce:transition-none")} />
+          <Image src={post.cover.image} alt={post.cover.alt} fill priority={priority} sizes={sizes} style={post.cover.focus ? { objectPosition: post.cover.focus } : undefined} className={cx(post.cover.fill ? "object-contain" : "object-cover", "object-center transition-transform duration-500 group-hover:scale-[1.02] motion-reduce:transition-none")} />
         </div>
         <div className="relative z-10 flex flex-1 flex-col p-6 sm:p-7">
           <p className="text-[0.7rem] font-extrabold uppercase tracking-[0.18em] text-[#10201f]/65">{post.tag}</p>

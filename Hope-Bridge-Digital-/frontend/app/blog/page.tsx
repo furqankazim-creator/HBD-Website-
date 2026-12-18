@@ -6,10 +6,16 @@ import { getPublishedBlogPosts } from "@/lib/server/blog";
 import { BlogCard } from "@/components/BlogCards";
 import { site, siteUrl } from "@/lib/site";
 
+const blogTitle = "Parenting Guides: Autism, ADHD, Speech & Learning";
+const blogDescription =
+  "Practical guides for parents and teachers on autism, ADHD, speech delay, occupational therapy, behavior, sleep and learning at home.";
+
 export const metadata: Metadata = {
-  title: "Blog: autism, AAC and learning at home",
+  title: { absolute: blogTitle },
+  description: blogDescription,
   alternates: { canonical: "/blog" },
-  description: "Simple, practical guides for parents, teachers and therapists: AAC, token boards, visual supports and learning activities for autistic children.",
+  openGraph: { type: "website", siteName: site.name, locale: "en_US", url: "/blog", title: `${site.name} Blog`, description: blogDescription, images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: `${site.name} Blog` }] },
+  twitter: { card: "summary_large_image", title: `${site.name} Blog`, description: blogDescription, images: ["/opengraph-image"] },
 };
 
 export const dynamic = "force-dynamic";

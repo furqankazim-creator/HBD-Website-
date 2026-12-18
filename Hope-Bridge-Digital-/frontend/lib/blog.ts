@@ -4,12 +4,14 @@
 export type BlogFigure = { src?: string; symbols?: [string, string][]; alt: string; caption: string };
 export type BlogSection = { h2: string; paras?: string[]; list?: string[]; after?: string[]; figure?: BlogFigure };
 /** Card and header artwork: a picture from the matching product (or a picture-symbol board), a soft colour and 3D emoji. */
-export type BlogCover = { image?: string; alt: string; tint: string; tint2: string; emoji: string[]; symbols?: [string, string][]; fit?: "cover" | "contain"; /** Set for pictures with text near the edges: the card shows the whole picture on this colour instead of cropping it. */ fill?: string };
+export type BlogCover = { image?: string; alt: string; tint: string; tint2: string; emoji: string[]; symbols?: [string, string][]; fit?: "cover" | "contain"; /** Set for pictures with text near the edges: the card shows the whole picture on this colour instead of cropping it. */ fill?: string; /** Which part of the picture stays in view when the card crops it (CSS object-position), e.g. "50% 80%". */ focus?: string };
 export type BlogLink = { label: string; href: string };
 
 export type BlogPost = {
   slug: string;
   title: string;
+  /** Short title for Google results and the browser tab: 60 characters or less. The long title stays on the page. */
+  seoTitle?: string;
   /** Shown in Google results: keep it under 160 characters. */
   description: string;
   keyword: string;
@@ -30,6 +32,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "what-is-aac",
     title: "What Is AAC? A Simple Guide for Parents of Autistic Children",
+    seoTitle: "What Is AAC? A Parent's Guide for Autistic Children",
     description:
       "What AAC means, the main types (from picture boards to talking apps), the myth that AAC stops speech, and easy ways to start at home.",
     keyword: "what is AAC",
@@ -138,8 +141,9 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "how-to-use-a-token-board",
     title: "How to Use a Token Board with an Autistic Child: A Step-by-Step Guide",
+    seoTitle: "How to Use a Token Board with an Autistic Child",
     description:
-      "A practical guide to setting up a token board for an autistic child, choosing meaningful rewards, avoiding common mistakes and reducing support when it is no longer needed.",
+      "A step-by-step guide to using a token board with an autistic child: choosing rewards, avoiding common mistakes and fading support.",
     keyword: "token board for autistic child",
     keywords: ["token board for autistic child", "how to use a token board", "token economy autism", "token board at home", "first then board autism"],
     published: "2026-12-02",
@@ -238,10 +242,11 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "odd-one-out-for-kids",
     title: "Odd One Out Activities for Autistic Children: Flexible Puzzles for Home",
+    seoTitle: "Odd One Out Activities for Autistic Children",
     description:
-      "Use visual odd one out puzzles in a flexible, low-pressure way. See how to adapt examples, support different communication styles and make the activity enjoyable at home.",
-    keyword: "learning activities for autistic children",
-    keywords: ["learning activities for autistic children", "autism friendly activities at home", "odd one out puzzles", "visual learning activities", "categorization activities for kids"],
+      "Use odd one out puzzles in a flexible, low-pressure way at home, with examples by age and tips for different communication styles.",
+    keyword: "odd one out activities",
+    keywords: ["odd one out activities", "odd one out puzzles for kids", "learning activities for autistic children", "autism friendly activities at home", "visual learning activities", "categorization activities for kids"],
     published: "2026-11-24",
     updated: "2026-11-24",
     readMinutes: 6,
@@ -327,6 +332,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "how-to-help-a-toddler-talk",
     title: "How to Support an Autistic Toddler’s Communication Through Play",
+    seoTitle: "Autistic Toddler Communication: Play-Based Ideas",
     description: "Simple, low-pressure communication ideas for autistic toddlers, including play, daily routines, gestures, AAC and when to seek a speech-language evaluation.",
     keyword: "autism communication activities at home",
     keywords: ["autism communication activities at home", "communication activities for autistic toddlers", "autism speech and language support", "AAC for toddlers", "speech-language evaluation autism"],
@@ -350,6 +356,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "visual-schedule-for-autism",
     title: "Visual Schedules for Autistic Children: Make Routines Easier to Understand",
+    seoTitle: "Visual Schedules for Autism: A Simple Guide",
     description: "Learn how to create and use a simple visual schedule at home or school, support transitions, and adapt pictures or words to the child.",
     keyword: "visual schedule for autism",
     keywords: ["visual schedule autism", "autism routine chart", "visual supports for transitions", "first then board", "visual schedule at home"],
@@ -370,6 +377,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sensory-friendly-activities-for-kids",
     title: "Sensory-Friendly Activities for Autistic Children: Follow Their Lead",
+    seoTitle: "Sensory Activities for Autistic Children at Home",
     description: "Adaptable sensory play ideas for autistic children, with practical ways to respect preferences, make activities accessible and recognize when to pause.",
     keyword: "sensory activities for autistic children",
     keywords: ["sensory activities for autistic children", "sensory play autism at home", "indoor sensory activities autism", "sensory friendly play ideas", "autistic child sensory preferences"],
@@ -390,6 +398,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "autism-bedtime-routine",
     title: "A Calmer Bedtime Routine for an Autistic Child: A Practical Guide",
+    seoTitle: "Autism Bedtime Routine: A Calmer Night Guide",
     description: "Build a predictable bedtime routine around your child’s sensory needs, track sleep patterns and know when sleep concerns need medical advice.",
     keyword: "autism bedtime routine",
     keywords: ["autism sleep tips", "bedtime routine autistic child", "visual bedtime schedule", "autism sleep problems children", "sensory friendly bedtime"],
@@ -410,6 +419,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "picky-eating-autistic-child",
     title: "Picky Eating and Autism: Low-Pressure Ways to Support Mealtimes",
+    seoTitle: "Picky Eating and Autism: Low-Pressure Mealtimes",
     description: "Understand how sensory preferences can affect eating, make meals more predictable and know when selective eating deserves professional support.",
     keyword: "picky eating autism",
     keywords: ["autism picky eating", "sensory food aversion child", "autistic child limited foods", "low pressure feeding tips", "food selectivity autism"],
@@ -430,6 +440,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "aba-therapy-for-autism",
     title: "ABA Therapy for Autism: Services, Goals, Benefits and Questions to Ask",
+    seoTitle: "ABA Therapy for Autism: Goals and Questions to Ask",
     description: "A balanced parent guide to ABA therapy for autism: what services may involve, how goals are chosen, concerns to discuss and questions to ask a provider.",
     keyword: "ABA therapy for autism",
     keywords: ["ABA therapy for autism", "autism ABA services", "ABA therapy goals", "questions to ask ABA provider", "alternatives to ABA therapy"],
@@ -454,6 +465,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "autism-symptoms-in-adult-women",
     title: "Autism Symptoms in Adult Women: Traits, Masking and Assessment",
+    seoTitle: "Autism Symptoms in Adult Women: Traits and Masking",
     description: "Learn how autism may present in adult women, what masking can feel like, why signs may be missed and how to seek a professional assessment.",
     keyword: "autism symptoms in adult women",
     keywords: ["autism symptoms in adult women", "signs of autism in women", "autistic women masking", "late autism diagnosis women", "adult autism assessment women"],
@@ -477,6 +489,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "three-levels-of-autism",
     title: "What Are the Three Levels of Autism? Support Needs Explained",
+    seoTitle: "The Three Levels of Autism: Support Needs Explained",
     description: "A clear guide to autism support levels 1, 2 and 3, what the diagnostic labels mean and why a level cannot describe a whole person.",
     keyword: "what are the three levels of autism",
     keywords: ["three levels of autism", "autism levels 1 2 3", "what do autism levels mean", "level 1 autism support", "level 2 and level 3 autism"],
@@ -500,6 +513,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "early-signs-of-autism-in-toddlers",
     title: "Early Signs of Autism in Toddlers: What to Look For and What to Do Next",
+    seoTitle: "Early Signs of Autism in Toddlers: What to Look For",
     description: "Early signs of autism at 12, 18 and 24 months, how screening works, when to talk to your doctor and simple ways to support your toddler at home.",
     keyword: "early signs of autism in toddlers",
     keywords: ["early signs of autism in toddlers", "signs of autism in 2 year olds", "autism signs 18 months", "autism red flags toddler", "when to worry about autism", "M-CHAT autism screening"],
@@ -594,6 +608,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "autism-meltdown-vs-tantrum",
     title: "Autism Meltdown vs Tantrum: How to Tell the Difference and Help Your Child",
+    seoTitle: "Autism Meltdown vs Tantrum: How to Tell and Help",
     description: "What an autism meltdown is, how it differs from a tantrum, what to do during and after one, and how to spot triggers and prevent overload.",
     keyword: "autism meltdown vs tantrum",
     keywords: ["autism meltdown vs tantrum", "how to help a child during an autism meltdown", "autistic meltdown", "how to calm an autistic child", "autism shutdown", "sensory overload child"],
@@ -702,6 +717,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "what-is-stimming",
     title: "What Is Stimming? Why Autistic Children Stim and When to Help",
+    seoTitle: "What Is Stimming? Why Autistic Children Stim",
     description: "What stimming is, common examples, why autistic children stim, why most stimming should be left alone, and what to do when a stim causes harm.",
     keyword: "what is stimming",
     keywords: ["what is stimming", "stimming autism", "autistic stimming examples", "hand flapping autism", "should I stop my child stimming", "self-stimulatory behavior"],
@@ -789,6 +805,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "signs-of-adhd-in-children",
     title: "Signs of ADHD in Children: What Parents Should Know",
+    seoTitle: "Signs of ADHD in Children: A Parent's Guide",
     description: "The signs of ADHD in children by type, how ADHD differs from typical childhood energy, how it is diagnosed and practical ways to help at home and school.",
     keyword: "signs of ADHD in children",
     keywords: ["signs of ADHD in children", "ADHD symptoms in kids", "inattentive ADHD in girls", "how is ADHD diagnosed in children", "ADHD and autism", "how to help a child with ADHD at home"],
@@ -897,6 +914,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "potty-training-autistic-child",
     title: "Potty Training an Autistic Child: A Step-by-Step Visual Guide",
+    seoTitle: "Potty Training an Autistic Child: Step-by-Step",
     description: "Readiness signs, a picture-based toilet routine, sensory tips, rewards and what to do about setbacks when potty training an autistic child.",
     keyword: "potty training autistic child",
     keywords: ["potty training autistic child", "toilet training autism", "autism potty training visual schedule", "toilet training sensory issues", "autistic child won't poop on toilet", "potty training nonverbal child"],
@@ -997,6 +1015,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "what-is-an-iep",
     title: "What Is an IEP? A Parent’s Guide to Special Education Support",
+    seoTitle: "What Is an IEP? A Parent's Guide to Special Ed",
     description: "What an IEP is, who qualifies, how to request an evaluation, what goes into the plan, how it differs from a 504 plan and how to prepare for the meeting.",
     keyword: "what is an IEP",
     keywords: ["what is an IEP", "IEP for autism", "how to get an IEP", "IEP vs 504 plan", "IEP meeting tips for parents", "special education evaluation"],
@@ -1096,6 +1115,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "signs-of-dyslexia-in-children",
     title: "Early Signs of Dyslexia in Children and How to Help at Home",
+    seoTitle: "Early Signs of Dyslexia in Children and How to Help",
     description: "Early signs of dyslexia in preschool and school-age children, common myths, how dyslexia is assessed and proven ways to support reading at home.",
     keyword: "signs of dyslexia in children",
     keywords: ["signs of dyslexia in children", "early signs of dyslexia", "dyslexia in kindergarten", "how to help a child with dyslexia at home", "dyslexia test for kids", "letter reversals dyslexia"],
@@ -1201,6 +1221,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "impulsive-behavior-in-children",
     title: "Impulsive Behavior in Children: Causes, Signs and Calm Ways to Respond",
+    seoTitle: "Impulsive Behavior in Children: Causes and Help",
     description: "What impulsive behavior in children looks like, what is typical by age, common causes such as ADHD and autism, and calm ways to respond and teach self-control.",
     keyword: "impulsive behavior in children",
     keywords: ["impulsive behavior in children", "impulsive child", "how to help an impulsive child", "impulsive behavior in toddlers", "impulse control problems in children", "impulsivity ADHD autism"],
@@ -1307,6 +1328,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "impulse-control-activities-for-kids",
     title: "Impulse Control Activities for Kids: 14 Fun Games That Teach Self-Control",
+    seoTitle: "Impulse Control Activities for Kids: 14 Fun Games",
     description: "Fun impulse control activities and self-control games for kids, from freeze dance to waiting challenges, with tips to adapt them for ADHD and autism.",
     keyword: "impulse control activities for kids",
     keywords: ["impulse control activities for kids", "self-control games for kids", "impulse control games", "activities to teach waiting", "self-regulation activities for kids", "impulse control activities for ADHD"],
@@ -1402,6 +1424,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "how-to-improve-attention-span-in-kids",
     title: "How to Improve Attention Span in Kids: 15 Practical Ways to Build Focus",
+    seoTitle: "How to Improve Attention Span in Kids: 15 Ways",
     description: "Simple, practical ways to improve your child’s attention span and concentration at home and school, with focus games, routines and tips for ADHD and autism.",
     keyword: "how to improve attention span in kids",
     keywords: ["how to improve attention span in kids", "how to increase concentration in a child", "how to help a child focus", "focus activities for kids", "concentration games for kids", "attention span activities"],
@@ -1513,6 +1536,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "attention-span-by-age",
     title: "Attention Span by Age: How Long Should a Child Be Able to Focus?",
+    seoTitle: "Attention Span by Age: How Long Can a Child Focus?",
     description: "A simple guide to normal attention span by age from toddlers to teens, what affects focus, the goldfish myth, and signs it may be time to ask for help.",
     keyword: "attention span by age",
     keywords: ["attention span by age", "normal attention span for a 3 year old", "attention span of a 5 year old", "average attention span of a child", "child attention span chart", "short attention span in a child"],
@@ -1610,6 +1634,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "occupational-therapy-for-kids",
     title: "Occupational Therapy for Kids: What It Is, Signs Your Child May Benefit and What to Expect",
+    seoTitle: "Occupational Therapy for Kids: Signs and What to Expect",
     description: "What pediatric occupational therapy is, the skills it helps with, signs a child may benefit, what happens in sessions and how to get an OT evaluation.",
     keyword: "occupational therapy for kids",
     keywords: ["occupational therapy for kids", "pediatric occupational therapy", "what is occupational therapy for children", "signs your child needs occupational therapy", "occupational therapy for autism", "OT evaluation for child"],
@@ -1721,6 +1746,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "occupational-therapy-activities-at-home",
     title: "Occupational Therapy Activities at Home: 25 Easy Ideas for Fine Motor, Sensory and Daily Skills",
+    seoTitle: "Occupational Therapy Activities at Home: 25 Ideas",
     description: "Easy occupational therapy activities you can do at home with everyday items: fine motor, hand strength, gross motor, sensory and self-care ideas for kids.",
     keyword: "occupational therapy activities at home",
     keywords: ["occupational therapy activities at home", "fine motor activities for kids", "OT activities for kids", "hand strengthening activities for kids", "heavy work activities for kids", "occupational therapy activities for autism"],
@@ -1829,6 +1855,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "speech-delay-in-toddlers",
     title: "Speech Delay in Toddlers: Signs, Causes and When to Get Help",
+    seoTitle: "Speech Delay in Toddlers: Signs, Causes, Next Steps",
     description: "Speech and language milestones from 12 months to 5 years, signs of speech delay, common causes, late talkers and when to ask for a speech therapy evaluation.",
     keyword: "speech delay in toddlers",
     keywords: ["speech delay in toddlers", "signs of speech delay", "2 year old not talking", "late talker", "speech and language milestones", "when to see a speech therapist"],
@@ -1942,6 +1969,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "speech-therapy-activities-at-home",
     title: "Speech Therapy Activities at Home: 20 Fun Ideas to Get Your Child Talking",
+    seoTitle: "Speech Therapy Activities at Home: 20 Fun Ideas",
     description: "Fun, easy speech therapy activities at home for toddlers and kids: language games, everyday routines, book ideas and speech sound practice that really work.",
     keyword: "speech therapy activities at home",
     keywords: ["speech therapy activities at home", "speech therapy for toddlers at home", "how to help my child talk", "language activities for toddlers", "articulation activities at home", "speech therapy games for kids"],
@@ -2040,6 +2068,880 @@ export const blogPosts: BlogPost[] = [
       { label: "ASHA: Activities to encourage speech and language development", href: "https://www.asha.org/public/speech/development/activities-to-encourage-speech-and-language-development/" },
       { label: "ASHA: Speech sound disorders", href: "https://www.asha.org/public/speech/disorders/speech-sound-disorders/" },
       { label: "CDC: Developmental milestones", href: "https://www.cdc.gov/act-early/milestones/" },
+    ],
+  },
+  {
+    slug: "emotional-regulation-activities-for-kids",
+    title: "Emotional Regulation for Kids: 15 Activities to Manage Big Feelings",
+    seoTitle: "Emotional Regulation Activities for Kids: 15 Ideas",
+    description: "Fun emotional regulation activities for kids: naming feelings, calming breathing games, a calm-down corner and problem-solving, with tips for autism and ADHD.",
+    keyword: "emotional regulation activities for kids",
+    keywords: ["emotional regulation activities for kids", "self-regulation activities for kids", "how to help a child manage emotions", "calm down strategies for kids", "feelings activities for kids", "calm down corner"],
+    published: "2026-12-11", updated: "2026-12-11", readMinutes: 9, tag: "Emotional regulation",
+    cover: { image: "/blog/emotional-regulation.webp", alt: "A person holding a smiling mask in front of a sad face, surrounded by masks showing different emotions", tint: "#4a2433", tint2: "#7a3a4c", emoji: ["1f321", "1f60a"] },
+    intro: [
+      "Tears because the sandwich was cut the wrong way. A slammed door after losing a game. A child who goes silent and hides when the classroom gets loud. Big feelings are part of childhood, but some children find it much harder than others to calm their bodies and minds once those feelings arrive.",
+      "Emotional regulation is the skill of noticing feelings and managing them in a healthy way. It is not about stopping feelings, but about riding the wave. This guide explains how the skill develops, then shares 15 practical activities you can use at home or school, with tips for autistic children and children with ADHD.",
+    ],
+    sections: [
+      {
+        h2: "What is emotional regulation?",
+        paras: [
+          "Emotional regulation means noticing what you feel, understanding it, and choosing what to do with it, such as taking a breath, asking for help or moving away from something overwhelming. Adults do this all day without thinking. Children are still learning.",
+          "Young children first learn regulation through co-regulation: a calm adult who stays close, names the feeling and helps the child’s body settle. Over many years, children slowly take over these skills themselves. That is why staying calm yourself is the most powerful regulation tool you have.",
+        ],
+      },
+      {
+        h2: "Step 1: Name the feeling",
+        list: [
+          "1. Feelings chart: put a chart with faces for happy, sad, angry, worried, excited and calm on the fridge. Check in once or twice a day: “Point to how you feel.”",
+          "2. Feelings thermometer: draw a thermometer from blue (calm) to red (exploding). Ask, “How hot is your feeling right now?” This helps children notice feelings before they peak.",
+          "3. Emotion charades: take turns acting out a feeling with your face and body while others guess.",
+          "4. Feelings in stories: when reading together, pause and ask, “How do you think she feels? How can you tell?”",
+          "5. Body check: ask, “Where do you feel it in your body?” Hot face, tight fists, a fast heart or a funny tummy are clues to big feelings.",
+        ],
+      },
+      {
+        h2: "Step 2: Calm the body",
+        list: [
+          "6. Smell the flower, blow out the candle: breathe in slowly through the nose, then out slowly through the mouth. Repeat three times.",
+          "7. Balloon breathing: put hands on the belly and breathe in to fill the balloon, then let the air out slowly.",
+          "8. Five-finger breathing: trace up and down the fingers of one hand, breathing in on the way up and out on the way down.",
+          "9. Heavy work: wall push-ups, carrying something heavy or squeezing playdough help many children feel calmer and more organized.",
+          "10. Squeeze and release: squeeze fists, shoulders or toes tightly for five seconds, then let go and notice the difference.",
+        ],
+      },
+      {
+        h2: "Step 3: Create a calm space",
+        list: [
+          "11. Calm-down corner: a cozy spot with cushions, a blanket, soft toys, a feelings chart and a few calming items. It is a place to feel better, never a punishment.",
+          "12. Calm box: a box with sensory tools your child likes, such as a fidget, a stress ball, headphones, a favorite book or a picture card of breathing steps.",
+        ],
+      },
+      {
+        h2: "Step 4: Solve the problem",
+        list: [
+          "13. Size of the problem: talk about whether a problem is small (a broken crayon), medium (a lost toy) or big (someone is hurt), and whether the reaction matches it. Use this only when your child is calm.",
+          "14. Choice cards: make picture cards of things your child can do when upset: take a break, breathe, ask for help, hug, squeeze a pillow. Let them choose.",
+          "15. Replay and repair: later, when everyone is calm, talk through what happened: “You felt angry when your tower fell. Next time, what could help?”",
+        ],
+      },
+      {
+        h2: "What to do in the middle of a meltdown",
+        paras: [
+          "When a child is overwhelmed, the thinking part of the brain is not ready for lessons. Keep everyone safe, use very few words, lower noise and demands, and stay nearby. Teach the skills above when your child is calm, so they are ready to use them next time. For autistic children, overwhelm may be a meltdown or shutdown caused by overload rather than a tantrum; see our guide to autism meltdowns.",
+        ],
+      },
+      {
+        h2: "Tips for autistic children and children with ADHD",
+        list: [
+          "Use visuals: feelings charts, choice cards and breathing pictures are easier to use than words when upset.",
+          "Notice sensory triggers such as noise, crowds, clothing or hunger, and reduce them where you can.",
+          "Accept your child’s own regulation strategies, such as rocking, flapping or humming, when they are safe.",
+          "Practice skills when calm, many times, so they become automatic.",
+          "Expect progress to be slow and uneven. Regulation is harder when tired, ill or stressed, for every child.",
+        ],
+      },
+      {
+        h2: "When to ask for help",
+        paras: [
+          "Talk to your child’s doctor if outbursts are very frequent or intense, put anyone at risk, last much longer than you would expect, or come with ongoing worry, sadness or sleep problems. A psychologist, occupational therapist or counselor can help with strategies that fit your child.",
+        ],
+      },
+    ],
+    faqs: [
+      ["What is emotional regulation in children?", "It is a child’s growing ability to notice their feelings and manage them in healthy ways, such as breathing, taking a break or asking for help, instead of being completely overwhelmed by them."],
+      ["At what age do children learn to regulate emotions?", "It develops gradually through childhood. Toddlers rely mostly on adults to calm them. Between about 3 and 7, children start using simple strategies, and the skills keep developing into adulthood."],
+      ["What are good calm-down strategies for kids?", "Slow breathing games, heavy work, squeezing playdough, a calm-down corner, a calm box with sensory tools and picture choice cards all help children calm down."],
+      ["Is a calm-down corner the same as time-out?", "No. A calm-down corner is a comforting space a child can choose to help them feel better. It should never be used as a punishment."],
+      ["How do I help an autistic child regulate emotions?", "Use visual supports, reduce sensory triggers, accept safe self-regulation like stimming, and practice calming strategies when your child is calm."],
+    ],
+    products: [
+      { label: "Visual supports and printables for home", href: "/shop" },
+      { label: "Bloom Focus: attention and self-regulation games", href: "/apps/bloom-focus" },
+    ],
+    sources: [
+      { label: "Harvard Center on the Developing Child: Executive function and self-regulation", href: "https://developingchild.harvard.edu/science/key-concepts/executive-function/" },
+      { label: "CDC: Developmental milestones", href: "https://www.cdc.gov/act-early/milestones/" },
+    ],
+  },
+  {
+    slug: "sensory-processing-disorder-in-children",
+    title: "Sensory Processing Disorder in Children: Signs, Types and How to Help",
+    seoTitle: "Sensory Processing Disorder in Children: Signs & Help",
+    description: "What sensory processing issues look like in children, over- and under-responsiveness, sensory seeking, links with autism and ADHD, and practical ways to help.",
+    keyword: "sensory processing disorder",
+    keywords: ["sensory processing disorder", "sensory processing disorder in children", "signs of sensory processing issues", "sensory seeking child", "sensory overload in kids", "sensory diet"],
+    published: "2026-12-08", updated: "2026-12-08", readMinutes: 9, tag: "Sensory processing",
+    cover: { image: "/blog/sensory-processing.jpg", alt: "A head with a brain surrounded by the senses: sight, hearing, smell, taste and touch", tint: "#e6e4f5", tint2: "#c9c5ea", emoji: ["1f9e0", "1f4a7"] },
+    intro: [
+      "Your child screams when you brush their hair, refuses socks with seams, and covers their ears at the hand dryer. Or they crash into furniture, chew their sleeves and never seem to sit still. These can be signs that a child processes sensory information differently.",
+      "This guide explains what sensory processing issues are, the main patterns to look for, how they relate to autism and ADHD, and practical ways to help your child feel more comfortable at home and school.",
+    ],
+    sections: [
+      {
+        h2: "What is sensory processing?",
+        paras: [
+          "Sensory processing is how the brain takes in and responds to information from the senses: sight, sound, touch, taste and smell, plus three “hidden” senses. These are the vestibular sense (balance and movement), proprioception (where the body is and how much force to use) and interoception (inner body signals like hunger, thirst and needing the toilet).",
+          "When sensory processing works smoothly, children barely notice it. When it does not, everyday experiences can feel too much, too little, or confusing, and children react in ways that make sense to them but can puzzle adults.",
+        ],
+      },
+      {
+        h2: "Is sensory processing disorder a real diagnosis?",
+        paras: [
+          "“Sensory processing disorder” (SPD) is a widely used term, but it is not listed as a separate diagnosis in the DSM-5, the main manual used to diagnose developmental conditions. Professionals agree that sensory processing differences are real and common, especially in autistic children and children with ADHD, but they debate whether SPD should be its own diagnosis.",
+          "For parents, the label matters less than the help. An occupational therapist can assess your child’s sensory responses and suggest support, whatever term is used.",
+        ],
+      },
+      {
+        h2: "The three main patterns",
+        list: [
+          "Over-responsive (sensory avoiding): sensations feel too strong. The child may hate loud noises, tags, messy hands, hair washing or crowds, and may avoid them or react with distress.",
+          "Under-responsive: sensations do not register strongly. The child may not notice their name being called, being messy, getting hurt, or feeling hungry or cold, and may seem slow to respond.",
+          "Sensory seeking: the child craves more input. They may crash, spin, jump, chew, touch everything or make lots of noise to get the input their body needs.",
+        ],
+        after: [
+          "Many children show a mix, for example avoiding sounds but seeking movement. Patterns can also change with tiredness, stress and environment.",
+        ],
+      },
+      {
+        h2: "Common signs by sense",
+        list: [
+          "Touch: dislikes tags, seams, certain fabrics, hair brushing, nail cutting or messy play; or touches everything constantly.",
+          "Sound: covers ears at everyday noises, is upset by hand dryers or vacuum cleaners; or makes loud noises and seems not to hear.",
+          "Sight: bothered by bright lights or busy rooms; or stares at lights and spinning objects.",
+          "Taste and smell: very limited foods due to texture or smell; or licks and chews non-food items.",
+          "Movement and balance: fearful of swings, slides or having feet off the ground; or spins and climbs without getting dizzy.",
+          "Body awareness: clumsy, bumps into things, uses too much force; or seeks tight hugs, crashing and heavy pressure.",
+          "Inner signals: does not notice hunger, thirst or needing the toilet until it is urgent.",
+        ],
+      },
+      {
+        h2: "Sensory processing, autism and ADHD",
+        paras: [
+          "Sensory differences are so common in autism that they are part of the diagnostic criteria. Many children with ADHD also have sensory differences, and they can also occur in children with anxiety, developmental delays or no other diagnosis. If you notice sensory signs together with differences in communication, social interaction or attention, mention them all to your child’s doctor.",
+        ],
+      },
+      {
+        h2: "How to help at home",
+        list: [
+          "Become a sensory detective: notice what your child avoids, seeks and what calms them, and when problems happen.",
+          "Adapt the environment: tagless clothes, softer lighting, noise-reducing headphones, a quiet corner.",
+          "Prepare for hard moments: warn before haircuts or loud places, give a job, bring comfort items.",
+          "Offer safe ways to seek input: a trampoline, swing, crash cushion, chewy necklace or heavy work like carrying shopping.",
+          "Never force a sensation: let your child explore new textures and foods at their own pace, using tools if they prefer.",
+          "Build in calming input before demanding tasks, such as wall push-ups before homework.",
+        ],
+      },
+      {
+        h2: "What is a sensory diet?",
+        paras: [
+          "Occupational therapists sometimes create a “sensory diet”: a personalized plan of sensory activities spread through the day to help a child stay calm, alert and ready to learn. It might include jumping before school, chewing gum during class and a deep-pressure hug at bedtime. Research on specific sensory therapies is still developing, so ask your therapist how they will set goals and measure whether a plan is helping your child.",
+        ],
+      },
+      {
+        h2: "When to get an evaluation",
+        paras: [
+          "Ask your child’s doctor about an occupational therapy evaluation if sensory reactions are intense, frequent, or getting in the way of eating, sleeping, dressing, learning, play or family life. The doctor can also check for other causes, such as hearing or vision problems, and consider autism or ADHD if other signs are present.",
+        ],
+      },
+    ],
+    faqs: [
+      ["What are the signs of sensory processing disorder?", "Strong reactions to touch, sounds, lights, textures or movement; or the opposite, seeking lots of input by crashing, spinning or chewing; plus difficulty noticing body signals like hunger or needing the toilet."],
+      ["Is sensory processing disorder a form of autism?", "No, but sensory differences are very common in autistic people and are part of the autism diagnostic criteria. Children can also have sensory differences without being autistic."],
+      ["Can a child outgrow sensory processing issues?", "Many children become more comfortable as they grow and learn strategies, and support from an occupational therapist can help. Some sensory preferences continue into adulthood."],
+      ["What is a sensory seeking child?", "A child who craves extra sensory input, such as jumping, crashing, spinning, chewing or touching everything. Giving safe ways to get that input often helps them feel calmer."],
+      ["Who diagnoses sensory processing problems?", "An occupational therapist can assess sensory processing. A doctor or psychologist may also assess for related conditions such as autism or ADHD."],
+    ],
+    products: [
+      { label: "Hands-on and sensory-friendly learning resources", href: "/shop" },
+      { label: "Nexia Bridge: one shared plan for parents and therapists", href: "/apps/nexia-bridge" },
+    ],
+    sources: [
+      { label: "AOTA: What is occupational therapy?", href: "https://www.aota.org/about/what-is-ot" },
+      { label: "ASHA: Autism spectrum disorder (sensory considerations)", href: "https://www.asha.org/practice-portal/clinical-topics/autism/" },
+    ],
+  },
+  {
+    slug: "social-skills-activities-for-kids",
+    title: "Social Skills Activities for Kids: 15 Games for Sharing, Turn-Taking and Friendship",
+    seoTitle: "Social Skills Activities for Kids: 15 Fun Games",
+    description: "Fun social skills activities and games for kids, from turn-taking and conversation games to role play, with respectful tips for autistic children.",
+    keyword: "social skills activities for kids",
+    keywords: ["social skills activities for kids", "social skills games", "how to teach social skills to children", "turn taking games for kids", "friendship skills for kids", "social skills for autistic children"],
+    published: "2026-12-04", updated: "2026-12-04", readMinutes: 9, tag: "Social skills",
+    cover: { image: "/blog/social-skills.jpg", alt: "A group of people chatting and connecting with each other", tint: "#dde3e8", tint2: "#bfcad3", emoji: ["1f91d", "1f917"] },
+    intro: [
+      "Waiting for a turn, joining a game, saying sorry, starting a conversation: social skills can look effortless in some children and feel like a foreign language to others. The good news is that many social skills can be practiced, and the most effective practice is through play.",
+      "This guide shares 15 social skills activities and games for home and school, grouped by skill, plus respectful tips for autistic children, whose social style may be different but is just as valid.",
+    ],
+    sections: [
+      {
+        h2: "What are social skills?",
+        paras: [
+          "Social skills are the ways we interact with others: taking turns, sharing, listening, starting and ending conversations, reading facial expressions, solving disagreements and understanding other people’s points of view. Children learn them slowly, through thousands of everyday interactions with family and friends.",
+        ],
+      },
+      {
+        h2: "Turn-taking and sharing games",
+        list: [
+          "1. Roll the ball: sit in a circle and roll a ball to someone while saying their name. Great for young children.",
+          "2. Simple board games: games with dice and short turns teach waiting, following rules and coping with losing.",
+          "3. Build together: take turns adding one block to a shared tower or one piece to a shared drawing.",
+          "4. My turn, your turn: use a turn card or a toy microphone that shows whose turn it is to talk or play.",
+        ],
+      },
+      {
+        h2: "Conversation games",
+        list: [
+          "5. Conversation ball: each person who catches the ball answers a question, then asks one before throwing it on.",
+          "6. Interview game: children take turns being a reporter, asking a friend three questions about their favorite things.",
+          "7. Topic train: everyone adds one sentence about the same topic. If someone changes topic, the train “derails” and you start again.",
+          "8. Two truths and a wish: older children share two true things and one wish; others ask questions to guess which is the wish.",
+        ],
+      },
+      {
+        h2: "Understanding feelings and faces",
+        list: [
+          "9. Emotion charades: act out a feeling for others to guess.",
+          "10. Mirror faces: make a face and let your child copy it, then name the feeling together.",
+          "11. Detective stories: while reading, ask how a character feels and what clues show it.",
+        ],
+      },
+      {
+        h2: "Role play and problem-solving",
+        list: [
+          "12. Puppet role play: use puppets or toys to act out situations such as asking to join a game, losing, or someone taking a toy.",
+          "13. What would you do?: describe a situation (“A friend is sad at lunch”) and brainstorm kind responses.",
+          "14. Social stories: short, simple picture stories that explain a social situation and what usually happens in it.",
+          "15. Practice playdates: short, structured playdates with one friend and a planned activity are easier than large groups.",
+        ],
+      },
+      {
+        h2: "Tips for making it work",
+        list: [
+          "Keep games short and fun, and stop before frustration sets in.",
+          "Model the skill first and narrate it: “I’m waiting for my turn. Now it’s my turn!”",
+          "Praise specific skills: “You asked Sam a question about his dog. That was a great way to chat!”",
+          "Practice in real life, too: greetings at the shop, taking turns at the park, sharing at dinner.",
+          "Use your child’s interests as conversation topics, especially for children with strong interests.",
+        ],
+      },
+      {
+        h2: "A respectful approach for autistic children",
+        paras: [
+          "Autistic children often communicate and connect differently, not less. Many prefer deep conversations about shared interests, honest and direct communication, or parallel play next to a friend. These are real ways of connecting. Research on the “double empathy problem” suggests misunderstandings between autistic and non-autistic people go both ways.",
+          "Focus on skills your child wants and finds useful, such as how to join a game or ask for help, rather than forcing eye contact or hiding harmless autistic traits. Friendships with other autistic or neurodivergent children can be especially comfortable and meaningful.",
+        ],
+      },
+      {
+        h2: "When to ask for help",
+        paras: [
+          "Talk to your child’s doctor, teacher or a speech-language therapist if your child seems lonely or upset about friendships, has great difficulty taking part in play, or if social differences come with other concerns about communication, development or behavior.",
+        ],
+      },
+    ],
+    faqs: [
+      ["What are some social skills activities for kids?", "Turn-taking board games, conversation ball, the interview game, emotion charades, puppet role play, social stories and short structured playdates."],
+      ["How can I teach my child social skills?", "Model skills in everyday life, practice through short games, praise specific skills you see, and give real-life chances to use them, such as playdates and greetings."],
+      ["At what age do children learn to share?", "Toddlers are still learning, and sharing is hard for them. Most children share more willingly between about 3 and 5, with lots of practice and adult support."],
+      ["How do I help an autistic child make friends?", "Build on shared interests, offer structured activities with one friend at a time, teach skills your child wants to learn, and value the ways your child likes to connect."],
+      ["What is a social story?", "A short, simple story, often with pictures, that explains a social situation and what usually happens, helping a child know what to expect."],
+    ],
+    products: [
+      { label: "Visual supports and printables for home and school", href: "/shop" },
+      { label: "Angel Talk: bilingual speech & AAC app", href: "/apps/angel-talk" },
+    ],
+    sources: [
+      { label: "ASHA: Social communication", href: "https://www.asha.org/public/speech/development/social-communication/" },
+      { label: "CDC: Developmental milestones", href: "https://www.cdc.gov/act-early/milestones/" },
+    ],
+  },
+  {
+    slug: "signs-of-developmental-delay",
+    title: "Signs of Developmental Delay in Babies and Toddlers and What to Do",
+    seoTitle: "Signs of Developmental Delay in Babies and Toddlers",
+    description: "Signs of developmental delay by age, the five areas of development, global developmental delay, common causes and how to get screening and early intervention.",
+    keyword: "signs of developmental delay",
+    keywords: ["signs of developmental delay", "developmental delay in toddlers", "global developmental delay", "developmental milestones checklist", "baby not meeting milestones", "early intervention services"],
+    published: "2026-11-30", updated: "2026-11-30", readMinutes: 10, tag: "Developmental milestones",
+    cover: { image: "/blog/developmental-milestones.png", alt: "Babies and toddlers at different stages: walking, playing peekaboo, drinking from a cup, sitting with blocks and clinging to a parent", tint: "#d4f6fb", tint2: "#a9e8f2", emoji: ["1f331", "1f4c8"] },
+    intro: [
+      "Every baby develops at their own pace. Some walk at 9 months, others at 15. But when a child is behind in one or more areas, parents often get mixed messages: “Don’t compare” on one side and a nagging worry on the other.",
+      "This guide explains the five areas of development, key signs to watch for by age, what “global developmental delay” means, common causes, and how to get screening and early intervention. Acting early never hurts, and it can help a lot.",
+    ],
+    sections: [
+      {
+        h2: "The five areas of development",
+        list: [
+          "Gross motor: big movements like rolling, sitting, crawling, walking, running and jumping.",
+          "Fine motor: hand and finger skills like grasping, picking up small items, stacking and scribbling.",
+          "Speech and language: understanding words, babbling, talking and using gestures.",
+          "Cognitive: thinking, learning, problem-solving and play skills.",
+          "Social and emotional: smiling, interacting with others, showing feelings and playing with people.",
+        ],
+        after: [
+          "A developmental delay means a child has not reached expected milestones in one or more of these areas. A delay in one area is common; a delay in several areas may need a closer look.",
+        ],
+      },
+      {
+        h2: "Signs to watch for by age",
+        list: [
+          "By 2 months: not smiling when you talk or smile, not reacting to loud sounds, not watching you as you move.",
+          "By 4 months: not holding the head steady when held up, not making cooing sounds, not bringing hands to the mouth.",
+          "By 6 months: not reaching for toys, not laughing, not rolling from tummy to back.",
+          "By 9 months: not sitting without support, not responding to their name, not making babbling sounds like “mamama”.",
+          "By 12 months: not pulling up to stand, not waving bye-bye, not picking up small things with thumb and finger.",
+          "By 18 months: not walking without holding on, not saying at least three words, not pointing to show you something.",
+          "By 2 years: not kicking a ball, not saying two-word phrases, not pointing to things in a book when asked.",
+          "By 3 years: not talking in short conversations, not playing pretend, not using hands to twist things like doorknobs or lids.",
+          "At any age: losing skills they once had. Contact your child’s doctor promptly.",
+        ],
+        after: [
+          "These are based on the CDC’s milestone checklists, which list skills most children (75% or more) show by each age. Use the free CDC milestone tracker for a full list.",
+        ],
+      },
+      {
+        h2: "Premature babies and corrected age",
+        paras: [
+          "If your baby was born early, doctors usually use corrected age (age from the due date, not the birth date) when checking milestones, typically until about age 2. A baby born two months early who is now six months old is checked against four-month milestones.",
+        ],
+      },
+      {
+        h2: "What is global developmental delay?",
+        paras: [
+          "Global developmental delay is a term doctors use for children under 5 who are significantly behind in two or more areas of development. It describes where a child is now, not their future. Some children catch up, others are later diagnosed with a specific condition, and many make steady progress with support.",
+        ],
+      },
+      {
+        h2: "Common causes of developmental delay",
+        list: [
+          "Premature birth or complications around birth.",
+          "Genetic conditions such as Down syndrome or fragile X syndrome.",
+          "Hearing or vision problems, which can affect speech, learning and movement.",
+          "Autism, which affects social communication and often language.",
+          "Cerebral palsy and other conditions that affect movement.",
+          "Serious illness, malnutrition or exposure to toxins such as lead.",
+          "Often, no single cause is found, and the focus is on support.",
+        ],
+      },
+      {
+        h2: "How developmental screening works",
+        paras: [
+          "In the United States, the American Academy of Pediatrics recommends developmental screening with a standard questionnaire at the 9-, 18- and 30-month well-child visits, plus autism screening at 18 and 24 months. Screening is quick and is often done by parents filling in a form.",
+          "Screening is not a diagnosis. If it shows a possible delay, the next step is a full developmental evaluation by specialists, such as a developmental pediatrician, speech therapist, occupational therapist or physical therapist.",
+        ],
+      },
+      {
+        h2: "What to do if you are worried",
+        list: [
+          "Track milestones using the CDC’s free checklists or app, and note what your child can and cannot do yet.",
+          "Talk to your child’s doctor. Bring your notes and short videos. Ask, “Can we do a developmental screening?”",
+          "Ask for a hearing and vision check.",
+          "In the U.S., contact your state’s early intervention program for children under 3. You can usually refer your child yourself, and evaluations are free.",
+          "For children 3 and older, contact your local public school district for a free evaluation, even if your child is not in school yet.",
+          "Do not wait and see. Early support helps children make the most progress, and a delay that turns out to be minor costs nothing to check.",
+        ],
+      },
+      {
+        h2: "How early intervention helps",
+        paras: [
+          "Early intervention services may include speech therapy, occupational therapy, physical therapy, developmental support and family coaching, often at home or in everyday settings. Because the brain develops so quickly in the first years of life, support during this time can make a lasting difference, and parents learn strategies they can use every day.",
+        ],
+      },
+    ],
+    faqs: [
+      ["What are the signs of developmental delay?", "Not reaching expected milestones for movement, hand skills, speech, thinking or social interaction, such as not sitting by 9 months, not walking by 18 months or not using two-word phrases by 2 years, and losing skills at any age."],
+      ["What is global developmental delay?", "It is a term for children under 5 who are significantly behind in two or more areas of development. It describes current development, not the child’s future."],
+      ["Can a child with developmental delay catch up?", "Some children catch up, especially with early support. Others continue to need support. Early intervention helps all children make the most progress they can."],
+      ["What causes developmental delay?", "Causes include premature birth, genetic conditions, hearing or vision problems, autism, cerebral palsy, illness and environmental factors. Often no single cause is found."],
+      ["Who should I talk to about developmental delay?", "Start with your child’s doctor and ask for a developmental screening. In the U.S., you can also contact your state’s early intervention program directly for children under 3."],
+    ],
+    products: [
+      { label: "Nexia Bridge: one shared plan for the parent, therapists and teachers", href: "/apps/nexia-bridge" },
+      { label: "Angel Talk: bilingual speech & AAC app", href: "/apps/angel-talk" },
+    ],
+    sources: [
+      { label: "CDC: Developmental milestones", href: "https://www.cdc.gov/act-early/milestones/" },
+      { label: "CDC: Developmental monitoring and screening", href: "https://www.cdc.gov/child-development/screening/index.html" },
+      { label: "U.S. Department of Education: IDEA Part C early intervention", href: "https://sites.ed.gov/idea/" },
+    ],
+  },
+  {
+    slug: "screen-time-for-toddlers",
+    title: "Screen Time for Toddlers: How Much Is OK? Guidelines and Practical Tips",
+    seoTitle: "Screen Time for Toddlers: How Much Is OK?",
+    description: "Screen time guidelines for babies, toddlers and preschoolers, how screens affect speech and attention, and practical ways to set healthy limits at home.",
+    keyword: "screen time for toddlers",
+    keywords: ["screen time for toddlers", "how much screen time for a 2 year old", "screen time guidelines by age", "screen time and speech delay", "educational apps for toddlers", "how to reduce screen time"],
+    published: "2026-11-26", updated: "2026-11-26", readMinutes: 8, tag: "Screen time & learning",
+    cover: { image: "/blog/screen-time-toddlers.jpg", alt: "Screens and little ones: a parent reading with a toddler, with talk, play, read and video call shown as better choices", fit: "contain", fill: "#fbf5ea", tint: "#fbf5ea", tint2: "#f3e3c6", emoji: ["1f4f1", "23f1"] },
+    intro: [
+      "Tablets keep a toddler happy at a restaurant. Cartoons buy ten minutes to cook dinner. Video calls let grandparents far away see the baby grow. Screens are part of family life, and most parents wonder whether they are using them too much.",
+      "This guide sums up the main expert guidelines for screen time by age, explains how screens can affect toddlers’ speech, attention and sleep, and gives practical, realistic tips for healthy screen habits, without guilt.",
+    ],
+    sections: [
+      {
+        h2: "Screen time guidelines by age",
+        list: [
+          "Under 18 to 24 months: the American Academy of Pediatrics (AAP) recommends avoiding screen media other than video chatting.",
+          "18 to 24 months: if you introduce screens, choose high-quality programs and watch together, talking about what you see.",
+          "2 to 5 years: the AAP recommends limiting screen use to about 1 hour a day of high-quality programming, ideally watched with an adult.",
+          "The World Health Organization (WHO) guidance is similar: no sedentary screen time for children under 2, and no more than 1 hour a day for 2- to 4-year-olds, with less being better.",
+        ],
+        after: [
+          "Video chatting with family is treated differently from other screen time, because it involves real back-and-forth conversation.",
+        ],
+      },
+      {
+        h2: "Why toddlers learn less from screens",
+        paras: [
+          "Toddlers learn language best from live, responsive interaction: a real person who looks at them, waits for their response and replies. Research shows young children learn new words much less easily from videos than from people, sometimes called the “video deficit”.",
+          "Screens can also crowd out the activities toddlers need most: talking, playing, moving, exploring and sleeping. And background TV, even when no one is watching, reduces how much adults talk to children.",
+        ],
+      },
+      {
+        h2: "Screen time and speech delay",
+        paras: [
+          "Several studies have linked more screen time in toddlers with smaller vocabularies and later talking, especially when children watch alone. Screens are rarely the only cause of a speech delay, but reducing screen time and replacing it with talking and play is a simple, helpful step for any child who is learning to talk.",
+          "If your child is not meeting speech milestones, do not just reduce screens and wait. Ask your doctor about a hearing test and a speech-language evaluation as well.",
+        ],
+      },
+      {
+        h2: "Screens, sleep and attention",
+        paras: [
+          "Screens before bed can delay sleep, both because of the stimulating content and the light from the screen. Fast-paced shows with constant scene changes may also make slower, everyday activities feel less interesting by comparison. Keep screens out of bedrooms and switch them off at least an hour before bedtime.",
+        ],
+      },
+      {
+        h2: "How to choose better screen time",
+        list: [
+          "Choose slow-paced programs with simple stories, real-life situations and characters who talk to the child.",
+          "Look for apps without ads, in-app purchases or endless autoplay.",
+          "Watch together and talk about it: “Look, the dog is jumping! What will he do next?”",
+          "Connect it to real life: after a show about animals, look at a farm book or visit a park.",
+          "Prefer apps that encourage making, talking or moving, not just tapping for rewards.",
+        ],
+      },
+      {
+        h2: "Practical tips to reduce screen time",
+        list: [
+          "Create screen-free zones and times: meals, the car on short trips, bedrooms and the hour before bed.",
+          "Use a visual timer or a first–then board so the end of screen time is predictable: “When the timer rings, screen off, then bath.”",
+          "Have a “boredom box” of simple activities ready: stickers, playdough, blocks, books.",
+          "Give a warning before turning screens off, and offer a fun next activity.",
+          "Turn off background TV when no one is watching.",
+          "Model the habits you want: put your own phone away during play and meals.",
+          "Be kind to yourself. A little extra screen time on a hard day is not a failure.",
+        ],
+      },
+      {
+        h2: "What about AAC and therapy apps?",
+        paras: [
+          "A communication app on a tablet (AAC) is not entertainment screen time. It is a child’s voice and should always be available. Therapy and learning apps recommended by your child’s therapist can also be useful when used with an adult. The goal is not zero screens, but screens that support connection, communication and learning.",
+        ],
+      },
+    ],
+    faqs: [
+      ["How much screen time is OK for a 2-year-old?", "The AAP recommends no more than about 1 hour a day of high-quality programming for children aged 2 to 5, ideally watched with a parent."],
+      ["Should babies watch TV?", "Experts recommend avoiding screen media for babies under 18 to 24 months, except video chatting with family."],
+      ["Can screen time cause speech delay?", "Studies link high screen time in toddlers with later talking and smaller vocabularies, especially when watching alone. It is rarely the only cause, so get a speech evaluation if your child is behind on milestones."],
+      ["Are educational apps good for toddlers?", "Some can be, especially slow-paced apps without ads that you use together. They do not replace talking, reading and play with people."],
+      ["How do I reduce my toddler’s screen time without tantrums?", "Use predictable routines, give warnings, use a visual timer, offer a fun next activity and create screen-free times like meals and bedtime."],
+    ],
+    products: [
+      { label: "Angel Talk: bilingual speech & AAC app", href: "/apps/angel-talk" },
+      { label: "Screen-free printables and learning activities", href: "/shop" },
+    ],
+    sources: [
+      { label: "HealthyChildren.org: Family media plan", href: "https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx" },
+      { label: "WHO: To grow up healthy, children need to sit less and play more", href: "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more" },
+    ],
+  },
+  {
+    slug: "how-to-teach-articles-to-kids",
+    title: "How to Teach A, An and The to Kids: Simple Rules and Fun Games",
+    seoTitle: "How to Teach A, An and The to Kids: Rules and Games",
+    description: "Simple rules for teaching articles a, an and the to kids, with examples, common mistakes, fun games and tips for children learning English as a second language.",
+    keyword: "how to teach a an the",
+    keywords: ["how to teach a an the", "articles for kids", "a and an rules for kids", "when to use a or an", "articles worksheets for kids", "teaching articles to ESL students"],
+    published: "2026-11-22", updated: "2026-11-22", readMinutes: 8, tag: "Grammar for kids",
+    cover: { image: "/blog/grammar-for-kids.webp", alt: "The word Grammar spelled out on a row of colorful books", fit: "contain", fill: "#a8dcfb", tint: "#a8dcfb", tint2: "#d6effd", emoji: ["1f524", "1f4d6"] },
+    intro: [
+      "A, an and the are some of the most common words in English, yet they are surprisingly tricky to explain. Why do we say “an apple” but “a unicorn”? Why “the sun” but “a star”? For young children and children learning English as a second language, articles can be confusing.",
+      "This guide gives you simple rules children can understand, clear examples, common mistakes, and fun games to practice articles at home or in class.",
+    ],
+    sections: [
+      {
+        h2: "What are articles?",
+        paras: [
+          "Articles are small words that come before a noun. English has three: a, an and the. “A” and “an” are used for any one thing, and “the” is used for a specific thing that we both know about.",
+        ],
+      },
+      {
+        h2: "Rule 1: A or an? Listen to the sound",
+        list: [
+          "Use “a” before a word that starts with a consonant sound: a cat, a dog, a big apple.",
+          "Use “an” before a word that starts with a vowel sound: an apple, an egg, an ice cream, an orange, an umbrella.",
+          "It is about the sound, not the letter: an hour (the h is silent), a unicorn (it sounds like “you”), a uniform, an honest friend.",
+        ],
+        after: [
+          "Teaching tip: say the word out loud. If it starts with a, e, i, o or u sound, use “an”. Saying “a apple” feels bumpy in the mouth; “an apple” flows smoothly. Children can feel the difference.",
+        ],
+      },
+      {
+        h2: "Rule 2: A/an for any one, the for a specific one",
+        list: [
+          "“I want a cookie.” Any cookie will do.",
+          "“I want the cookie on the plate.” A specific cookie we can both see.",
+          "First mention uses a/an, second mention uses the: “I saw a dog. The dog was wagging its tail.”",
+          "Use “the” for one-of-a-kind things: the sun, the moon, the sky, the ocean.",
+        ],
+      },
+      {
+        h2: "Rule 3: Sometimes no article at all",
+        list: [
+          "Talking about things in general with plural nouns: “I like dogs.” “Cats are soft.”",
+          "Many uncountable nouns in general: “I drink milk.” “Water is wet.”",
+          "Names of people and most places: “Sara lives in Paris.”",
+        ],
+        after: [
+          "For young children, focus on rules 1 and 2 first. Rule 3 can come later.",
+        ],
+      },
+      {
+        h2: "Common mistakes to look out for",
+        list: [
+          "“A apple” instead of “an apple”.",
+          "“An unicorn” instead of “a unicorn”, because it starts with a vowel letter but a “you” sound.",
+          "Leaving the article out: “I have dog” instead of “I have a dog.”",
+          "Using “the” for first mention: “I saw the bird” when the listener does not know which bird.",
+        ],
+      },
+      {
+        h2: "Fun games to practice articles",
+        list: [
+          "Article sort: make picture cards and sort them into an “a” box and an “an” box. Say each word aloud before sorting.",
+          "Mystery bag: pull an object out of a bag and say “It’s a ___” or “It’s an ___”.",
+          "I spy with articles: “I spy a red car.” “I spy an orange.”",
+          "Story detective: read a short story and highlight a/an in one color and the in another. Notice when “a dog” becomes “the dog”.",
+          "Fill-in book: use a print-and-play book with velcro word cards, so children choose the right article for each picture.",
+          "Article bingo: call out nouns; children cover the matching “a” or “an” picture.",
+        ],
+      },
+      {
+        h2: "Tips for children learning English as a second language",
+        paras: [
+          "Many languages, such as Urdu, Hindi, Chinese, Japanese and Russian, do not use articles the way English does, so children who speak these languages may leave articles out or use them differently. This is a normal part of learning English, not a sign of a learning difficulty.",
+          "Lots of listening, reading aloud together and gentle modeling help most. If a child says “I have cat”, simply reply, “Oh, you have a cat? What is the cat’s name?” and keep the conversation going.",
+        ],
+      },
+      {
+        h2: "At what age do children learn articles?",
+        paras: [
+          "Children who grow up speaking English usually start using articles in speech between about 2 and 3 years old, without being taught any rules. Explicit grammar teaching of a, an and the usually begins in the early school years, around ages 5 to 7, when children are reading and writing sentences.",
+        ],
+      },
+    ],
+    faqs: [
+      ["How do you explain a and an to kids?", "Tell them to listen to the first sound of the next word. If it starts with a vowel sound (a, e, i, o, u), use “an”, like an apple. Otherwise use “a”, like a cat."],
+      ["When do you use “the”?", "Use “the” when you mean a specific thing both people know about, for something mentioned before, or for one-of-a-kind things like the sun and the moon."],
+      ["Why is it “an hour” but “a unicorn”?", "The rule depends on sound, not spelling. “Hour” starts with a vowel sound because the h is silent; “unicorn” starts with a “you” sound, which is a consonant sound."],
+      ["At what age should children learn articles?", "Children usually start using articles in speech around ages 2 to 3, and are taught the rules explicitly around ages 5 to 7."],
+      ["How can I make learning articles fun?", "Use sorting games, a mystery bag, I spy, story detective highlighting, bingo and print-and-play books with movable word cards."],
+    ],
+    products: [
+      { label: "Articles: A, An and The interactive e-book", href: "/shop/articles-all-types" },
+      { label: "Articles: print-and-play storybook with velcro word cards", href: "/shop/grammar-articles-all-types" },
+    ],
+    sources: [
+      { label: "Cambridge Dictionary: Articles (a/an, the)", href: "https://dictionary.cambridge.org/grammar/british-grammar/articles-a-an-the" },
+      { label: "British Council LearnEnglish Kids: Grammar practice", href: "https://learnenglishkids.britishcouncil.org/grammar-practice" },
+    ],
+  },
+  {
+    slug: "separation-anxiety-in-children",
+    title: "Separation Anxiety in Children: How to Make Goodbyes Easier",
+    seoTitle: "Separation Anxiety in Children: Easier Goodbyes",
+    description: "What separation anxiety in babies, toddlers and children looks like, when it is normal, tips for daycare and school drop-offs, and when to ask for help.",
+    keyword: "separation anxiety in children",
+    keywords: ["separation anxiety in children", "toddler separation anxiety", "separation anxiety at daycare drop off", "child cries when mom leaves", "separation anxiety disorder in kids", "how to help a clingy child"],
+    published: "2026-12-09", updated: "2026-12-09", readMinutes: 8, tag: "Anxiety & feelings",
+    cover: { image: "/blog/separation-anxiety.jpg", alt: "A person hiding their face, with worried thoughts swirling around them", focus: "50% 85%", tint: "#ffffff", tint2: "#dbe9f7", emoji: ["1f917", "1f3e1"] },
+    intro: [
+      "Tears at the daycare door. A toddler who wraps around your leg when you try to leave the room. A 5-year-old with a tummy ache every school morning. Separation anxiety can be heartbreaking for parents, and exhausting for everyone.",
+      "The good news is that separation anxiety is a normal part of development for most children, and there are simple ways to make goodbyes easier. This guide explains when it is typical, how to handle drop-offs, and the signs that a child may need extra support.",
+    ],
+    sections: [
+      {
+        h2: "What is separation anxiety?",
+        paras: [
+          "Separation anxiety is the worry or distress a child feels when apart from a parent or main caregiver. In babies and toddlers, it is actually a sign of healthy attachment: your child has learned that you are special, but does not yet fully understand that you will always come back.",
+        ],
+      },
+      {
+        h2: "When is separation anxiety normal?",
+        list: [
+          "6 to 8 months: many babies start to show distress when a parent leaves and wariness of strangers.",
+          "10 to 18 months: separation anxiety often peaks. Crying at drop-off and clinginess are very common.",
+          "2 to 3 years: it usually eases as children understand that parents return and feel safe with other caregivers.",
+          "New flare-ups are common at any age after changes: starting daycare or school, a new baby, moving house, illness or a long holiday.",
+        ],
+      },
+      {
+        h2: "How to make goodbyes easier",
+        list: [
+          "Practice short separations first: leave your child with a trusted person for a few minutes, then gradually longer.",
+          "Create a goodbye ritual: a special hug, a high five and a wave at the window. Keep it short and the same each time.",
+          "Never sneak out. It may avoid tears today, but it makes children more watchful and anxious next time.",
+          "Say when you will return in a way your child understands: “I’ll pick you up after nap time” or “after snack”.",
+          "Keep your goodbye calm and confident. Children read your face and tone, so a warm, upbeat goodbye tells them they are safe.",
+          "Leave once you have said goodbye. Coming back again and again makes it harder.",
+          "Always come back when you said you would. Trust grows from keeping that promise.",
+        ],
+      },
+      {
+        h2: "Tips for daycare and school drop-offs",
+        list: [
+          "Visit the new place together before the first day, and meet the teacher.",
+          "Arrive a little early so your child can settle before the room gets busy.",
+          "Bring a comfort item from home, such as a small toy or a photo of the family.",
+          "Ask the caregiver to help with the handover by offering a favorite activity.",
+          "Use a picture schedule or simple social story showing the day: “Mom drops me off, I play, I have lunch, Mom picks me up.”",
+          "Ask the teacher how long the crying lasted. Most children settle within minutes of the parent leaving.",
+        ],
+      },
+      {
+        h2: "At home and at bedtime",
+        paras: [
+          "Play peekaboo and hide-and-seek with babies and toddlers. These games teach that people who disappear come back. Read picture books about saying goodbye and coming back. At bedtime, keep a predictable routine, use a night-light if it helps, and return briefly and calmly if your child calls, rather than staying until they fall asleep every night.",
+        ],
+      },
+      {
+        h2: "Separation anxiety in autistic children",
+        paras: [
+          "Autistic children may find separations harder because transitions, new people and unpredictable changes are more stressful. Visual schedules, photos of the new place and people, social stories and keeping the drop-off routine exactly the same can help a lot. Let the caregiver know what calms your child and how they communicate.",
+        ],
+      },
+      {
+        h2: "When is it separation anxiety disorder?",
+        paras: [
+          "Separation anxiety disorder is when the fear is much stronger than expected for a child’s age, lasts at least four weeks and gets in the way of daily life. Signs can include constant worry that something bad will happen to a parent, refusing to go to school or sleep alone, nightmares about separation, and frequent stomachaches or headaches before separations.",
+          "If you notice these signs, especially in a school-age child, talk to your child’s doctor. Separation anxiety disorder responds well to treatment, most often a type of talking therapy called cognitive behavioral therapy (CBT), which usually includes parents.",
+        ],
+      },
+    ],
+    faqs: [
+      ["At what age is separation anxiety worst?", "It often peaks between about 10 and 18 months and usually eases by around age 3, though it can return briefly after big changes."],
+      ["Should I sneak out to avoid tears at daycare?", "No. Sneaking out can make children more anxious and clingy. A short, warm, predictable goodbye works better over time."],
+      ["How long does separation anxiety at daycare last?", "Many children settle within a few days to a few weeks of starting. Most stop crying within minutes of the parent leaving."],
+      ["What is separation anxiety disorder?", "It is when fear of separation is much stronger than expected for a child’s age, lasts at least four weeks and interferes with daily life, such as school or sleep."],
+      ["How can I help my child with separation anxiety at bedtime?", "Keep a predictable routine, offer a comfort item, use a night-light if needed, and return briefly and calmly when called rather than staying every night."],
+    ],
+    products: [
+      { label: "Visual schedules and printables for routines", href: "/shop" },
+      { label: "Angel Talk: bilingual speech & AAC app", href: "/apps/angel-talk" },
+    ],
+    sources: [
+      { label: "HealthyChildren.org: Soothing your child’s separation anxiety", href: "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx" },
+      { label: "CDC: Anxiety and depression in children", href: "https://www.cdc.gov/children-mental-health/about/about-anxiety-and-depression-in-children.html" },
+    ],
+  },
+  {
+    slug: "bedwetting-in-children",
+    title: "Bedwetting in Children: Causes, Tips and When to See a Doctor",
+    seoTitle: "Bedwetting in Children: Causes, Tips and Help",
+    description: "Why bedwetting happens, how common it is by age, practical tips that help, bedwetting alarms and treatment, and the signs that need a doctor’s check.",
+    keyword: "bedwetting in children",
+    keywords: ["bedwetting in children", "how to stop bedwetting", "bedwetting at age 7", "bedwetting alarm", "causes of bedwetting", "nocturnal enuresis"],
+    published: "2026-12-02", updated: "2026-12-02", readMinutes: 8, tag: "Bedwetting & sleep",
+    cover: { image: "/blog/bedwetting-sleep.jpg", alt: "A child sleeping peacefully in bed", fit: "contain", fill: "#ffffff", tint: "#ffffff", tint2: "#e3e9f7", emoji: ["1f319", "1f4a7"] },
+    intro: [
+      "Wet sheets again. Your child is upset, you are tired, and you are wondering whether something is wrong. Bedwetting is one of the most common childhood problems, yet families rarely talk about it, so many parents and children feel alone.",
+      "This guide explains why bedwetting happens, how common it is at different ages, what really helps, and when to see a doctor. Most important of all: bedwetting is not your child’s fault, and it is not caused by laziness or bad parenting.",
+    ],
+    sections: [
+      {
+        h2: "How common is bedwetting?",
+        paras: [
+          "Very common. Staying dry at night is a separate skill from daytime toilet training and often comes much later. Bedwetting is usually not considered a medical problem before age 5. Around 15% of 5-year-olds still wet the bed, and it remains common at age 7 and even at 10. Each year, many children stop on their own.",
+        ],
+      },
+      {
+        h2: "Why does bedwetting happen?",
+        list: [
+          "Deep sleep: the child does not wake up when their bladder is full.",
+          "Making a lot of urine at night: some children produce less of the hormone that slows urine production overnight.",
+          "Smaller bladder capacity at night.",
+          "Family history: bedwetting often runs in families. If a parent wet the bed as a child, their child is much more likely to.",
+          "Constipation: a full bowel can press on the bladder. Treating constipation often helps bedwetting.",
+          "Less often: urinary tract infection, diabetes, snoring and sleep apnea, or stress.",
+        ],
+      },
+      {
+        h2: "Tips that help",
+        list: [
+          "Spread drinks through the day: plenty in the morning and afternoon, and less in the last hour or two before bed.",
+          "Avoid fizzy and caffeinated drinks, such as cola, iced tea and chocolate drinks, especially in the evening.",
+          "Toilet before bed, and again just before lights out.",
+          "Make the toilet easy to reach at night: a night-light, a clear path or a potty in the room.",
+          "Check for constipation and treat it with your doctor’s help.",
+          "Use waterproof mattress covers and layered sheets for quick changes.",
+          "Reward helpful actions your child can control, such as drinking well and using the toilet before bed, not dry nights, which they cannot control.",
+        ],
+      },
+      {
+        h2: "What not to do",
+        list: [
+          "Never punish, shame or tease a child for wetting the bed. It is not deliberate, and stress can make it worse.",
+          "Do not restrict drinks too much during the day; it can reduce bladder capacity.",
+          "Do not rely on waking or carrying your child to the toilet at night. It may reduce wet beds, but it does not teach the body to wake up on its own.",
+        ],
+      },
+      {
+        h2: "Bedwetting alarms and treatment",
+        paras: [
+          "A bedwetting alarm is a small sensor in the underwear or on a mat that sounds when it gets wet. Over time it trains the brain to wake up, or to hold on, when the bladder is full. Alarms are one of the most effective long-term treatments, usually for children around 6 or 7 and older who are motivated to stop. They often take several weeks to a few months to work, and parents usually need to help the child wake at first.",
+          "A doctor may also suggest medicine, such as desmopressin, which reduces urine production at night. It can be helpful for sleepovers and camps, or when an alarm has not worked. Always discuss options with your child’s doctor.",
+        ],
+      },
+      {
+        h2: "Bedwetting in autistic children",
+        paras: [
+          "Autistic children and children with ADHD or developmental delays may stay dry at night later than others. Sensory needs, difficulty noticing body signals and changes to routine can all play a part. Visual bedtime routines, comfortable bedding and calm, matter-of-fact clean-up help. The same medical checks and treatments apply.",
+        ],
+      },
+      {
+        h2: "When to see a doctor",
+        list: [
+          "Your child is 7 or older and still wets the bed regularly, or is upset about it.",
+          "Your child starts wetting again after being dry for six months or more.",
+          "There is daytime wetting, pain when peeing, or blood in the urine.",
+          "Your child is very thirsty, peeing a lot, or losing weight.",
+          "Your child snores loudly or seems to stop breathing during sleep.",
+          "There is ongoing constipation.",
+        ],
+      },
+    ],
+    faqs: [
+      ["At what age is bedwetting a concern?", "Bedwetting is usually not considered a medical problem before age 5. See a doctor if it continues at 7 or older, if your child is upset, or if wetting returns after a long dry period."],
+      ["What causes bedwetting in children?", "Common causes are deep sleep, producing a lot of urine at night, a smaller night-time bladder capacity and family history. Constipation, infections and other medical issues are less common causes."],
+      ["Do bedwetting alarms work?", "Yes. Alarms are one of the most effective long-term treatments for children around 6 or 7 and older, but they usually take several weeks to a few months to work."],
+      ["Should I wake my child to pee at night?", "It may reduce wet beds, but it does not teach your child’s body to wake up on its own. Alarms and doctor-recommended treatments are more effective long-term."],
+      ["Is bedwetting a sign of a medical problem?", "Usually not. But see a doctor if wetting starts again after a dry period, happens in the day, or comes with pain, thirst, snoring or constipation."],
+    ],
+    products: [
+      { label: "Token economy kits for rewarding helpful habits", href: "/shop" },
+      { label: "Nectar to Honey token economy kit", href: "/shop/tokens-nectar-to-honey-a4" },
+    ],
+    sources: [
+      { label: "NHS: Bedwetting in children", href: "https://www.nhs.uk/conditions/bedwetting-in-children/" },
+      { label: "NIDDK: Bladder control problems and bedwetting in children", href: "https://www.niddk.nih.gov/health-information/urologic-diseases/bedwetting-in-children" },
+    ],
+  },
+  {
+    slug: "how-to-handle-toddler-tantrums",
+    title: "How to Handle Toddler Tantrums: Why They Happen and What Really Helps",
+    seoTitle: "How to Handle Toddler Tantrums: What Really Helps",
+    description: "Why toddlers have tantrums, how to prevent them, what to do during and after a tantrum (including in public), and the signs tantrums may need extra support.",
+    keyword: "how to handle toddler tantrums",
+    keywords: ["how to handle toddler tantrums", "toddler tantrums", "how to stop temper tantrums", "tantrums in public", "terrible twos", "when are tantrums not normal"],
+    published: "2026-11-24", updated: "2026-11-24", readMinutes: 8, tag: "Toddler behavior",
+    cover: { image: "/blog/toddler-tantrums.jpg", alt: "Two young children shouting and pulling on the same teddy bear", fit: "contain", fill: "#ffffff", tint: "#ffffff", tint2: "#dceef2", emoji: ["1f620", "1f60c"] },
+    intro: [
+      "The wrong color cup. A banana that broke in half. Being told it is time to leave the park. For toddlers, small disappointments can trigger huge explosions of crying, kicking and screaming, often in the middle of the supermarket.",
+      "Tantrums are a normal part of early childhood, and they do not mean you are doing anything wrong. This guide explains why toddlers have tantrums, how to prevent many of them, and what to do during and after one, so they become shorter and less frequent.",
+    ],
+    sections: [
+      {
+        h2: "Why do toddlers have tantrums?",
+        list: [
+          "Big feelings, small skills: toddlers feel frustration, anger and disappointment strongly but cannot yet calm themselves down.",
+          "Limited words: a toddler who cannot say “I wanted to pour it myself” may show it by screaming instead.",
+          "Wanting independence: toddlers want to do things themselves, but often cannot yet.",
+          "Tiredness and hunger: tantrums are much more likely when a child is tired, hungry or unwell.",
+          "Too much going on: busy, noisy places and big changes in routine can overwhelm a small child.",
+        ],
+        after: [
+          "Tantrums are most common between about 1 and 4 years old, often peaking around age 2 to 3, the famous “terrible twos”. They usually become less frequent as language and self-control grow.",
+        ],
+      },
+      {
+        h2: "How to prevent tantrums",
+        list: [
+          "Keep routines predictable, especially for meals, naps and bedtime.",
+          "Watch for hunger and tiredness. Pack snacks and avoid errands at nap time.",
+          "Give warnings before changes: “Two more slides, then we go home.”",
+          "Offer simple choices: “Red cup or blue cup?” “Walk or hop to the car?” Choices give toddlers a sense of control.",
+          "Say what your child can do: “You can jump on the floor, not on the sofa.”",
+          "Notice and praise calm behavior: “You waited so patiently for your turn!”",
+          "Give words for feelings in calm moments: “You look frustrated. That tower keeps falling.”",
+        ],
+      },
+      {
+        h2: "What to do during a tantrum",
+        list: [
+          "Stay calm. Take a breath. Your calm is the most powerful tool you have.",
+          "Keep your child safe. Move them away from danger and move breakable things away.",
+          "Use few words. Long explanations do not help while your child is upset.",
+          "Name the feeling: “You’re really angry that we have to leave.”",
+          "Do not give in to the demand that caused the tantrum. If screaming gets the cookie, screaming will happen again.",
+          "Stay nearby. Some children want a hug; others need a little space. Let them know you are there when they are ready.",
+          "Wait it out. Most tantrums pass within a few minutes.",
+        ],
+      },
+      {
+        h2: "Tantrums in public",
+        paras: [
+          "Public tantrums feel the hardest, but the same rules apply. Focus on your child, not on onlookers; most parents watching have been there too. If you can, move to a quieter spot, such as outside or back to the car, and wait for your child to calm down. Keep shopping trips short when your child is young, and bring a small distraction for queues.",
+        ],
+      },
+      {
+        h2: "After the tantrum",
+        list: [
+          "Reconnect with a hug or a calm word. Your child needs to know you still love them.",
+          "Keep it short. There is no need for a lecture.",
+          "If something was thrown or broken, help your child help put it right.",
+          "Later, when calm, practice the words they can use next time: “I’m mad!”, “Help please!”, “Stop!”",
+        ],
+      },
+      {
+        h2: "Time-outs, consequences and spanking",
+        paras: [
+          "A short, calm time-out (often about one minute per year of age) can help some children over 2 to reset, especially after hitting or throwing. Keep it calm and predictable, not angry. The American Academy of Pediatrics advises against spanking and harsh punishment, which can increase aggression and do not teach children how to handle feelings.",
+        ],
+      },
+      {
+        h2: "Tantrum or meltdown?",
+        paras: [
+          "Some children, including many autistic children, have meltdowns: an overwhelmed reaction to sensory overload or stress, rather than a reaction to not getting something. Meltdowns need a different response, focused on reducing overload and helping the child feel safe. See our guide to autism meltdowns vs tantrums.",
+        ],
+      },
+      {
+        h2: "When to talk to a doctor",
+        list: [
+          "Tantrums are very frequent, such as several times a day, or often last longer than about 25 minutes.",
+          "Your child hurts themselves or others during tantrums.",
+          "Tantrums are getting worse after age 4, or continue often into school age.",
+          "Your child has trouble calming down even with help.",
+          "There are other concerns about speech, development, sleep or behavior.",
+        ],
+      },
+    ],
+    faqs: [
+      ["What is the best way to handle a toddler tantrum?", "Stay calm, keep your child safe, use few words, name the feeling, do not give in to the demand that caused it, stay nearby and reconnect afterwards."],
+      ["At what age do tantrums stop?", "Tantrums usually peak around ages 2 to 3 and become much less frequent by age 4 or 5, as children develop language and self-control."],
+      ["Should I ignore a tantrum?", "You can ignore attention-seeking behaviors like whining while staying calm and nearby, but never ignore a child who is unsafe or truly distressed."],
+      ["How do I handle tantrums in public?", "Focus on your child, move to a quieter place if possible, stay calm and wait for the tantrum to pass. Keep trips short and plan around naps and meals."],
+      ["When are tantrums not normal?", "Talk to a doctor if tantrums are very frequent, very long, involve hurting themselves or others, are getting worse after age 4, or come with other developmental concerns."],
+    ],
+    products: [
+      { label: "First–then boards and token economy kits", href: "/shop" },
+      { label: "Angel Talk: bilingual speech & AAC app", href: "/apps/angel-talk" },
+    ],
+    sources: [
+      { label: "HealthyChildren.org: Temper tantrums", href: "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Temper-Tantrums.aspx" },
+      { label: "CDC: Positive parenting tips for toddlers", href: "https://www.cdc.gov/child-development/positive-parenting-tips/toddlers-1-2-years.html" },
     ],
   },
 ];

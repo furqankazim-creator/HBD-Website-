@@ -17,19 +17,35 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = await getPublishedBlogPost((await params).slug);
   if (!post) return {};
+  // Google shows about 60 characters of a title. Use the short SEO title on its own (the long title stays on the page);
+  // for posts without one, add the site name only when the result still fits.
+  const branded = `${post.title} | ${site.name}`;
+  const title = post.seoTitle ? { absolute: post.seoTitle } : branded.length <= 60 ? post.title : { absolute: post.title };
+  const images = post.cover.image ? [{ url: post.cover.image, alt: post.cover.alt }] : undefined;
   return {
-    title: post.title,
+    title,
     description: post.description,
     keywords: post.keywords,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
       type: "article",
+      siteName: site.name,
+      locale: "en_US",
       title: post.title,
       description: post.description,
       url: `/blog/${post.slug}`,
       publishedTime: post.published,
       modifiedTime: post.updated,
-      ...(post.cover.image && { images: [{ url: post.cover.image, alt: post.cover.alt }] }),
+      authors: [site.name],
+      section: post.tag,
+      tags: post.keywords,
+      ...(images && { images }),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.seoTitle ?? post.title,
+      description: post.description,
+      ...(images && { images }),
     },
   };
 }

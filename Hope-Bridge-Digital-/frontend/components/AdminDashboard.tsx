@@ -5,7 +5,7 @@ import {
   ArrowUpRight, ChartColumn, CheckCircle2, CircleAlert, Download, Inbox, LayoutDashboard, LogOut, Mail, Menu, Package, RefreshCw,
   FileText, ImagePlus, Plus, Search, Settings, ShoppingBag, Trash2, Upload, Users, X,
 } from "lucide-react";
-import { BUNDLE_PRICE, detailsOf, money, products as seed } from "@/lib/products";
+import { bundlePriceOf, detailsOf, money, products as seed } from "@/lib/products";
 import { BlogManager } from "@/components/admin/BlogManager";
 import { VisitorsPanel } from "@/components/admin/VisitorsPanel";
 
@@ -732,7 +732,7 @@ function ProductEditor({ p: init, isNew, onClose, onSaved }: { p: Prod; isNew: b
     setBusy(true);
     setErr("");
     const payload = {
-      title: p.title, price: p.type === "Bundle" ? BUNDLE_PRICE : p.price, type: p.type, blurb: p.blurb, emoji: p.emoji, bg: p.bg, pages: p.pages, format: p.format,
+      title: p.title, price: p.type === "Bundle" ? bundlePriceOf(p.id) : p.price, type: p.type, blurb: p.blurb, emoji: p.emoji, bg: p.bg, pages: p.pages, format: p.format,
       badge: p.badge ?? "", image: p.image ?? "", featured: !!p.featured, active: p.active, downloadUrl: p.downloadUrl ?? "", file: p.file ?? null,
       sold: { etsy: p.sold.etsy ?? "", gumroad: p.sold.gumroad ?? "", payhip: p.sold.payhip ?? "", tpt: p.sold.tpt ?? "" },
       details: det,
@@ -765,14 +765,14 @@ function ProductEditor({ p: init, isNew, onClose, onSaved }: { p: Prod; isNew: b
               {/* live cover preview */}
               <div className="flex items-center gap-4 rounded-2xl border border-[#10201f]/15 bg-white p-4">
                 <span className="grid size-20 shrink-0 place-items-center overflow-hidden rounded-xl border-2 border-[#10201f] text-4xl" style={{ background: p.bg }}>{p.image ? <img src={p.image} alt="" className="size-full object-cover" /> : p.emoji}</span>
-                <div className="min-w-0"><p className="truncate font-display text-lg">{p.title || "Product title"}</p><p className="text-sm font-bold text-[#10201f]/60">{p.type} · {money(p.type === "Bundle" ? BUNDLE_PRICE : Number(p.price) || 0)}</p></div>
+                <div className="min-w-0"><p className="truncate font-display text-lg">{p.title || "Product title"}</p><p className="text-sm font-bold text-[#10201f]/60">{p.type} · {money(p.type === "Bundle" ? bundlePriceOf(p.id) : Number(p.price) || 0)}</p></div>
               </div>
 
               <H>Basics</H>
               <L t="Title"><input required value={p.title} onChange={(e) => set({ title: e.target.value })} className={field} /></L>
               <div className="grid grid-cols-2 gap-3">
                 <L t="Type"><select value={p.type} onChange={(e) => set({ type: e.target.value as Prod["type"] })} className={field}><option>eBook</option><option>Printable</option><option>Token Economy</option><option>Bundle</option></select></L>
-                <L t="Price (USD)" hint="0 = free download"><input type="number" step="0.01" min="0" required readOnly={p.type === "Bundle"} value={p.type === "Bundle" ? BUNDLE_PRICE : p.price} onChange={(e) => set({ price: Number(e.target.value) })} className={field} /></L>
+                <L t="Price (USD)" hint="0 = free download"><input type="number" step="0.01" min="0" required readOnly={p.type === "Bundle"} value={p.type === "Bundle" ? bundlePriceOf(p.id) : p.price} onChange={(e) => set({ price: Number(e.target.value) })} className={field} /></L>
               </div>
               <L t="Short description" hint="Shown on the product card."><textarea rows={2} value={p.blurb} onChange={(e) => set({ blurb: e.target.value })} className={`${field} py-2`} /></L>
               <div className="grid grid-cols-2 gap-3">

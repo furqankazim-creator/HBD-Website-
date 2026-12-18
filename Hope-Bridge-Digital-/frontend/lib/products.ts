@@ -29,6 +29,7 @@ import { adverbEbookProducts } from "./adverbEbooks";
 import { tokenKits, tokenBundle } from "./tokenKits";
 import { circleItProducts } from "./circleIt";
 import { oddOneOutProducts } from "./oddOneOut";
+import { puzzleBundles, puzzleBundleItems } from "./puzzleBundles";
 import { punctuationEbookProducts } from "./punctuationEbooks";
 import { grammarPunctuationProducts } from "./grammarPunctuationBooks";
 import { grammarNounProducts, nounEbookProducts } from "./grammarNounBooks";
@@ -117,6 +118,9 @@ function subjectBundle(id: string, subject: string, ebooks: Product[], printable
 }
 
 export const BUNDLE_PRICE = 5;
+/** Bundles that hold more than a usual set have their own price. */
+const BUNDLE_PRICES: Record<string, number> = { "odd-one-out-circle-it-complete-set": 9 };
+export const bundlePriceOf = (id: string) => BUNDLE_PRICES[id] ?? BUNDLE_PRICE;
 /** Free downloads that come with the website. Any other product can be made free in the admin panel (price 0). */
 const FREE_BOOKS = /^(grammar-)?(nouns|verbs)-/; // every Nouns and Verbs e-book and printable
 export const priceLabel = (n: number) => (n === 0 ? "Free" : money(n));
@@ -184,6 +188,7 @@ const storefrontProducts: Product[] = [
   ...tokenKits,
   tokenBundle,
 ].map((p): Product => ({ ...p, price: p.type === "Bundle" ? BUNDLE_PRICE : FREE_BOOKS.test(p.id) ? 0 : 1 })).concat([
+  ...puzzleBundles.map((p) => ({ ...p, price: bundlePriceOf(p.id) })),
   subjectBundle("prepositions-ebooks", "Prepositions", prepositionEbookProducts),
   subjectBundle("pronouns-ebooks", "Pronouns", pronounEbookProducts),
   subjectBundle("verbs-ebooks", "Verbs", verbEbookProducts),
@@ -201,6 +206,7 @@ const comparedBundleItems: Record<string, string[]> = {
   "adverbs-complete-set": adverbEbookProducts.filter((p) => p.type === "eBook").map((p) => p.id),
   "adjectives-complete-set": adjectiveProducts.filter((p) => p.type === "eBook").map((p) => p.id),
   "nouns-printables-complete-set": grammarNounProducts.map((p) => p.id),
+  ...puzzleBundleItems,
 };
 
 export function withBundleSavings<T extends Product>(catalog: T[], available: (p: T) => boolean): T[] {
@@ -238,7 +244,7 @@ export const retiredProducts = [
 export const isTokenEconomy = (p: Pick<Product, "id">) => p.id.startsWith("tokens-");
 
 /** "Circle It!" has its own category in the shop. */
-export const isCircleIt = (p: Pick<Product, "id">) => p.id.startsWith("circle-it");
+export const isCircleIt = (p: Pick<Product, "id">) => /(^|-)circle-it(-|$)/.test(p.id); // also the Odd One Out + Circle It bundle
 
 export type ShopType = ProductType | "All" | "Free" | "Grammar" | "Circle It" | "Odd One Out";
 

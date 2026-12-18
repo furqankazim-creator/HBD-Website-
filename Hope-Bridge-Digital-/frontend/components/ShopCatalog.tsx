@@ -14,14 +14,18 @@ const SORTS = [
 ] as const;
 
 // e-books and printables are listed apart, each in topic order
+const isPuzzle = (p: Product) => isCircleIt(p) || isOddOneOut(p);
 const GROUPS: [title: string, has: (p: Product) => boolean][] = [
+  ["Picture puzzle bundles", (p) => p.type === "Bundle" && isPuzzle(p)],
+  ["Grammar bundles", (p) => p.type === "Bundle" && !isPuzzle(p) && !isTokenEconomy(p)],
+  ["Token economy bundles", (p) => p.type === "Bundle" && isTokenEconomy(p)],
   ["Circle It e-books", (p) => p.type === "eBook" && isCircleIt(p)],
   ["Circle It printables", (p) => p.type === "Printable" && isCircleIt(p)],
   ["Odd One Out e-books", (p) => p.type === "eBook" && isOddOneOut(p)],
   ["Odd One Out printables", (p) => p.type === "Printable" && isOddOneOut(p)],
   ["Grammar e-books", (p) => p.type === "eBook" && !isCircleIt(p) && !isOddOneOut(p)],
   ["Grammar printables", (p) => p.type === "Printable" && !isTokenEconomy(p) && !isCircleIt(p) && !isOddOneOut(p)],
-  ["Token economy kits", (p) => isTokenEconomy(p)],
+  ["Token economy kits", (p) => isTokenEconomy(p) && p.type !== "Bundle"],
 ];
 const INITIAL_PREVIEW = 8;
 const LOAD_MORE_COUNT = 20;
@@ -158,7 +162,7 @@ export function ShopCatalog() {
         {type === "All" && (
           <nav aria-label="Shop categories" className="flex flex-wrap items-center gap-2 border-t border-[#10201f]/15 pt-4">
             <span className="mr-1 text-sm font-extrabold text-[#10201f]">Browse categories</span>
-            {GROUPS.map(([title]) => (
+            {GROUPS.filter(([, has]) => list.some(has)).map(([title]) => (
               <a key={title} href={`#${categoryId(title)}`} className="rounded-full border-2 border-[#10201f] bg-[#fffdf5] px-3 py-1 text-xs font-extrabold text-[#10201f] no-underline transition hover:-translate-y-0.5 hover:bg-[#ffe45e]">
                 {title}
               </a>

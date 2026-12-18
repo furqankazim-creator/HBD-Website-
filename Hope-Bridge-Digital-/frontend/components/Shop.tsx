@@ -339,6 +339,7 @@ export function Shop({ limit }: { limit?: number } = {}) {
   const groups: [title: string, items: Product[]][] =
     f === "Circle It" || f === "Odd One Out"
       ? [
+          [`${f} bundles`, filtered.filter((p) => p.type === "Bundle")],
           [`${f} e-books`, filtered.filter((p) => p.type === "eBook").slice(0, limit ?? 99)],
           [`${f} printables`, filtered.filter((p) => p.type === "Printable").slice(0, limit ?? 99)],
         ]

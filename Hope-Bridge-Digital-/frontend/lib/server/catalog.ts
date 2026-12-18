@@ -1,4 +1,4 @@
-import { BUNDLE_PRICE, products as seed, retiredProducts, withBundleSavings, type Product, type ProductDetail, type ProductType } from "@/lib/products";
+import { bundlePriceOf, products as seed, retiredProducts, withBundleSavings, type Product, type ProductDetail, type ProductType } from "@/lib/products";
 import { ApiError, getDb } from "./db";
 import { makeLinkToken } from "./auth";
 import { str } from "./http";
@@ -31,7 +31,7 @@ export async function getCatalog(): Promise<CatalogProduct[]> {
     return o ? ({ ...p, ...stripUndefined(o) } as CatalogProduct) : ({ ...p, active: true } as CatalogProduct);
   });
   const extra = custom.map((c) => ({ ...(c as Product), custom: true, active: c.active !== false }) as CatalogProduct);
-  const catalog = [...base, ...extra].map((p) => ({ ...p, price: p.type === "Bundle" ? BUNDLE_PRICE : p.price, active: !retiredIds.has(p.id) && !p.deleted && p.active !== false }));
+  const catalog = [...base, ...extra].map((p) => ({ ...p, price: p.type === "Bundle" ? bundlePriceOf(p.id) : p.price, active: !retiredIds.has(p.id) && !p.deleted && p.active !== false }));
   return withBundleSavings(catalog, (p) => p.active);
 }
 

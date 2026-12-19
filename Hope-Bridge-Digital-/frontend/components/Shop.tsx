@@ -7,7 +7,7 @@ import { OWN_CATEGORIES, matchesBundleFilter, matchesShopType, money, priceLabel
 import { useCart, useLiveProduct } from "./CartProvider";
 import { newSeed, shuffled } from "@/lib/shuffle";
 
-const FILTERS: ShopType[] = ["All", "Grammar", "Circle It", "Odd One Out", "Daily Routines", "Word Study", "Sentences", "Token Economy", "Bundle", "Free"];
+const FILTERS: ShopType[] = ["All", "Grammar", "Circle It", "Odd One Out", "Daily Routines", "Word Study", "Sentences", "Tenses", "Token Economy", "Bundle", "Free"];
 const card = "border-2 border-[#10201f] text-[#10201f]";
 
 export function PlatformPill({ p, active, onClick }: { p: Platform; active?: boolean; onClick?: () => void }) {

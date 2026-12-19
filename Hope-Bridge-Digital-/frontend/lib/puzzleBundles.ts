@@ -76,7 +76,7 @@ export const puzzleCompleteBundle: Product = {
   price: 9,
   emoji: "🧩",
   bg: "#fff3c4",
-  pages: "7 e-books · 9 PDFs",
+  pages: "7 e-books · 8 PDFs",
   format: "Interactive HTML e-books + printable PDFs",
   featured: true,
   look: "flat",

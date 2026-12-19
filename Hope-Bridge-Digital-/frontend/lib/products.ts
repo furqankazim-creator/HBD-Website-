@@ -35,7 +35,8 @@ import { punctuationEbookProducts } from "./punctuationEbooks";
 import { grammarPunctuationProducts } from "./grammarPunctuationBooks";
 import { grammarNounProducts, nounEbookProducts } from "./grammarNounBooks";
 import { grammarSentenceProducts, sentenceEbookProducts } from "./sentenceBooks";
-import { isWordStudy, wordStudyBundle, wordStudyBundleItems, wordStudyProducts } from "./wordStudy";
+import { grammarTenseProducts, tenseEbookProducts } from "./tenseBooks";
+import { isWordStudy, wordStudyBundle, wordStudyBundleItems, wordStudyPrintableProducts, wordStudyProducts } from "./wordStudy";
 
 export type Platform = "direct" | "etsy" | "gumroad" | "payhip" | "tpt";
 export type ProductType = "eBook" | "Printable" | "Token Economy" | "Bundle";
@@ -122,7 +123,7 @@ function subjectBundle(id: string, subject: string, ebooks: Product[], printable
 
 export const BUNDLE_PRICE = 5;
 /** Bundles that hold more than a usual set have their own price. */
-const BUNDLE_PRICES: Record<string, number> = { "odd-one-out-circle-it-complete-set": 9 };
+const BUNDLE_PRICES: Record<string, number> = { "odd-one-out-circle-it-complete-set": 9, "tenses-complete-set": 9, "word-study-ebooks-printables-complete-set": 9 };
 export const bundlePriceOf = (id: string) => BUNDLE_PRICES[id] ?? BUNDLE_PRICE;
 /** Free downloads that come with the website. Any other product can be made free in the admin panel (price 0). */
 const FREE_BOOKS = /^(grammar-)?(nouns|verbs)-/; // every Nouns and Verbs e-book and printable
@@ -176,6 +177,7 @@ const storefrontProducts: Product[] = [
   ...grammarPunctuationProducts,
   ...grammarNounProducts,
   ...grammarSentenceProducts,
+  ...grammarTenseProducts,
   ...adverbEbookProducts,
   ...conjunctionEbookProducts,
   ...prepositionEbookProducts,
@@ -190,7 +192,9 @@ const storefrontProducts: Product[] = [
   ...nounEbookProducts,
   ...punctuationEbookProducts,
   ...sentenceEbookProducts,
+  ...tenseEbookProducts,
   ...wordStudyProducts,
+  ...wordStudyPrintableProducts,
   ...adjectiveProducts,
   ...tokenKits,
   tokenBundle,
@@ -198,6 +202,8 @@ const storefrontProducts: Product[] = [
   ...puzzleBundles.map((p) => ({ ...p, price: bundlePriceOf(p.id) })),
   { ...dailyRoutinesBundle, price: bundlePriceOf(dailyRoutinesBundle.id) },
   { ...wordStudyBundle, price: bundlePriceOf(wordStudyBundle.id) },
+  printableBundle("word-study", "Word Study", wordStudyPrintableProducts),
+  { ...subjectBundle("word-study-ebooks-printables", "Word Study", wordStudyProducts, wordStudyPrintableProducts), price: bundlePriceOf("word-study-ebooks-printables-complete-set") },
   subjectBundle("prepositions-ebooks", "Prepositions", prepositionEbookProducts),
   subjectBundle("pronouns-ebooks", "Pronouns", pronounEbookProducts),
   subjectBundle("verbs-ebooks", "Verbs", verbEbookProducts),
@@ -210,6 +216,8 @@ const storefrontProducts: Product[] = [
   printableBundle("conjunctions", "Conjunctions", grammarConjunctionProducts),
   printableBundle("nouns", "Nouns", grammarNounProducts),
   subjectBundle("sentences", "Sentences", sentenceEbookProducts, grammarSentenceProducts),
+  printableBundle("tenses", "Tenses", grammarTenseProducts),
+  { ...subjectBundle("tenses", "Tenses", tenseEbookProducts, grammarTenseProducts), price: bundlePriceOf("tenses-complete-set") },
 ]);
 
 const comparedBundleItems: Record<string, string[]> = {
@@ -220,6 +228,10 @@ const comparedBundleItems: Record<string, string[]> = {
   ...dailyRoutineBundleItems,
   ...wordStudyBundleItems,
   "sentences-complete-set": [...sentenceEbookProducts, ...grammarSentenceProducts].map((p) => p.id),
+  "tenses-printables-complete-set": grammarTenseProducts.map((p) => p.id),
+  "tenses-complete-set": [...tenseEbookProducts, ...grammarTenseProducts].map((p) => p.id),
+  "word-study-printables-complete-set": wordStudyPrintableProducts.map((p) => p.id),
+  "word-study-ebooks-printables-complete-set": [...wordStudyProducts, ...wordStudyPrintableProducts].map((p) => p.id),
 };
 
 export function withBundleSavings<T extends Product>(catalog: T[], available: (p: T) => boolean): T[] {
@@ -259,7 +271,7 @@ export const isTokenEconomy = (p: Pick<Product, "id">) => p.id.startsWith("token
 /** "Circle It!" has its own category in the shop. */
 export const isCircleIt = (p: Pick<Product, "id">) => /(^|-)circle-it(-|$)/.test(p.id); // also the Odd One Out + Circle It bundle
 
-export type ShopType = ProductType | "All" | "Free" | "Grammar" | "Circle It" | "Odd One Out" | "Daily Routines" | "Word Study" | "Sentences";
+export type ShopType = ProductType | "All" | "Free" | "Grammar" | "Circle It" | "Odd One Out" | "Daily Routines" | "Word Study" | "Sentences" | "Tenses";
 
 /** "Odd One Out!" has its own category in the shop. */
 export const isOddOneOut = (p: Pick<Product, "id">) => p.id.startsWith("odd-one-out");
@@ -273,8 +285,11 @@ export { isWordStudy };
 /** "Sentences" (e-books, printables and their bundle) has its own category in the shop. */
 export const isSentences = (p: Pick<Product, "id">) => /^(grammar-)?sentences-/.test(p.id);
 
+/** "Tenses" (e-books, printables and their bundles) has its own category in the shop. */
+export const isTenses = (p: Pick<Product, "id">) => /^(grammar-)?tenses-/.test(p.id);
+
 /** Shop tabs that hold their own e-books, printables and bundles, each listed under its own heading. */
-export const OWN_CATEGORIES: ShopType[] = ["Circle It", "Odd One Out", "Daily Routines", "Word Study", "Sentences"];
+export const OWN_CATEGORIES: ShopType[] = ["Circle It", "Odd One Out", "Daily Routines", "Word Study", "Sentences", "Tenses"];
 
 export type BundleFilter = "all" | "ebooks" | "printables";
 
@@ -287,12 +302,13 @@ export function matchesBundleFilter(p: Product, filter: BundleFilter) {
 }
 
 export function matchesShopType(p: Product, type: ShopType) {
-  if (type === "Grammar") return (p.type === "eBook" || p.type === "Printable") && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isSentences(p) && !isTokenEconomy(p);
+  if (type === "Grammar") return (p.type === "eBook" || p.type === "Printable") && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isSentences(p) && !isTenses(p) && !isTokenEconomy(p);
   if (type === "Circle It") return isCircleIt(p);
   if (type === "Odd One Out") return isOddOneOut(p);
   if (type === "Daily Routines") return isDailyRoutine(p);
   if (type === "Word Study") return isWordStudy(p);
   if (type === "Sentences") return isSentences(p);
+  if (type === "Tenses") return isTenses(p);
   if (type === "Free") return p.price === 0;
   if (p.type === "Bundle" || type === "Bundle") return p.type === type;
   if (type === "All") return !p.paper?.alt; // one paper size of each kit

@@ -114,3 +114,53 @@ export const wordStudyBundle: Product = {
 
 /** the products the Word Study bundle replaces, to work out its saving */
 export const wordStudyBundleItems: Record<string, string[]> = { [bundleId]: wordStudyProducts.map((p) => p.id) };
+
+// ---------- the same 17 topics as print-and-play storybooks with velcro word cards
+const PRINT_FAQ = [
+  { q: "What do I need to make the book?", a: "A printer, card stock, a laminator or clear sticky film, velcro dots (rough and soft sides) and scissors. The word-card page inside the PDF has the three setup steps." },
+  { q: "Who is it for?", a: "Early learners reading together with a grown-up. To make it easier, take one card off the page so there are only two to choose from. To make it harder, ask the child to say the whole sentence before picking a card." },
+  { q: "How many word cards are there?", a: "30 cards in total, three for every fill-in page. Each card shows its page number, so they are easy to sort and put back." },
+  { q: "No velcro. Can we still use it?", a: "Yes. The child can point to, circle or write the right word instead." },
+  { q: "What paper size is it?", a: "US Letter, landscape. It also prints well on A4: choose “Fit to page” in the print settings." },
+  { q: "How do I get my file?", a: "After checkout a secure download link appears on the page and is sent by email. The PDF can be printed as many times as needed for one child or one classroom, but please do not resell or share the file." },
+];
+
+export const wordStudyPrintableProducts: Product[] = specs.map((s) => {
+  const id = `word-study-printable-${s.key}`;
+  return {
+    id,
+    title: `Word Study: ${s.label}`,
+    blurb: `${s.sub}. A print-and-play storybook about ${s.about} with 10 fill-in pages and 30 velcro word cards.`.replace(/([?!])\./, "$1"),
+    type: "Printable",
+    price: 1,
+    emoji: "🔤",
+    bg: TINT,
+    pages: "14 pages",
+    format: "PDF · Print & velcro",
+    look: "flat",
+    image: `/shop/${id}/cover.jpg`,
+    images: [1, 2, 3, 4].map((n) => `/shop/${id}/m${n}.jpg`),
+    details: {
+      description: `“${s.sub}” is a print-and-play storybook from the HopeBridge Digital Grammar Series, written by Maria Saeed Akif. Omar, Sara and their pets star in 10 illustrated fill-in pages. On each page the child looks at the picture, picks ${s.ask} from three word cards and sticks it into the sentence with velcro. ${s.rule}`,
+      includes: [
+        "14-page printable PDF (US Letter, landscape)",
+        "“Meet the characters” page with Omar, Sara and their pets",
+        "10 illustrated fill-in story pages",
+        "30 word cards to cut out and stick on with velcro",
+        "Three choices on every page",
+        "A closing page with the rule in plain words",
+      ],
+      forWho: FOR_WHO,
+      previews: ["Meet the characters and a fill-in page", "Fill-in pages", "The End: the rule in plain words", "Word cards"],
+      faq: PRINT_FAQ,
+    },
+    words: s.words,
+    facts: [
+      { v: "14", l: "pages" },
+      { v: "10", l: "fill-in pages" },
+      { v: "30", l: "word cards" },
+      { v: "3", l: "choices a page" },
+    ],
+    sold: {},
+  } satisfies Product;
+});

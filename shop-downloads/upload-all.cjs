@@ -1,9 +1,10 @@
 // Attaches every file in this folder to its shop product. Needs the dev server (npm run dev) and the database.
-// Run:  node upload-all.cjs
+// Run:  node upload-all.cjs          (site at http://localhost:3000)
+//       BASE=http://localhost:3001 node upload-all.cjs   (if the dev server uses another port)
 // Safe to run again: products that already have a download are left alone.
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const APP = path.join(__dirname, "..", "Hope-Bridge-Digital-", "frontend");
-const BASE = "http://localhost:3000";
+const BASE = process.env.BASE || "http://localhost:3000";
 const env = Object.fromEntries(fs.readFileSync(path.join(APP, ".env.local"), "utf8").split("\n").filter((l) => /^\w+=/.test(l)).map((l) => { const i = l.indexOf("="); return [l.slice(0, i), l.slice(i + 1).trim().replace(/^["']|["']$/g, "")]; }));
 const sha = (b) => crypto.createHash("sha256").update(b).digest("hex");
 let cookie = "";
@@ -32,11 +33,24 @@ const json = (body, method) => ({ method, headers: { "Content-Type": "applicatio
     try {
       const p = before.find((x) => x.id === m.id);
       if (!p) throw new Error("no such product");
-      if (p.file || p.downloadUrl) { console.log("skipped (already has a download):", m.id); continue; }
+      const replace = (process.env.REPLACE || "").split(",").includes(m.id);
+      if (process.env.ONLY && !process.env.ONLY.split(",").includes(m.id) && !replace) continue;
+      if (!replace && (p.file || p.downloadUrl)) { console.log("skipped (already has a download):", m.id); continue; }
       const data = fs.readFileSync(path.join(__dirname, m.name));
-      const form = new FormData();
-      form.append("file", new Blob([data]), m.name);
-      const { file } = await (await api("/api/admin/upload-file", { method: "POST", body: form })).json();
+      // Like the admin panel: the server takes a file in 3 MB pieces (hosting limits one request to about 4.5 MB).
+      const PIECE = 3 * 1024 * 1024, parts = Math.max(1, Math.ceil(data.length / PIECE)), uploadId = crypto.randomUUID();
+      let file;
+      for (let part = 0; part < parts; part++) {
+        const form = new FormData();
+        form.append("file", new Blob([data.subarray(part * PIECE, (part + 1) * PIECE)]), m.name);
+        form.append("name", m.name);
+        form.append("uploadId", uploadId);
+        form.append("part", String(part));
+        form.append("parts", String(parts));
+        const j = await (await api("/api/admin/upload-file", { method: "POST", body: form })).json();
+        if (j.file) file = j.file;
+      }
+      if (!file) throw new Error("the upload did not finish");
       await api("/api/admin/products", json({ id: m.id, file }, "PATCH"));
       const back = Buffer.from(await (await api("/api/admin/file?id=" + file.id)).arrayBuffer());
       if (sha(back) !== sha(data)) throw new Error("downloaded copy does not match");

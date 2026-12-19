@@ -2,11 +2,11 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Loader2, Search } from "lucide-react";
-import { GRAMMAR_TOPICS, OWN_CATEGORIES, isCircleIt, isDailyRoutine, isOddOneOut, isSentences, isWordStudy, isTokenEconomy, matchesBundleFilter, matchesShopType, topicOf, type BundleFilter, type Product, type ShopType } from "@/lib/products";
+import { GRAMMAR_TOPICS, OWN_CATEGORIES, isCircleIt, isDailyRoutine, isOddOneOut, isSentences, isTenses, isWordStudy, isTokenEconomy, matchesBundleFilter, matchesShopType, topicOf, type BundleFilter, type Product, type ShopType } from "@/lib/products";
 import { BundleFilters, BundleShowcase, ProductCard } from "./Shop";
 import { useCart } from "./CartProvider";
 
-const TYPES: ShopType[] = ["All", "Grammar", "Circle It", "Odd One Out", "Daily Routines", "Word Study", "Sentences", "Token Economy", "Bundle", "Free"];
+const TYPES: ShopType[] = ["All", "Grammar", "Circle It", "Odd One Out", "Daily Routines", "Word Study", "Sentences", "Tenses", "Token Economy", "Bundle", "Free"];
 const SORTS = [
   ["featured", "Featured"],
   ["low", "Price: low to high"],
@@ -20,7 +20,8 @@ const GROUPS: [title: string, has: (p: Product) => boolean][] = [
   ["Daily Routines bundles", (p) => p.type === "Bundle" && isDailyRoutine(p)],
   ["Word Study bundles", (p) => p.type === "Bundle" && isWordStudy(p)],
   ["Sentences bundles", (p) => p.type === "Bundle" && isSentences(p)],
-  ["Grammar bundles", (p) => p.type === "Bundle" && !isPuzzle(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isSentences(p) && !isTokenEconomy(p)],
+  ["Tenses bundles", (p) => p.type === "Bundle" && isTenses(p)],
+  ["Grammar bundles", (p) => p.type === "Bundle" && !isPuzzle(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isSentences(p) && !isTenses(p) && !isTokenEconomy(p)],
   ["Token economy bundles", (p) => p.type === "Bundle" && isTokenEconomy(p)],
   ["Circle It e-books", (p) => p.type === "eBook" && isCircleIt(p)],
   ["Circle It printables", (p) => p.type === "Printable" && isCircleIt(p)],
@@ -29,10 +30,13 @@ const GROUPS: [title: string, has: (p: Product) => boolean][] = [
   ["Daily Routines e-books", (p) => p.type === "eBook" && isDailyRoutine(p)],
   ["Daily Routines printables", (p) => p.type === "Printable" && isDailyRoutine(p)],
   ["Word Study e-books", (p) => p.type === "eBook" && isWordStudy(p)],
+  ["Word Study printables", (p) => p.type === "Printable" && isWordStudy(p)],
   ["Sentences e-books", (p) => p.type === "eBook" && isSentences(p)],
   ["Sentences printables", (p) => p.type === "Printable" && isSentences(p)],
-  ["Grammar e-books", (p) => p.type === "eBook" && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isSentences(p)],
-  ["Grammar printables", (p) => p.type === "Printable" && !isTokenEconomy(p) && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isSentences(p)],
+  ["Tenses e-books", (p) => p.type === "eBook" && isTenses(p)],
+  ["Tenses printables", (p) => p.type === "Printable" && isTenses(p)],
+  ["Grammar e-books", (p) => p.type === "eBook" && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isSentences(p) && !isTenses(p)],
+  ["Grammar printables", (p) => p.type === "Printable" && !isTokenEconomy(p) && !isCircleIt(p) && !isOddOneOut(p) && !isDailyRoutine(p) && !isWordStudy(p) && !isSentences(p) && !isTenses(p)],
   ["Token economy kits", (p) => isTokenEconomy(p) && p.type !== "Bundle"],
 ];
 const INITIAL_PREVIEW = 8;

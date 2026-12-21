@@ -24,7 +24,7 @@ export default function RefundsPage() {
           "We generally cannot refund an order simply because you changed your mind, selected the wrong item, or no longer need a download after access has been provided. This does not limit any mandatory cancellation, refund or other consumer rights that apply to you under local law. Digital-content cancellation rules differ by location and may depend on the checkout process and consent you gave.",
         ]],
         ["How to request help or a refund", [
-          "Email hello@hopebridgedigital.com or use our contact form. Include the order reference, the email used at checkout, the product name and a brief description of the issue. For a file problem, tell us what device or app you used and any error message. Please do not send payment card details.",
+          "Email admin@hopebridgedigital.com or use our contact form. Include the order reference, the email used at checkout, the product name and a brief description of the issue. For a file problem, tell us what device or app you used and any error message. Please do not send payment card details.",
           "We aim to respond within two working days. Approved refunds are submitted through the original payment provider; the time for the funds to appear depends on that provider and your bank.",
         ]],
         ["Your consumer rights", [

@@ -490,17 +490,17 @@ export default async function Home() {
         </Container>
       </Section>
 
-      {/* ───────────── Community reviews ───────────── */}
+      {/* ───────────── Made for every role ───────────── */}
       <Section id="reviews">
         <Container>
           <SectionHead
             size="xl"
             index="10"
-            kicker="Reviews and ratings"
+            kicker="Made for every role"
             className="mb-8 md:mb-10"
-            title={<>Reviews &amp; ratings. <span className={emClass}>Across our apps and books.</span></>}
+            title={<>One child, many helpers. <span className={emClass}>A tool for each of them.</span></>}
           >
-            Review cards for families, professionals, clinics and readers.
+            Parents, therapists, clinics, teachers and readers each get a tool built for their part of the child&apos;s day.
           </SectionHead>
           <ReviewsSection />
         </Container>

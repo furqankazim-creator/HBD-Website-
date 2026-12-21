@@ -123,10 +123,15 @@ function subjectBundle(id: string, subject: string, ebooks: Product[], printable
 
 export const BUNDLE_PRICE = 5;
 /** Bundles that hold more than a usual set have their own price. */
-const BUNDLE_PRICES: Record<string, number> = { "odd-one-out-circle-it-complete-set": 9, "tenses-complete-set": 9, "word-study-ebooks-printables-complete-set": 9 };
+const BUNDLE_PRICES: Record<string, number> = {
+  "odd-one-out-circle-it-complete-set": 9, "word-study-ebooks-printables-complete-set": 9,
+  // Every Nouns, Verbs and Tenses book is free, so their bundles are free too.
+  "tenses-complete-set": 0, "tenses-printables-complete-set": 0,
+  "verbs-ebooks-complete-set": 0, "nouns-ebooks-complete-set": 0, "verbs-printables-complete-set": 0, "nouns-printables-complete-set": 0,
+};
 export const bundlePriceOf = (id: string) => BUNDLE_PRICES[id] ?? BUNDLE_PRICE;
 /** Free downloads that come with the website. Any other product can be made free in the admin panel (price 0). */
-const FREE_BOOKS = /^(grammar-)?(nouns|verbs)-/; // every Nouns and Verbs e-book and printable
+const FREE_BOOKS = /^(grammar-)?(nouns|verbs|tenses)-/; // every Nouns, Verbs and Tenses e-book and printable
 export const priceLabel = (n: number) => (n === 0 ? "Free" : money(n));
 export const money = (n: number) => `$${n.toFixed(n % 1 ? 2 : 0)}`;
 
@@ -198,7 +203,7 @@ const storefrontProducts: Product[] = [
   ...adjectiveProducts,
   ...tokenKits,
   tokenBundle,
-].map((p): Product => ({ ...p, price: p.type === "Bundle" ? BUNDLE_PRICE : FREE_BOOKS.test(p.id) ? 0 : 1 })).concat([
+].map((p): Product => ({ ...p, price: p.type === "Bundle" ? bundlePriceOf(p.id) : FREE_BOOKS.test(p.id) ? 0 : 1 })).concat([
   ...puzzleBundles.map((p) => ({ ...p, price: bundlePriceOf(p.id) })),
   { ...dailyRoutinesBundle, price: bundlePriceOf(dailyRoutinesBundle.id) },
   { ...wordStudyBundle, price: bundlePriceOf(wordStudyBundle.id) },
@@ -206,17 +211,18 @@ const storefrontProducts: Product[] = [
   { ...subjectBundle("word-study-ebooks-printables", "Word Study", wordStudyProducts, wordStudyPrintableProducts), price: bundlePriceOf("word-study-ebooks-printables-complete-set") },
   subjectBundle("prepositions-ebooks", "Prepositions", prepositionEbookProducts),
   subjectBundle("pronouns-ebooks", "Pronouns", pronounEbookProducts),
-  subjectBundle("verbs-ebooks", "Verbs", verbEbookProducts),
+  { ...subjectBundle("verbs-ebooks", "Verbs", verbEbookProducts), price: bundlePriceOf("verbs-ebooks-complete-set") },
+  { ...subjectBundle("nouns-ebooks", "Nouns", nounEbookProducts), price: bundlePriceOf("nouns-ebooks-complete-set") },
   subjectBundle("conjunctions-ebooks", "Conjunctions", conjunctionEbookProducts),
   printableBundle("adverbs", "Adverbs", grammarAdverbProducts),
   printableBundle("punctuation", "Punctuation", grammarPunctuationProducts),
   printableBundle("prepositions", "Prepositions", grammarPrepositionProducts),
   printableBundle("pronouns", "Pronouns", grammarPronounProducts),
-  printableBundle("verbs", "Verbs", grammarVerbProducts),
+  { ...printableBundle("verbs", "Verbs", grammarVerbProducts), price: bundlePriceOf("verbs-printables-complete-set") },
   printableBundle("conjunctions", "Conjunctions", grammarConjunctionProducts),
-  printableBundle("nouns", "Nouns", grammarNounProducts),
+  { ...printableBundle("nouns", "Nouns", grammarNounProducts), price: bundlePriceOf("nouns-printables-complete-set") },
   subjectBundle("sentences", "Sentences", sentenceEbookProducts, grammarSentenceProducts),
-  printableBundle("tenses", "Tenses", grammarTenseProducts),
+  { ...printableBundle("tenses", "Tenses", grammarTenseProducts), price: bundlePriceOf("tenses-printables-complete-set") },
   { ...subjectBundle("tenses", "Tenses", tenseEbookProducts, grammarTenseProducts), price: bundlePriceOf("tenses-complete-set") },
 ]);
 

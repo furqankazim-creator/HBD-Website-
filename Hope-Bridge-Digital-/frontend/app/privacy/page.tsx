@@ -43,7 +43,7 @@ export default function PrivacyPage() {
         ]],
         ["Your choices and privacy requests", [
           "You can ask us to provide a copy of, correct or delete personal information you have shared with us. You can also unsubscribe from newsletter emails at any time. Some information may need to be kept where required for legal, accounting, security or transaction records.",
-          "To make a request, email hello@hopebridgedigital.com from the address connected with your enquiry or order and tell us what you need. We may ask for limited information to confirm we are responding to the right person. Your rights can depend on where you live; nothing in this policy removes rights that apply under local law.",
+          "To make a request, email admin@hopebridgedigital.com from the address connected with your enquiry or order and tell us what you need. We may ask for limited information to confirm we are responding to the right person. Your rights can depend on where you live; nothing in this policy removes rights that apply under local law.",
         ]],
       ]}
     />

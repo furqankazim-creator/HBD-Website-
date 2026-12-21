@@ -3,7 +3,6 @@ import Link from "next/link";
 import { CheckCircle2, Clock, LinkIcon, Mail } from "lucide-react";
 import { Container, Section, emClass, h1Class } from "@/components/ui";
 import { priceLabel } from "@/lib/products";
-import { site } from "@/lib/site";
 import { getDb } from "@/lib/server/db";
 import { readLinkToken } from "@/lib/server/auth";
 import { downloadLink, getCatalog } from "@/lib/server/catalog";
@@ -68,7 +67,7 @@ export default async function OrderPage({ params, searchParams }: Props) {
                     <span className="text-xs font-bold text-ink-soft">{i.p?.type ?? "Digital"} · {priceLabel(i.price)}</span>
                   </span>
                   {i.url ? (
-                    <DownloadReviewPopup href={i.url} title={i.title} reviewEmail={site.email} />
+                    <DownloadReviewPopup href={i.url} title={i.title} />
                   ) : (
                     <span className="inline-flex items-center gap-1.5 rounded-xl border-2 border-dashed border-[#10201f]/50 bg-white/70 px-3 py-2 text-xs font-bold"><Clock size={14} /> File coming by email</span>
                   )}

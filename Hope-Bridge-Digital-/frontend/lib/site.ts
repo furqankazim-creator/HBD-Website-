@@ -9,5 +9,5 @@ export const site = {
   description:
     "Calm apps, e-books, printables and token economy kits for autistic children and children with speech, language and attention needs, in English and Arabic.",
   // TODO: replace with the real inbox before launch.
-  email: "hello@hopebridgedigital.com",
+  email: "admin@hopebridgedigital.com",
 };

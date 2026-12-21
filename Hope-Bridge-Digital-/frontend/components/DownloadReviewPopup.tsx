@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { CheckCircle2, Download, Mail, X } from "lucide-react";
+import { CheckCircle2, Download, Star, X } from "lucide-react";
+import { ReviewDialog } from "@/components/ReviewForm";
 
-export function DownloadReviewPopup({ href, title, reviewEmail }: { href: string; title: string; reviewEmail: string }) {
+export function DownloadReviewPopup({ href, title }: { href: string; title: string }) {
   const [open, setOpen] = useState(false);
+  const [reviewing, setReviewing] = useState(false);
 
   useEffect(() => {
     if (!open) return;
@@ -12,8 +14,6 @@ export function DownloadReviewPopup({ href, title, reviewEmail }: { href: string
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [open]);
-
-  const reviewHref = `mailto:${reviewEmail}?subject=${encodeURIComponent(`My review of ${title}`)}`;
 
   return (
     <>
@@ -44,14 +44,15 @@ export function DownloadReviewPopup({ href, title, reviewEmail }: { href: string
               <p className="mt-1 text-sm font-semibold leading-relaxed text-ink-soft">After you’ve had a chance to use the book, tell us what you liked or what could be better. Your feedback helps us improve our resources.</p>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a href={reviewHref} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border-2 border-[#10201f] bg-[#ff6b4a] px-5 font-extrabold text-white no-underline shadow-[3px_3px_0_#10201f]">
-                <Mail size={17} /> Share a review
-              </a>
+              <button type="button" onClick={() => { setOpen(false); setReviewing(true); }} className="inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-full border-2 border-[#10201f] bg-[#ff6b4a] px-5 font-extrabold text-white shadow-[3px_3px_0_#10201f]">
+                <Star size={17} /> Share a review
+              </button>
               <button type="button" onClick={() => setOpen(false)} className="min-h-12 cursor-pointer rounded-full border-2 border-[#10201f] bg-white px-5 font-extrabold">Maybe later</button>
             </div>
           </section>
         </div>
       )}
+      <ReviewDialog open={reviewing} onClose={() => setReviewing(false)} product={title} />
     </>
   );
 }

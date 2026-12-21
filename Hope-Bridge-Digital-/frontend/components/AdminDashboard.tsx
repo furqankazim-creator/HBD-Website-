@@ -381,7 +381,7 @@ function Messages({ rows, reload, flash }: { rows: Row[]; reload: () => Promise<
               <button onClick={() => { setSel(c._id); if (c.status === "new") set(c._id, "read"); }} className={`flex w-full cursor-pointer gap-3 px-4 py-3 text-left transition hover:bg-[#fdf8ee] ${open?._id === c._id ? "bg-[#fdf8ee]" : ""}`}>
                 <span className={`mt-1.5 size-2.5 shrink-0 rounded-full ${c.status === "new" ? "bg-[#ff6b4a]" : c.status === "done" ? "bg-[#18a57b]" : "bg-[#10201f]/20"}`} />
                 <span className="min-w-0 flex-1">
-                  <span className="flex items-center justify-between gap-2"><b className="truncate text-sm">{c.name}</b><span className="shrink-0 text-xs text-[#10201f]/50">{day(c.createdAt)}</span></span>
+                  <span className="flex items-center justify-between gap-2"><b className="truncate text-sm">{c.kind === "review" && <span className="mr-1.5 rounded-full bg-[#ffe9a8] px-2 py-0.5 text-[10px] font-extrabold uppercase">★ Review</span>}{c.name}</b><span className="shrink-0 text-xs text-[#10201f]/50">{day(c.createdAt)}</span></span>
                   <span className="line-clamp-2 text-xs font-semibold text-[#10201f]/60">{c.message}</span>
                 </span>
               </button>
@@ -396,12 +396,12 @@ function Messages({ rows, reload, flash }: { rows: Row[]; reload: () => Promise<
                   <h2 className="text-xl">{open.name}</h2>
                   <a href={`mailto:${open.email}`} className="text-sm font-bold text-[#7a5af5] underline">{open.email}</a>
                 </div>
-                <div className="flex gap-2"><Pill tone="#e4deff">{open.role || "—"}</Pill><Pill tone="#b3fbff">{open.app || "All apps"}</Pill></div>
+                <div className="flex flex-wrap gap-2">{open.kind === "review" && <Pill tone="#ffe9a8">★ Review · {open.rating}/5</Pill>}<Pill tone="#e4deff">{open.role || "—"}</Pill><Pill tone="#b3fbff">{open.app || "All apps"}</Pill></div>
               </div>
               <p className="mb-1 text-xs font-bold text-[#10201f]/50">{fmt(open.createdAt)}</p>
               <p className="rounded-xl bg-[#fdf8ee] p-4 text-[0.95rem] leading-relaxed font-medium whitespace-pre-wrap">{open.message}</p>
               <div className="mt-5 flex flex-wrap gap-2">
-                <a href={`mailto:${open.email}?subject=Re: your message to Hope Bridge Digital`} className="inline-flex min-h-10 items-center rounded-lg bg-[#ff6b4a] px-4 text-sm font-extrabold text-white no-underline">Reply by email</a>
+                <a href={`mailto:${open.email}?subject=${open.kind === "review" ? "Thank you for your review" : "Re: your message to Hope Bridge Digital"}`} className="inline-flex min-h-10 items-center rounded-lg bg-[#ff6b4a] px-4 text-sm font-extrabold text-white no-underline">Reply by email</a>
                 <button onClick={async () => { if (!confirm("Delete this message for good?")) return; await fetch(`/api/admin/messages?id=${open._id}`, { method: "DELETE" }); setSel(null); await reload(); flash("Message deleted"); }} className="ml-auto inline-flex min-h-10 cursor-pointer items-center gap-1.5 rounded-lg border border-[#c2410c]/40 px-3 text-sm font-bold text-[#c2410c]"><Trash2 size={14} /> Delete</button>
                 {(["new", "read", "done"] as const).map((st) => (
                   <button key={st} onClick={() => set(open._id, st)} className={`min-h-10 cursor-pointer rounded-lg px-4 text-sm font-bold capitalize ${open.status === st ? "bg-[#10201f] text-white" : "border border-[#10201f]/20 bg-white"}`}>{st}</button>

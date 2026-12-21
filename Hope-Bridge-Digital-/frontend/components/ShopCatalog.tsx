@@ -94,7 +94,7 @@ export function ShopCatalog() {
       (p) =>
         matchesShopType(p, type) &&
         (type !== "Bundle" || matchesBundleFilter(p, bundleFilter)) &&
-        (topic === "All" || topicOf(p) === topic) &&
+        (type !== "Grammar" || topic === "All" || topicOf(p) === topic) && // the topic only filters the Grammar tab
         (!t || (p.title + " " + p.blurb + " " + p.type).toLowerCase().includes(t)),
     );
     if (sort === "featured") l = [...l].sort((a, b) => topicRank(a) - topicRank(b));
@@ -159,7 +159,7 @@ export function ShopCatalog() {
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Type">
             {TYPES.map((x) => (
-              <button key={x} type="button" aria-pressed={type === x} onClick={() => { setType(x); if (x === "Free" || x === "Token Economy" || OWN_CATEGORIES.includes(x)) setTopic("All"); }} className={chip(type === x)}>
+              <button key={x} type="button" aria-pressed={type === x} onClick={() => { setType(x); if (x !== "Grammar") setTopic("All"); }} className={chip(type === x)}>
                 {x === "Free" ? "Free downloads" : x === "All" || x === "Grammar" || x === "Token Economy" || OWN_CATEGORIES.includes(x) ? x : x + "s"}
               </button>
             ))}

@@ -151,6 +151,7 @@ export function BloomChapters({
             <div className="mb-5 flex items-center gap-3">
               <span className="grid size-12 place-items-center rounded-2xl border-2 border-[#10201f] bg-white [&_svg]:size-6">{s.icon}</span>
               <h3 className="text-xl">{s.title}</h3>
+              <span className="ml-auto rounded-full border-2 border-[#10201f] bg-[#ffe45e] px-2.5 py-0.5 text-xs font-extrabold">Coming soon</span>
             </div>
             <ol className="grid gap-x-5 gap-y-2.5 sm:grid-cols-2">
               {s.chapters.map((c, i) => (

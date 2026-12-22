@@ -173,7 +173,7 @@ export const apps: AppInfo[] = [
     emoji: "🌱",
     accent: "#18a57b",
     tagline: "Every chapter, one calm video at a time.",
-    category: "Video lessons · Science, Math & English",
+    category: "Video lessons · Science (Math & English coming soon)",
     summary:
       "BloomLearn teaches school chapters through short, calm video lessons. Each video is split into small stages with English and Arabic captions, key words and a question at the end, so every child can learn at their own pace.",
     intro:
@@ -181,7 +181,7 @@ export const apps: AppInfo[] = [
     platforms: ["Android", "iOS"],
     languages: ["English", "العربية"],
     highlights: [
-      "Video lessons for Science, Math and English, chapter by chapter",
+      "Science video lessons now, with Math and English coming soon",
       "Every video is split into short stages a child can replay",
       "English and Arabic captions and narration",
       "A check-your-understanding question after every lesson",
@@ -255,7 +255,7 @@ export const apps: AppInfo[] = [
       },
     ],
     steps: [
-      { title: "Choose a chapter", text: "Pick Science, Math or English, then a chapter and a lesson." },
+      { title: "Choose a chapter", text: "Pick a subject, then a chapter and a lesson. Science is ready now; Math and English are coming soon." },
       { title: "Watch it in stages", text: "A short narrated video teaches one idea per stage, with captions in English or Arabic." },
       { title: "Answer and move on", text: "A quick question checks understanding. Replay any stage, or go to the next lesson." },
     ],
@@ -263,7 +263,7 @@ export const apps: AppInfo[] = [
     comparison: {
       columns: ["", "BloomLearn", "General video apps", "Kids' learning apps"],
       rows: [
-        ["Lessons follow school chapters", "✅ Science, Math & English", "❌", "⚠️ Varies"],
+        ["Lessons follow school chapters", "✅ Science now · Math & English soon", "❌", "⚠️ Varies"],
         ["Short stages a child can replay", "✅", "❌ One long video", "⚠️ Some"],
         ["English and Arabic captions", "✅", "⚠️ Varies", "⚠️ Few"],
         ["A question after every lesson", "✅", "❌", "✅"],
@@ -287,7 +287,7 @@ export const apps: AppInfo[] = [
       },
       {
         q: "Which subjects and grades are included?",
-        a: "Science, Math and English for primary grades. Science includes 13 Grade 3 chapters, from plants and animals to light and shadows.",
+        a: "Science is available now for primary grades, with 13 Grade 3 chapters from plants and animals to light and shadows. Math and English video lessons are coming soon.",
       },
       { q: "Are captions available in Arabic?", a: "Yes. Captions and narration are available in English and Arabic." },
       {

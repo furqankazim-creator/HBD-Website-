@@ -28,6 +28,18 @@ const ui = {
   replay: { en: "Watch again", ar: "شاهد مرة أخرى" },
   next: { en: "Next lesson", ar: "الدرس التالي" },
   stagesCount: { en: "stages", ar: "مراحل" },
+  soon: { en: "Soon", ar: "قريبًا" },
+  soonTitle: { en: "Coming soon", ar: "قريبًا" },
+  soonText: {
+    en: (subject: string) => `${subject} video lessons are coming soon, made the same way as our Science videos: short, calm stages with captions and a question at the end.`,
+    ar: (subject: string) => `دروس فيديو ${subject} قادمة قريبًا، بنفس طريقة فيديوهات العلوم: مراحل قصيرة وهادئة مع ترجمة وسؤال في النهاية.`,
+  },
+  soonCta: { en: "Watch a Science video", ar: "شاهد فيديو العلوم" },
+  previewTag: { en: "Preview", ar: "معاينة" },
+  previewText: {
+    en: (subject: string) => `${subject} video lessons are coming soon. Until then, try these short animated previews to see how our ${subject} lessons will work.`,
+    ar: (subject: string) => `دروس فيديو ${subject} قادمة قريبًا. وحتى ذلك الحين، جرّب هذه المعاينات المتحركة القصيرة لترى كيف يعمل درس ${subject}.`,
+  },
   ch: { en: "Ch", ar: "الفصل" },
   intro: { en: "Introduction", ar: "المقدّمة" },
   upNext: { en: "Up next", ar: "التالي" },
@@ -282,7 +294,8 @@ function LessonPlayer({ lesson, lang, onNext, nextLesson }: { lesson: Lesson; la
     animation: `${cameras[i % cameras.length]} ${Math.max(4, (starts[i + 1] ?? duration) - starts[i])}s linear ${-Math.max(0, from - starts[i])}s both`,
   });
 
-  const caption = seg.kind === "line" ? lesson.scenes[seg.scene].lines[seg.line][lang] : null;
+  // A real video that already shows captions in this language needs no second caption on top.
+  const caption = seg.kind === "line" && lesson.burnedCaptions !== lang ? lesson.scenes[seg.scene].lines[seg.line][lang] : null;
   const showControls = controls || !playing;
   const progress = Math.min(100, (t / duration) * 100);
 
@@ -317,6 +330,8 @@ function LessonPlayer({ lesson, lang, onNext, nextLesson }: { lesson: Lesson; la
             <video
               ref={videoRef}
               src={lesson.videoSrc}
+              poster={lesson.poster}
+              preload="metadata"
               playsInline
               className="absolute inset-0 size-full object-cover"
               onTimeUpdate={(e) => setT(e.currentTarget.currentTime)}
@@ -361,7 +376,8 @@ function LessonPlayer({ lesson, lang, onNext, nextLesson }: { lesson: Lesson; la
           <div
             className={cx(
               "pointer-events-none absolute inset-x-[5%] flex justify-center transition-[bottom] duration-300",
-              showControls ? "bottom-[max(64px,17%)]" : "bottom-[6%]"
+              // Videos with their own captions at the bottom get ours at the top, so the two never overlap.
+              lesson.burnedCaptions ? "top-[13%]" : showControls ? "bottom-[max(64px,17%)]" : "bottom-[6%]"
             )}
           >
             <p
@@ -658,6 +674,22 @@ function StagesPanel({ lesson, lang }: { lesson: Lesson; lang: Lang }) {
   );
 }
 
+/* ───────────────────────────── Coming soon (a subject with no videos yet) ───────────────────────────── */
+
+function ComingSoon({ subject, lang, onWatch }: { subject: (typeof subjects)[number]; lang: Lang; onWatch: () => void }) {
+  return (
+    <div dir={lang === "ar" ? "rtl" : "ltr"} className="grid place-items-center rounded-3xl border-2 border-dashed border-line bg-bg px-6 py-14 text-center sm:py-20">
+      <span className="text-5xl" aria-hidden="true">{subject.emoji}</span>
+      <span className="mt-4 rounded-full bg-[#ffe45e] px-3 py-1 text-xs font-extrabold tracking-wide text-[#10201f] uppercase">{ui.soonTitle[lang]}</span>
+      <h3 className="mt-3 font-display text-2xl font-medium sm:text-3xl">{subject.label[lang]}</h3>
+      <p className="mt-2 max-w-[520px] text-ink-soft">{ui.soonText[lang](subject.label[lang])}</p>
+      <button type="button" onClick={onWatch} className="mt-6 min-h-11 cursor-pointer rounded-full bg-accent px-5 font-bold text-white transition hover:-translate-y-0.5">
+        🔬 {ui.soonCta[lang]}
+      </button>
+    </div>
+  );
+}
+
 /* ───────────────────────────── Studio (picker + player + stages) ───────────────────────────── */
 
 export function LessonStudio() {
@@ -671,7 +703,8 @@ export function LessonStudio() {
 
   const pickSubject = (s: Subject) => {
     setSubject(s);
-    setLessonId(lessons.find((l) => l.subject === s)!.id);
+    const first = lessons.find((l) => l.subject === s);
+    if (first) setLessonId(first.id); // a subject with no videos yet shows "Coming soon"
   };
   const next = () => {
     setSubject(nextLesson.subject);
@@ -695,6 +728,9 @@ export function LessonStudio() {
                 {s.emoji}
               </span>
               {s.label[lang]}
+              {!lessons.some((l) => l.subject === s.id && !l.preview) && (
+                <span className="rounded-full bg-[#ffe45e] px-1.5 py-0.5 text-[0.62rem] font-extrabold text-[#10201f]">{ui.soon[lang]}</span>
+              )}
             </button>
           ))}
         </div>
@@ -713,6 +749,17 @@ export function LessonStudio() {
         </div>
       </div>
 
+      {list.length === 0 ? (
+        <ComingSoon subject={subjects.find((x) => x.id === subject)!} lang={lang} onWatch={() => pickSubject("science")} />
+      ) : (
+      <>
+      {/* Previews only: say the real videos are coming soon */}
+      {list.every((l) => l.preview) && (
+        <div dir={lang === "ar" ? "rtl" : "ltr"} className="mb-4 flex flex-wrap items-center gap-3 rounded-2xl border-2 border-dashed border-line bg-bg px-4 py-3">
+          <span className="rounded-full bg-[#ffe45e] px-3 py-1 text-xs font-extrabold tracking-wide text-[#10201f] uppercase">{ui.soonTitle[lang]}</span>
+          <p className="min-w-0 flex-1 text-sm text-ink-soft">{ui.previewText[lang](subjects.find((x) => x.id === subject)!.label[lang])}</p>
+        </div>
+      )}
       {/* Lessons of the chosen subject */}
       <div className="-mx-3 mb-5 flex snap-x gap-3 overflow-x-auto px-3 pb-1 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-3">
         {list.map((l) => (
@@ -725,7 +772,12 @@ export function LessonStudio() {
             className="flex min-w-[250px] shrink-0 snap-start cursor-pointer items-center gap-3 rounded-2xl border-2 border-line bg-surface p-3 text-start transition hover:border-accent/50 aria-pressed:border-accent aria-pressed:bg-accent-soft sm:min-w-0"
           >
             <span className="relative grid h-14 w-20 shrink-0 place-items-center overflow-hidden rounded-xl bg-[linear-gradient(135deg,#2bbd8f,#0b6b51)] text-2xl" aria-hidden="true">
-              <Emoji e={l.thumb} size={34} className="drop-shadow-[0_3px_4px_rgb(0_0_0/0.25)]" />
+              {l.poster ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={l.poster} alt="" loading="lazy" className="absolute inset-0 size-full object-cover" />
+              ) : (
+                <Emoji e={l.thumb} size={34} className="drop-shadow-[0_3px_4px_rgb(0_0_0/0.25)]" />
+              )}
               <span className="absolute right-1 bottom-1 rounded bg-black/70 px-1 font-mono text-[9px] text-white">{formatTime(buildTimeline(l, lang).duration)}</span>
             </span>
             <span className="min-w-0">
@@ -733,6 +785,7 @@ export function LessonStudio() {
                 {l.grade[lang]} · {ui.ch[lang]} {l.chapter.n}
               </span>
               <span className="block truncate font-bold">{l.title[lang]}</span>
+              {l.preview && <span className="mt-0.5 inline-block rounded-full bg-[#ffe45e] px-2 text-[0.65rem] font-extrabold text-[#10201f]">{ui.previewTag[lang]} · {ui.soon[lang]}</span>}
               <span className="block text-[0.75rem] text-muted">
                 {l.scenes.length} {ui.stagesCount[lang]}
               </span>
@@ -749,6 +802,8 @@ export function LessonStudio() {
       <p className="mt-3 hidden text-center text-xs text-muted sm:block">
         Keyboard: Space play/pause · ← → seek · N next stage · C captions · M narration · F full screen
       </p>
+      </>
+      )}
     </div>
   );
 }

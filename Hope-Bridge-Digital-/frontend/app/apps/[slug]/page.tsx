@@ -107,7 +107,7 @@ const demos = {
   bloomlearn: {
     Demo: BloomLearnDemo,
     title: <>Pick a chapter. <span className={emClass}>Learn it in stages.</span></>,
-    text: "Choose Science, Math or English, press play, and watch a sample lesson move stage by stage, with captions in English or Arabic and a question at the end. Try full screen for a classroom projector.",
+    text: "Choose a Science video, press play, and watch it move stage by stage, with captions in English or Arabic and a question at the end. Math and English videos are coming soon; for now you can try their short animated previews. Try full screen for a classroom projector.",
   },
   "bloom-focus": {
     Demo: BloomFocusDemo,
@@ -151,7 +151,7 @@ const heroNotes: Record<AppInfo["slug"], [string, string][]> = {
   ],
   bloomlearn: [
     ["Video lessons", "One idea per stage"],
-    ["Science · Math · English", "Captions in English & Arabic"],
+    ["Science now · Math & English soon", "Captions in English & Arabic"],
   ],
   "bloom-focus": [
     ["Always just right", "Steps up above 85% accuracy"],
@@ -664,7 +664,7 @@ function Extras({ app }: { app: AppInfo }) {
         <Section tone="alt">
           <Container>
             <SectionHead kicker="Chapter library" title={<>Science, Math <span className={emClass}>& English</span></>}>
-              Lessons are organised by subject, grade and chapter, so revision at home follows the school book.
+              Lessons are organised by subject, grade and chapter, so revision at home follows the school book. Science videos are ready now; Math and English are coming soon.
             </SectionHead>
 
             <BloomChapters

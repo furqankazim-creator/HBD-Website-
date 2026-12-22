@@ -124,7 +124,7 @@ const who = [
 
 const guide = [
   { q: "My child can't speak yet, or speech is delayed", a: "Picture tiles that speak, full sentences, and a board in your home language.", slug: "angel-talk" },
-  { q: "My child is learning words, positions, science or math", a: "Interactive visual scenes, video-ready lessons, math stages, and 13 Grade 3 Science chapters.", slug: "bloomlearn" },
+  { q: "My child is learning words, positions, science or math", a: "Calm Science video lessons in short stages, with 13 Grade 3 Science chapters. Math and English videos are coming soon.", slug: "bloomlearn" },
   { q: "Their therapist is working on attention and focus", a: "Adaptive focus games with heroes, guided by the therapist, played at home.", slug: "bloom-focus" },
   { q: "Our therapy team or centre needs one shared record for each child", a: "Eight role-based portals for parents, therapists, teachers, supervisors and admins.", slug: "nexia-bridge" },
   { q: "My child needs to practise tricky speech sounds", a: "A gentle five-minute daily ladder from sound to story, with a mouth guide and kind feedback.", slug: "angel-artic" },

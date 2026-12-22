@@ -136,6 +136,7 @@ export function BloomLearnPhone({ className, alternate = false }: { className?: 
               if (nextLesson) selectLesson(nextLesson);
             }} className={cx("cursor-pointer rounded-lg px-1 py-1", subject.id === lesson.subject ? "bg-[#e3f7ef] text-[#0d6e50]" : "bg-black/[0.04] text-[#6e7191]")}>
               {subject.emoji} {subject.label[language]}
+              {!bloomLessons.some((item) => item.subject === subject.id && !item.preview) && <span className="block text-[7.5px] font-extrabold text-[#c2410c]">{alternate ? "قريبًا" : "Soon"}</span>}
             </button>
           ))}
         </div>
@@ -153,7 +154,13 @@ export function BloomLearnPhone({ className, alternate = false }: { className?: 
           <div className="text-[12px] font-extrabold">{lesson.title[language]}</div>
         </div>
         <div className="relative aspect-video w-full shrink-0 overflow-hidden rounded-xl bg-black [container-type:inline-size]">
-          <SceneView key={`${lesson.id}-${i}`} scene={scene} lang={language} camera={{ animation: "cam-in 4s linear both", animationPlayState: playing ? "running" : "paused" }} className="animate-scene-in" />
+          {lesson.poster ? (
+            // A real video lesson has no drawn scenes: show a still from the video.
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={lesson.poster} alt="" loading="lazy" className="absolute inset-0 size-full object-cover" />
+          ) : (
+            <SceneView key={`${lesson.id}-${i}`} scene={scene} lang={language} camera={{ animation: "cam-in 4s linear both", animationPlayState: playing ? "running" : "paused" }} className="animate-scene-in" />
+          )}
           <div className="absolute inset-x-[5%] bottom-[6%] text-center">
             <span className="rounded-md bg-black/60 px-1.5 py-0.5 text-[8.5px] leading-tight font-semibold text-white">{caption}</span>
           </div>

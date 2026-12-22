@@ -36,7 +36,7 @@ const heroApps: AppItem[] = [
     slug: "bloomlearn",
     name: "BloomLearn",
     category: "Video Chapter Lessons",
-    highlight: "Science, Math & English, Taught in Short Video Stages",
+    highlight: "Science Taught in Short Video Stages · Math & English Coming Soon",
     icon: Video,
     accent: "#18a57b",
   },
